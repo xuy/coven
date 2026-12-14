@@ -1,0 +1,7 @@
+::protocol
+seal Store
+  on 0,0 do -
+  on 0,1 do SendHarbor
+  on 1,0 do SendJuniper
+  on 1,1 do SendJuniper SendHarbor
+end

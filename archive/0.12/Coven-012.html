@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coven · Can we promise Friday?</title>
+<link rel="icon" href="data:,">
+<style>:root{--ink:#152f3c;--navy:#153a4a;--muted:#506473;--gray:#e0e5e6;--bg:#f6f6f1;--mint:#e2f2e9;--green:#10664b;--orange:#9e411e;--peach:#fcebe1;--sky:#e4edf6;--white:#fff;--radius:14px;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.width{max-width:1270px;padding:0 clamp(14px,4.6vw,70px);margin:auto}
+header{background:white;border-bottom:1px solid var(--gray)}
+.bar,.actions,.row,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bar,footer,.between{justify-content:space-between}
+.bar{min-height:74px;padding-block:13px}
+.brand{display:flex;gap:9px;align-items:center;text-decoration:none;font:bold 25px Georgia;letter-spacing:-.03em}
+.brand span{font:13px var(--mono);background:#edf3f1;color:var(--muted);letter-spacing:0;border-radius:4px;padding:4px 6px}
+a{color:var(--navy);text-underline-offset:4px}
+.actions a{font-size:14px;text-decoration:none;font-weight:550}
+.actions a:hover{text-decoration:underline}
+.actions{gap:12px}
+.actions a+a{margin-left:8px}
+button,select,.outline,input[type=file]{border:1px solid #bccbd0;background:white;border-radius:8px;color:var(--ink);font:inherit;font-size:14px;padding:10px 14px;cursor:pointer;max-width:100%}
+button{font-weight:550;line-height:1.35}
+button:hover,select:hover,.outline:hover{background:#eff5f6;border-color:#94aab1}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #3088c2;outline-offset:3px}
+button:disabled{opacity:.5;cursor:default}
+.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.primary:hover{background:#255771;border-color:#255771}
+#heading{padding-top:32px}
+h1,h2,h3,h4,p{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.13;letter-spacing:-.038em}
+h1{font-size:clamp(35px,4.6vw,59px);margin:6px 0 8px}
+h2{font-size:clamp(27px,2.8vw,36px);margin:6px 0 12px}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.025em;margin:6px 0 9px}
+h4{font-size:16px;margin-bottom:6px}
+p+p{margin-top:10px}
+p{max-width:850px}
+.lead{max-width:840px;color:var(--muted);font-size:17px}
+.cap{font:12px/1.5 var(--mono);color:var(--muted);letter-spacing:.09em;text-transform:uppercase}
+.muted,small{color:var(--muted);font-size:14px;line-height:1.55}
+.small{font-size:14px}.green{color:var(--green)}.orange{color:var(--orange)}
+#banner{margin:20px 0 12px;border-radius:10px;display:flex;gap:12px;align-items:center;padding:12px 16px;background:#f8e8de;border:1px solid #ead9cc;font-size:15px}
+#banner.ok{background:var(--mint);border-color:#cbded3}
+#banner b{white-space:nowrap;color:var(--orange)}#banner.ok b{color:var(--green)}
+#nav{display:flex;gap:24px;border-bottom:1px solid #cdd6d8;margin-bottom:25px;align-items:stretch}
+#nav a{display:flex;align-items:center;gap:8px;padding:16px 3px 12px;white-space:nowrap;text-decoration:none;color:var(--muted);font-size:15px;font-weight:550;border-bottom:3px solid transparent}
+#nav a.current,#nav a:hover{border-bottom-color:var(--navy);color:var(--ink)}
+.dot{background:#c65b29;border-radius:50%;width:8px;height:8px;display:inline-block;flex-shrink:0}
+.dot.ok{background:#189164}.dot.unknown{background:#bb8a12}
+.grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(300px,1fr);gap:20px;align-items:start}
+.grid.equal{grid-template-columns:1fr 1fr}.grid>*{min-width:0}
+.card,.dark{border:1px solid var(--gray);background:white;border-radius:var(--radius);padding:clamp(18px,2.1vw,28px);min-width:0}
+.dark{background:var(--navy);color:white;border-color:var(--navy)}
+.dark .muted,.dark .cap,.dark small{color:#cadce1}
+.dark h2{color:#daf3aa}
+.dark button{border-color:#71929e;color:#fff;background:#1e4b5e}
+.dark button:hover{background:#31596b}.dark button.pick{background:#d6eeaa;color:#153a4a;border-color:#d6eeaa}
+.padtop{margin-top:20px}.stack>*+*{margin-top:16px}.space{margin:16px 0}
+.line{border-top:1px solid var(--gray);padding-top:16px;margin-top:16px}
+.dark .line{border-color:#456777}
+.linkrow{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--gray);color:var(--ink);text-decoration:none}
+.linkrow:last-child{border:none;padding-bottom:0}
+.linkrow:hover b{text-decoration:underline;text-underline-offset:3px}
+.index{font:15px var(--mono);color:#657d89}
+.linkrow b{display:block;line-height:1.3;font-size:17px}
+.linkrow small{display:block;margin-top:4px}
+.chip{font-size:12px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:8px;font-weight:600;background:var(--peach);color:var(--orange)}
+.chip.pass{color:var(--green);background:var(--mint)}.chip.unknown{color:#826209;background:#fff4cc}
+.note{border-left:3px solid #7897a3;padding:12px 16px;background:#eff5f7;border-radius:0 6px 6px 0;font-size:15px}
+.note.pass{background:var(--mint);border-color:#3a9970}.note.blocked{background:var(--peach);border-color:#be6036}
+.control{display:block;margin:14px 0}
+.control span{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+.control select{width:100%;padding-block:11px}
+.choices{display:flex;gap:8px;flex-wrap:wrap}
+.choices .pick{background:var(--navy);color:white;border-color:var(--navy)}
+.daygrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:23px 0}
+.day{padding:12px 5px;text-align:center;background:var(--mint);color:var(--green);border-radius:8px}
+.day b,.day small{display:block}.day b{font-size:16px;margin:4px 0}
+.day.gap,.day.overlap{background:var(--peach);color:var(--orange)}.day.unknown{background:#fff4cc;color:#826209}
+.wide{overflow-x:auto}.wide:focus-visible{outline:2px solid var(--green)}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.4}
+td,th{padding:12px 7px;border-bottom:1px solid var(--gray);vertical-align:top}
+th{color:var(--muted);font-size:12px;font-weight:550}tr:last-child td{border:none}
+tr.hit{background:#f1f7e9}td:first-child,th:first-child{padding-left:3px}
+.calendar{min-width:490px;border-spacing:4px;border-collapse:separate}
+.calendar td,.calendar th{border:0;vertical-align:middle;text-align:center;padding:9px 2px}
+.calendar td{background:#f4f6f6;border-radius:6px;min-width:44px}
+.calendar td:first-child,.calendar th:first-child{text-align:left;background:none}
+.calendar td:first-child{min-width:110px}.calendar td small{display:block;font-size:12px}
+.calendar td.busy{color:#115849;background:#cee9df;font-weight:600}.calendar td.renew{background:#d8e9fa;color:#244863}
+.calendar td.late{background:var(--peach);color:var(--orange)}
+.calendar .due{border:1px dashed #9cabad}
+details{border-top:1px solid var(--gray);padding:14px 0;margin-top:10px}
+summary{cursor:pointer;color:var(--navy);font-weight:600;line-height:1.35}
+details p{font-size:15px;margin-top:10px}
+textarea,pre,code{font:13px/1.56 var(--mono);tab-size:2}
+textarea{display:block;width:100%;min-height:500px;background:#122f40;color:#e1f3ed;border:none;resize:vertical;padding:18px;border-radius:10px;margin:12px 0;white-space:pre}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;background:#eff4f6;max-height:600px;overflow:auto;border-radius:8px}
+a.inline{color:#07516d}
+ol,ul{padding-left:22px;margin:12px 0 0}
+li+li{margin-top:8px}
+footer{border-top:1px solid #ccd7dc;font-size:13px;color:var(--muted);padding:20px 0 42px;margin-top:32px}
+[hidden]{display:none!important}
+@media(max-width:940px){.grid,.grid.equal{grid-template-columns:1fr}#nav{gap:13px;flex-wrap:wrap}#nav a{flex:1;justify-content:center}#heading{padding-top:22px}.bar{min-height:64px}.lead{font-size:16px}}
+@media(max-width:670px){
+ .actions{gap:7px}.actions a+a{margin-left:2px}.actions a{font-size:13px}.brand{font-size:22px}.brand svg{width:27px}.bar{gap:8px}.bar .actions{width:100%;justify-content:space-between}.bar .outline{padding:6px 10px}.bar{padding-block:9px}
+ #nav{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-bottom:16px}
+ #nav a{grid-column:span 2;padding:10px 1px;gap:5px;font-size:14px}
+ #nav a:nth-child(n+4){grid-column:span 3}
+ #banner{display:block;margin-top:14px;padding:10px 12px;font-size:14px}#banner b{margin-right:6px}
+ #heading .row{gap:4px;margin-bottom:12px}h1{font-size:37px}
+ .linkrow{column-gap:10px;grid-template-columns:1fr auto}.index{display:none}.linkrow b{font-size:16px}
+ .linkrow .chip{padding:4px 6px}.linkrow small{font-size:13px}
+ .daygrid{gap:3px}.day{padding:10px 1px}.day b{font-size:13px}.day small{font-size:12px}
+ td,th{padding-inline:4px}button{padding:9px 11px}.cap{font-size:11px}
+}
+#sheet{min-height:175px;white-space:pre;tab-size:13}
+#sheet-result td{overflow-wrap:anywhere;min-width:68px}
+#sheet-result td:first-child{min-width:100px}
+@media(max-width:670px){.calendar{min-width:0;border-spacing:2px;font-size:12px}.calendar td,.calendar th{min-width:33px}.calendar td:first-child{min-width:65px;font-size:11px;line-height:1.2}.calendar th{font-size:11px}.calendar td small{display:none}.calendar td.busy{font-size:11px}.grid>.card{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="width bar"><a class="brand" href="#brief"><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#153a4a"/><path d="M24 9H12v18h12M18 18h11" fill="none" stroke="#c9ec8b" stroke-width="3.1" stroke-linecap="round"/></svg>Coven <span>0.12</span></a><div class="actions"><a href="#questions">Question guide</a><a href="#code">Run code</a><a id="kit" class="outline" href="../Coven-012.zip" download>Offline kit ↓</a></div></div></header>
+<main class="width">
+<section id="heading">
+<div class="cap" id="eyebrow">Customer launch &nbsp; / &nbsp; Fictional case</div>
+<div class="row between"><h1>Can we promise Friday?</h1><div class="actions"><button id="reset">Reset</button><button class="primary" id="repair">Preview a fix</button></div></div>
+<p class="lead">Juniper wants to go live this Friday. We already promised Harbor a renewal by Tuesday. Explore the decisions that affect both customers.</p>
+<div id="banner"></div>
+</section>
+<nav id="nav" aria-label="Explore the case"></nav>
+<div id="panel"></div>
+<noscript>Enable JavaScript to run the program locally.</noscript>
+<footer><div>Coven 0.12 &nbsp; / &nbsp; A planning exercise. No live systems connected.</div><div class="actions"><a href="#sources">Assumptions &amp; sources</a><a href="#code">Program &amp; tests</a></div></footer>
+</main>
+<script>(()=>{const lib={company:(module,require)=>{
+'use strict';
+const ops=require('./operations');
+const yes=(ok,message)=>{if(!ok)throw Error(message)};
+const range=n=>Array.from({length:n},(_,i)=>i+1);
+const total=(a,f=x=>x)=>a.reduce((s,x)=>s+f(x),0);
+const cash=n=>'$'+n.toLocaleString('en-US');
+const cmp=(a,b)=>a<b?-1:a>b?1:0;
+const day=n=>['Mon','Tue','Wed','Thu','Fri'][(n-1)%5]+(n>5?' W'+(1+Math.floor((n-1)/5)):'');
+const clone=x=>structuredClone(x);
+const collection=()=>Object.create(null);
+const vals=Object.values;
+function compile(text){
+ yes(typeof text==='string'&&text.length<70000,'Use a program shorter than 70,000 characters.');
+ const rows=text.split(/\r?\n/).map((s,i)=>({n:i+1,s:s.split('#')[0].trim()})).filter(x=>x.s);
+ yes(rows.shift()?.s==='::company','Start a company program with ::company');
+ const types=new Map(),base={days:0,people:collection(),accounts:collection(),funds:collection(),limits:collection(),orders:collection(),promises:collection(),tasks:collection(),courses:collection(),away:[],trained:[],rule:null},scenarios=[];
+ let block=null,model=base;
+ for(const {n,s} of rows){
+  const fail=t=>{throw Error('Line '+n+' · '+t)};
+  const assert=(ok,t)=>{if(!ok)fail(t)};
+  const args=s.split(/\s+/),op=args.shift(),read=()=>{assert(args.length,'Missing argument to '+op);return args.shift()};
+  const tok=x=>assert(read()===x,'Expected '+x);
+  const num=(min=0,max=1000000000)=>{
+   const x=read();assert(/^\d+$/.test(x)&&+x>=min&&+x<=max,'Expected an integer between '+min+' and '+max);return +x
+  };
+  const date=()=>num(1,base.days);
+  function define(type){
+   const k=read();
+   assert(/^[A-Za-z][A-Za-z0-9_]{0,47}$/.test(k)&&!Object.hasOwn(Object.prototype,k)&&!types.has(k),'Invalid or duplicate name '+k);
+   types.set(k,type);return k
+  }
+  const ref=t=>{const k=read();assert(types.get(k)===t,'Expected '+t+', got '+k);return k};
+  const list=(type,stop)=>{
+   let a=[];while(args.length&&args[0]!==stop)a.push(ref(type));
+   assert(a.length&&a.length===new Set(a).size,'Expected distinct '+type+' names');return a
+  };
+  const person=()=>ref('person'),acct=()=>ref('account'),order=()=>ref('order'),due=()=>ref('promise');
+  const interval=()=>{tok('from');let a=date();tok('to');let b=date();assert(b>=a,'Reversed date range');return [a,b]};
+  const addAway=()=>{const worker=person(),[a,b]=interval();model.away.push({worker,a,b})};
+  const getOwner=()=>{const a=acct(),p=person(),o=model.accounts[a].owners.find(x=>x.p===p);assert(o,'No assignment of '+a+' to '+p);return o};
+  const bids=()=>args[0]==='?'?(read(),null):num(0,1000);
+  if(!base.days&&op!=='calendar')fail('Declare the calendar first');
+  if(block){
+   if(op==='}'){
+    assert(block.queries.length,'Empty scenario');block=null;model=base;
+   }else if(['inspect','check','schedule','protect'].includes(op)){
+    let q={op,n};
+    if(op==='inspect')q.name=acct();
+    if(op==='check'){
+     q.name=order();tok('by');q.who=person();
+     assert(model.rule&&model.orders[q.name].items.length>0,'Checking an order needs items and an explicit bid rule')
+    }
+    if(op==='schedule'||op==='protect'){
+     q.name=due();
+     for(const p of vals(model.promises))assert(vals(model.tasks).some(t=>t.promise===p.id),'No work declared for '+p.id);
+     if(op==='protect'){
+      tok('against');q.people=list('person','within');tok('within');q.hours=num(0,10000);
+      assert(q.people.length<=12,'At most 12 absence cases')
+     }
+    }
+    block.queries.push(q);
+   }else{
+    assert(!block.queries.length,'Place all scenario changes before queries');
+    switch(op){
+     case 'start':{let o=getOwner();o.a=args[0]==='?'?(read(),null):date();assert(o.a===null||o.a<=o.b,'Start after end');break}
+     case 'end':{let o=getOwner();o.b=date();assert(o.a===null||o.a<=o.b,'End before start');break}
+     case 'record':model.orders[order()].bids=bids();break;
+     case 'amount':{
+      let d=model.orders[order()],label=read(),item=d.items.find(x=>x.id===label);
+      assert(item,'Unknown line item '+label);item.value=num(1);break
+     }
+     case 'hold':{let f=model.funds[ref('fund')];f.reserved=num(0,f.amount);break}
+     case 'deadline':model.promises[due()].by=date();break;
+     case 'capacity':model.people[person()].capacity=num(0,base.days);break;
+     case 'duration':model.tasks[ref('task')].length=num(1,60);break;
+     case 'away':addAway();break;
+     case 'take':for(const k of list('course')){assert(!model.trained.includes(k),'Already taken '+k);learn(model,k)}break;
+     default:fail('Unknown scenario instruction '+op)
+    }
+   }
+  }else{
+   assert(!scenarios.length||op==='scenario','Place declarations before scenarios');
+   let id;
+   switch(op){
+    case 'calendar':assert(!base.days,'Only one calendar');base.days=num(1,60);break;
+    case 'person':id=define('person');base.people[id]={id,capacity:base.days};if(args.length){tok('capacity');base.people[id].capacity=num(0,base.days)}break;
+    case 'account':id=define('account');tok('through');base.accounts[id]={id,through:date(),owners:[]};break;
+    case 'owner':{
+     const a=base.accounts[acct()],p=person();tok('from');const start=args[0]==='?'?(read(),null):date();tok('to');const b=date();
+     assert(start===null||start<=b,'Reversed ownership interval');assert(!a.owners.some(x=>x.p===p),'One interval per account and owner');a.owners.push({p,a:start,b,n});break
+    }
+    case 'fund':id=define('fund');base.funds[id]={id,amount:num(),reserved:0};break;
+    case 'reserve':{let f=base.funds[ref('fund')];f.reserved+=num();assert(f.reserved<=f.amount,'Reservations exceed the fund');break}
+    case 'require':{assert(!base.rule,'Only one bid rule');const count=num(0,1000);tok('bids');tok('from');base.rule={count,threshold:num()};break}
+    case 'limit':id=person();assert(!Object.hasOwn(base.limits,id),'Duplicate limit');base.limits[id]=num();break;
+    case 'order':{
+     id=define('order');tok('for');const account=acct();tok('requested');const requester=person();tok('using');const fund=ref('fund');
+     base.orders[id]={id,requester,account,fund,items:[],bids:null};break
+    }
+    case 'item':{
+     const d=base.orders[order()],label=read();assert(/^[a-zA-Z]\w*$/.test(label)&&!d.items.some(x=>x.id===label),'Invalid or duplicate item');
+     d.items.push({id:label,value:num(1)});break
+    }
+    case 'bids':{const d=base.orders[order()];assert(!d.record,'Duplicate bid evidence');d.record=true;d.bids=bids();break}
+    case 'promise':{
+     id=define('promise');tok('for');const account=acct();tok('by');base.promises[id]={id,account,by:date()};break
+    }
+    case 'task':{
+     id=define('task');tok('for');const promise=due();tok('days');let length=num(1,60);tok('by');let staff=list('person','after'),pred=[];
+     if(args.length){tok('after');pred=list('task');assert(!pred.includes(id),'A job cannot precede itself')}
+     base.tasks[id]={id,length,staff,pred,promise};break
+    }
+    case 'course':{
+     id=define('course');tok('hours');const hours=num(1,1000);tok('teach');const worker=person(),task=ref('task');
+     assert(!base.tasks[task].staff.includes(worker),'Already qualified');
+     base.courses[id]={id,hours,worker,task};break
+    }
+    case 'away':addAway();break;
+    case 'scenario':{
+     id=define('scenario');tok('{');model=clone(base);block={id,model,queries:[]};scenarios.push(block);break
+    }
+    default:fail('Unknown declaration '+op)
+   }
+  }
+  if(args.length)fail('Unexpected '+args[0]);
+ }
+ yes(!block&&scenarios.length,'Missing scenario or closing brace');
+ yes(vals(base.tasks).length<=24&&vals(base.courses).length<=12&&vals(base.people).length<=40&&scenarios.length<=30,'Company search limits exceeded');
+ return {base,scenarios}
+}
+function learn(m,k){
+ const c=m.courses[k];m.trained.push(k);
+ if(!m.tasks[c.task].staff.includes(c.worker))m.tasks[c.task].staff.push(c.worker)
+}
+const absent=(m,p,d)=>m.away.some(t=>t.worker===p&&t.a<=d&&d<=t.b);
+function inspect(m,name){
+ const a=m.accounts[name];
+ const days=range(a.through).map(d=>{
+  const candidates=a.owners.filter(o=>d<=o.b&&!absent(m,o.p,d));
+  const known=candidates.filter(o=>o.a!==null&&o.a<=d).map(o=>o.p);
+  const maybe=candidates.filter(o=>o.a===null).map(o=>o.p);
+  const status=known.length>1?'overlap':maybe.length?'unknown':known.length?'covered':'gap';
+  return {d,day:day(d),known,maybe,status}
+ });
+ const fail=days.filter(x=>['overlap','gap'].includes(x.status));
+ const status=fail.length?'blocked':days.some(x=>x.status==='unknown')?'unknown':'pass';
+ return {op:'inspect',name,status,days,first:fail[0]||days.find(x=>x.status==='unknown')||null}
+}
+// The wrapper checks evidence. The 0.1 interpreter independently replays
+// spending authority, separation from the requester and the balance.
+function sign(m,name,who){
+ const d=m.orders[name],f=m.funds[d.fund],available=f.amount-f.reserved;
+ const amount=total(d.items,x=>x.value),required=amount>=m.rule.threshold?m.rule.count:0;
+ const limit=m.limits[who]||0;
+ const needs=required===0?'pass':d.bids===null?'unknown':d.bids>=required?'pass':'blocked';
+ const checks=[
+  {name:'Separate requester',status:d.requester===who?'blocked':'pass',message:d.requester+' requested the purchase.'},
+  {name:'Signing authority',status:amount<=limit?'pass':'blocked',message:who+' can approve up to '+cash(limit)+'.'},
+  {name:'Available budget',status:amount<=available?'pass':'blocked',message:cash(available)+' is free after reservations.'},
+  {name:'Vendor bids',status:needs,message:(d.bids===null?'Count unconfirmed':d.bids+' on file')+' · '+required+' required.'}
+ ];
+ const program=['person Buyer 1','person Other 1','role Request Buyer','role Sign '+(who===d.requester?'Buyer':'Other'),
+  'fund Spend '+available,'grant '+(who===d.requester?'Buyer':'Other')+' Sign '+limit,
+  'promise Purchase Sign for Request Spend '+amount+' by 1','scenario Now { fulfill Purchase by Sign for Request }'].join('\n');
+ const run=ops.verify(ops.compile(program))[0].results[0];
+ yes(run.ok===checks.slice(0,3).every(x=>x.status==='pass'),'Authority replay disagreement');
+ const status=checks.some(x=>x.status==='blocked')?'blocked':needs;
+ const signers=Object.keys(m.people).filter(p=>p!==d.requester&&m.limits[p]>=amount);
+ return {op:'check',name,who,status,amount,limit,required,available,bids:d.bids,signers,checks,individual:d.items.every(x=>x.value<=limit),replay:{program,ok:run.ok,trace:run.witness.trace}}
+}
+// Unit-capacity, nonpreemptive scheduling. Work is declared in topological
+// order. Windows are inclusive. A successor starts on a later workday.
+function fuel(n=800000){
+ const f={left:n,nodes:0,backtracks:0,calls:0};
+ f.tick=()=>{if(--f.left<0)throw Error('Search limit reached. No verdict.');f.nodes++};
+ return f
+}
+function windows(m,target,by){
+ const jobs=vals(m.tasks),early=collection(),late=collection(),end=collection(),chain=collection();
+ for(const t of jobs){
+  const p=t.pred.slice().sort((a,b)=>end[b]-end[a])[0];
+  early[t.id]=p?end[p]+1:1;end[t.id]=early[t.id]+t.length-1;
+  chain[t.id]=[...(p?chain[p]:[]),t.id];
+  late[t.id]=t.promise===target?by:m.promises[t.promise].by;
+ }
+ for(const t of jobs.slice().reverse())for(const p of t.pred)late[p]=Math.min(late[p],late[t.id]-t.length);
+ const last=jobs.filter(t=>t.promise===target).sort((a,b)=>end[b.id]-end[a.id])[0];
+ return {early,late,end,chain:chain[last.id],lower:end[last.id]}
+}
+function fit(m,target,by,out=null,f=fuel()){
+ f.calls++;f.tick();
+ const jobs=vals(m.tasks),w=windows(m,target,by);
+ const staff=t=>t.staff.filter(x=>x!==out);
+ const fail=reason=>({ok:false,reason,by,out});
+ for(const t of jobs){
+  if(!staff(t).length)return fail({kind:'qualification',task:t.id,out});
+  if(w.end[t.id]>w.late[t.id])return fail({kind:'sequence',task:t.id,earliest:w.end[t.id],latest:w.late[t.id]})
+ }
+ // Necessary condition. People in P must have enough time for every
+ // task confined to P and due by the cutoff. An overload is a witness.
+ const pools=[...new Set(jobs.map(t=>staff(t).slice().sort().join(' ')))].map(s=>s.split(' '));
+ for(const cutoff of [...new Set(vals(w.late))].sort((a,b)=>a-b)){
+  for(const pool of pools){
+   const inside=jobs.filter(t=>w.late[t.id]<=cutoff&&staff(t).every(p=>pool.includes(p)));
+   const demand=total(inside,t=>t.length);
+   if(!demand)continue;
+   const supply=total(pool,p=>Math.min(m.people[p].capacity,range(cutoff).filter(d=>!absent(m,p,d)).length));
+   if(demand>supply)return fail({kind:'capacity',pool,cutoff,demand,supply,tasks:inside.map(t=>t.id)})
+  }
+ }
+ const busy=new Set(),placed=new Map(),usage=collection();
+ const slots=(p,a,b)=>Array.from({length:b-a+1},(_,i)=>p+'@'+(a+i));
+ function search(){
+  f.tick();
+  if(placed.size===jobs.length)return jobs.map(t=>placed.get(t.id));
+  let pick,choices;
+  for(const t of jobs){
+   if(placed.has(t.id)||t.pred.some(p=>!placed.has(p)))continue;
+   const start=Math.max(1,...t.pred.map(p=>placed.get(p).end+1)),options=[];
+   for(let d=start;d+t.length-1<=w.late[t.id];d++)for(const p of staff(t)){
+    if((usage[p]||0)+t.length>m.people[p].capacity)continue;
+    let ok=true;const end=d+t.length-1;
+    for(let k=d;k<=end;k++)if(busy.has(p+'@'+k)||absent(m,p,k)){ok=false;break}
+    if(ok)options.push({task:t.id,worker:p,start:d,end,promise:t.promise})
+   }
+   if(!options.length)return null;
+   if(!choices||options.length<choices.length){pick=t.id;choices=options}
+  }
+  for(const v of choices){
+   const ss=slots(v.worker,v.start,v.end);
+   placed.set(pick,v);usage[v.worker]=(usage[v.worker]||0)+ss.length;ss.forEach(x=>busy.add(x));
+   const answer=search();
+   if(answer)return answer;
+   f.backtracks++;usage[v.worker]-=ss.length;ss.forEach(x=>busy.delete(x));placed.delete(pick)
+  }
+  return null
+ }
+ const plan=search();
+ return plan?{ok:true,by,out,plan}:fail({kind:'collision',by})
+}
+function schedule(m,target,f=fuel()){
+ const by=m.promises[target].by,w=windows(m,target,by);
+ let earliest=null,plan=null,attempts=[],atDue;
+ for(let d=w.lower;d<=m.days;d++){
+  const a=fit(m,target,d,null,f);attempts.push({by:d,ok:a.ok,reason:a.reason});if(d===by)atDue=a;
+  if(a.ok){earliest=d;plan=a.plan;break}
+ }
+ if(!atDue&&(!earliest||earliest>by))atDue=fit(m,target,by,null,f);
+ const ok=earliest!==null&&earliest<=by;
+ return {op:'schedule',name:target,status:ok?'pass':'blocked',by,earliest,plan,dependencyOnly:w.lower,chain:w.chain,reason:ok?null:atDue.reason,attempts}
+}
+function protect(m,target,people,budget,f=fuel()){
+ const courses=vals(m.courses).filter(c=>!m.trained.includes(c.id)),by=m.promises[target].by;
+ const candidates=Array.from({length:2**courses.length},(_,mask)=>{
+  const chosen=courses.filter((c,i)=>mask&(1<<i));
+  return {ids:chosen.map(c=>c.id),hours:total(chosen,c=>c.hours)}
+ }).sort((a,b)=>a.hours-b.hours||a.ids.length-b.ids.length||cmp(a.ids.join(' '),b.ids.join(' ')));
+ const tests=[null,...people],ledger=[];
+ let cheapest=null,naive=null,bestWithin=null,base=null;
+ for(const c of candidates){
+  const branch=clone(m);
+  for(const id of c.ids)learn(branch,id);
+  const twoDeep=vals(branch.tasks).every(t=>t.staff.length>=2);
+  const results=tests.map(out=>fit(branch,target,by,out,f));
+  const fails=results.filter(r=>!r.ok),passed=tests.length-fails.length;
+  const score={...c,results,passed};
+  if(!c.ids.length)base=score;
+  if(twoDeep&&!naive)naive=score;
+  if(!fails.length&&!cheapest)cheapest=score;
+  if(c.hours<=budget&&(!bestWithin||passed>bestWithin.passed))bestWithin=score;
+  ledger.push({...c,passed,twoDeep,failed:fails.map(r=>r.out||'(full)'),first:fails[0]?.reason});
+ }
+ const status=cheapest&&cheapest.hours<=budget?'pass':'blocked';
+ return {op:'protect',name:target,status,budget,by,people,cheapest,naive,base,bestWithin,ledger,
+  total:tests.length,robust:ledger.filter(x=>x.passed===tests.length).length,
+  affordable:ledger.filter(x=>x.passed===tests.length&&x.hours<=budget).length}
+}
+function run(source,options={}){
+ const program=compile(source),f=fuel(options.limit);
+ const scenarios=program.scenarios.map(b=>{
+  const reports=b.queries.map(q=>{
+   switch(q.op){
+    case 'inspect':return inspect(b.model,q.name);
+    case 'check':return sign(b.model,q.name,q.who);
+    case 'schedule':return schedule(b.model,q.name,f);
+    case 'protect':return protect(b.model,q.name,q.people,q.hours,f)
+   }
+  });
+  return {id:b.id,reports,status:reports.some(x=>x.status==='blocked')?'blocked':reports.some(x=>x.status==='unknown')?'unknown':'pass'}
+ });
+ return {scenarios,nodes:f.nodes,backtracks:f.backtracks,calendarChecks:f.calls}
+}
+module.exports={compile,run,inspect,sign,schedule,protect,learn,fit,absent,day,cash};
+
+},
+operations:(module,require)=>{
+"use strict";
+// Coven: finite, first-order programs. All symbols live in a single namespace.
+function compile(source){
+ const tokens=[], defs=new Map(), scenarios=[], rules=[], grants=[];
+ let i=0;
+ let offset=0;
+ source.split('\n').forEach((line,n)=>{
+   for(const m of line.split('#')[0].matchAll(/[A-Za-z_]\w*|\d+|>=|<=|==|!=|\S/g))
+     tokens.push({s:m[0],n:n+1,pos:offset+m.index});
+   offset+=line.length+1;
+ });
+ const peek=()=>tokens[i]?.s, line=()=>tokens[i]?.n||tokens.at(-1)?.n||1;
+ function fail(msg,n=line()){throw Error('Line '+n+' · '+msg)}
+ function take(w){
+   const s=peek();
+   if(!s||w&&w!==s)fail('Expected '+(w||'token')+', found '+(s||'end'));
+   i++;return s;
+ }
+ const eat=w=>peek()===w&&take();
+ function id(){if(!/^[A-Za-z_]\w*$/.test(peek()||''))fail('Expected name');return take()}
+ function num(){if(!/^\d+$/.test(peek()||'')||!Number.isSafeInteger(+peek()))fail('Expected safe whole number');return +take()}
+ function positive(){let v=num();if(!v)fail('Expected positive integer');return v}
+ function define(type){
+   const n=line(),name=id();
+   if(defs.has(name))fail('Duplicate '+name,n);
+   const d={type,name,n};defs.set(name,d);return d;
+ }
+ function ref(type,env=new Map()){
+   const n=line(),s=id(),t=env.get(s)||defs.get(s)?.type;
+   if(t!==type)fail(s+' must be '+type+', got '+(t||'unknown'),n);
+   return s;
+ }
+ function list(fn){take('(');const a=[];if(peek()!==')')do{a.push(fn())}while(eat(','));take(')');return a}
+ function expr(env){
+   if(/^\d/.test(peek()||''))return {value:num()};
+   const op=take(),type=new Map([['amount','Job'],['balance','Fund'],['slots','Role'],['open','Job'],['day','Day']]).get(op);
+   if(!type)fail('Unknown expression '+op);
+   if(op==='day')return {op};
+   take('(');const x=ref(type,env);take(')');return {op,x};
+ }
+ function block(env,top=false){
+   take('{');let a=[];
+   while(!eat('}'))a.push(stmt(env,top));
+   return a;
+ }
+ function stmt(env,top){
+   const n=line(),op=take(),s={op,n},r=t=>ref(t,env);
+   switch(op){
+     case 'if':case 'assert':
+       s.l=expr(env);s.c=take();
+       if(!['==','!=','>','<','>=','<='].includes(s.c))fail('Expected comparison',n);
+       s.r=expr(env);
+       if(op==='if'){s.y=block(env);s.no=eat('else')?block(env):[]}
+       break;
+     case 'atomic':s.body=block(env);break;
+     case 'parallel':
+       take('{');s.arms=[stmt(env)];while(eat('|'))s.arms.push(stmt(env));take('}');
+       if(s.arms.length<2)fail('Need two or more arms',n);break;
+     case 'advance':break;
+     case 'leave':s.p=r('Person');break;
+     case 'assign':
+       s.role=r('Role');
+       if(eat('?')){
+         s.start=tokens[i-1].pos;
+         if(!top)fail('Choices belong directly in a scenario',n);
+         take('(');s.options=[];do{s.options.push(r('Person'))}while(!eat(')'));s.end=tokens[i-1].pos+1;
+       }else s.p=r('Person');
+       break;
+     case 'fulfill':
+       s.job=r('Job');take('by');s.role=r('Role');take('for');s.request=r('Role');break;
+     default:{
+       const f=defs.get(op);
+       if(f?.type!=='Proc'||!f.body)fail('Unknown or recursive procedure '+op,n);
+       let j=0;s.args=list(()=>r(f.params[j++]?.[1]||'no further arguments'));
+       if(j!==f.params.length)fail('Wrong arity for '+op,n);
+       s.op='call';s.f=f;
+     }
+   }
+   return s;
+ }
+ let started=false;
+ while(peek()){
+   const n=line(),k=take();
+   if(started&&k!=='scenario')fail('Scenarios must come last',n);
+   switch(k){
+     case 'person':define('Person').cap=positive();break;
+     case 'fund':define('Fund').cash=num();break;
+     case 'role':{let d=define('Role');d.p=ref('Person');break}
+     case 'apart':rules.push([ref('Role'),ref('Role'),n]);break;
+     case 'grant':grants.push([ref('Person'),ref('Role'),num(),n]);break;
+     case 'promise':{
+       let d=define('Job');d.role=ref('Role');take('for');d.request=ref('Role');d.fund=ref('Fund');d.amount=positive();take('by');d.due=positive();break}
+     case 'proc':{
+       const d=define('Proc'),env=new Map();
+       if(['if','assert','parallel','atomic','advance','leave','assign','fulfill'].includes(d.name))fail('Reserved procedure name',n);
+       d.params=list(()=>{let x=id();take(':');let t=id();
+         if(!['Role','Job','Person','Fund'].includes(t)||env.has(x))fail('Invalid parameter '+x,n);
+         env.set(x,t);return [x,t]});
+       d.body=block(env);break}
+     case 'scenario':{
+       started=true;let d=define('Scenario');d.body=block(new Map(),true);scenarios.push(d);break}
+     default:fail('Unexpected declaration '+k,n);
+   }
+ }
+ if(!started)fail('Expected scenario');
+ const all=t=>[...defs.values()].filter(d=>d.type===t);
+ return {defs,scenarios,rules,grants,people:all('Person'),roles:all('Role'),jobs:all('Job'),funds:all('Fund')};
+}
+
+function verify(m,limit=100000,postcondition){
+ const {defs,jobs,rules,grants,people,roles,funds}=m;
+ const table=(ds,key)=>Object.fromEntries(ds.map(d=>[d.name,d[key]]));
+ const fresh=()=>({day:1,owners:table(roles,'p'),cash:table(funds,'cash'),slots:table(people,'cap'),paid:new Set(),gone:new Set(),errors:[],trace:[]});
+ let fuel=limit;
+ function tick(){if(--fuel<0)throw Error('Search budget exhausted. Reduce branching or raise the limit. No verdict.')}
+ function structure(w,at){
+   const err=[];
+   for(const [a,b,n] of rules)if(w.owners[a]&&w.owners[a]===w.owners[b])
+     err.push('CONFLICT '+w.owners[a]+' holds '+a+' and '+b+' (L'+n+')');
+   for(const j of jobs)if(!w.paid.has(j.name)){
+     if(!w.owners[j.role])err.push('VACANT '+j.role+' owns '+j.name);
+     if(w.day>j.due)err.push('LATE '+j.name+' due day '+j.due);
+   }
+   for(const e of err)if(!w.errors.some(x=>x.endsWith(' · '+e)))w.errors.push(at+' · '+e);
+ }
+ const seq=(body,env)=>body.map(s=>({s,env}));
+ // A procedure call is transparent. Each guard and primitive is a scheduling point.
+ function* step(q,w,depth=0){
+   tick();if(depth>120)throw Error('Expansion limit. No verdict.');
+   if(!q.length){yield [[],w];return}
+   const [h,...rest]=q,{s,env}=h,get=x=>env.get(x)||x;
+   if(s.op==='call'){
+     let local=new Map(s.f.params.map(([x],i)=>[x,get(s.args[i])]));
+     yield* step([...seq(s.f.body,local),...rest],w,depth+1);return;
+   }
+   if(s.op==='parallel'){
+     const arms=h.arms||s.arms.map(a=>seq([a],env));
+     for(let i=0;i<arms.length;i++){
+       for(const [tail,v] of step(arms[i],w,depth+1)){
+         let left=arms.slice();left[i]=tail;left=left.filter(a=>a.length);
+         yield [left.length?[{...h,arms:left},...rest]:rest,v];
+       }
+     }
+     return;
+   }
+   if(s.op==='atomic'){
+     const pending=[[seq(s.body,env),w]];
+     while(pending.length){
+       tick();
+       const [inner,u]=pending.pop();
+       if(u.trace.length>300)throw Error('Trace limit. No verdict.');
+       if(inner.length){for(const z of step(inner,u,depth+1))pending.push(z);continue}
+       const end=structuredClone(u);
+       structure(end,'L'+s.n);
+       if(end.errors.length>w.errors.length){
+         const aborted=structuredClone(w);
+         aborted.errors=end.errors;
+         aborted.trace.push('L'+s.n+' · Rolled back · '+end.errors[w.errors.length]);
+         yield [rest,aborted];
+       }else{
+         end.trace.push('L'+s.n+' · Committed');
+         yield [rest,end];
+       }
+     }
+     return;
+   }
+   let v=structuredClone(w),at='D'+v.day+' L'+s.n;
+   const role=get(s.role),p=get(s.p),actor=v.owners[role];
+   const log=t=>v.trace.push(at+' · '+t);
+   const reject=t=>{v.errors.push(at+' · '+t);log('Denied · '+t)};
+   function val(e){
+     const x=get(e.x);
+     switch(e.op){
+       case 'amount':return defs.get(x).amount;
+       case 'day':return v.day;
+       case 'balance':return v.cash[x];
+       case 'slots':return v.slots[v.owners[x]]||0;
+       case 'open':return +!v.paid.has(x);
+       default:return e.value;
+     }
+   }
+   switch(s.op){
+     case 'if':case 'assert':{
+       let a=val(s.l),b=val(s.r),ok=({'==':a===b,'!=':a!==b,'>':a>b,'<':a<b,'>=':a>=b,'<=':a<=b})[s.c];
+       let t=a+' '+s.c+' '+b;
+       if(s.op==='assert'&&!ok)reject('ASSERT '+t);
+       else log(s.op+' '+t+' → '+ok);
+       if(s.op==='if')rest.unshift(...seq(ok?s.y:s.no,env));
+       break}
+     case 'assign':
+       if(v.gone.has(p))reject('ABSENT '+p);
+       else {v.owners[role]=p;log(role+' ← '+p)}
+       break;
+     case 'leave':
+       v.gone.add(p);
+       for(const r of roles)if(v.owners[r.name]===p)v.owners[r.name]=null;
+       log(p+' leaves');break;
+     case 'advance':
+       structure(v,at);
+       for(const j of jobs)if(!v.paid.has(j.name)&&j.due===v.day)reject('MISSED '+j.name);
+       v.day++;v.slots=table(people,'cap');log('Close day');break;
+     case 'fulfill':{
+       structure(v,at);
+       const j=defs.get(get(s.job)),buyer=defs.get(j.request).p;
+       const g=grants.find(([a,r,c])=>a===actor&&r===role&&c>=j.amount);
+       if(v.paid.has(j.name))reject('REPLAY '+j.name);
+       else if(j.request!==get(s.request))reject('REQUEST '+j.name+' requires '+j.request);
+       else if(j.role!==role)reject('OWNER '+j.name+' requires '+j.role);
+       else if(!actor)reject('VACANT '+role);
+       else if(actor===buyer)reject('SELF '+actor);
+       else if(rules.some(([a,b])=>v.owners[a]&&v.owners[a]===v.owners[b]))reject('CONFLICT at payment');
+       else if(!g)reject('LIMIT '+actor+' lacks '+role+' grant for '+j.amount);
+       else if(!v.slots[actor])reject('CAPACITY '+actor+' cannot review '+j.name);
+       else if(v.cash[j.fund]<j.amount)reject('FUNDS '+j.fund+' short by '+(j.amount-v.cash[j.fund]));
+       else {
+         v.paid.add(j.name);v.cash[j.fund]-=j.amount;v.slots[actor]--;
+         log(actor+' as '+role+' fulfills '+j.name+' '+j.amount+' for '+buyer+' · grant L'+g[3]+' ≤ '+g[2]+' · '+j.fund+' left '+v.cash[j.fund]);
+       }
+       break}
+   }
+   yield [rest,v];
+ }
+ function* plans(body,idx=0,patch=[],program=[]){
+   tick();
+   if(idx===body.length){yield {patch,program};return}
+   const s=body[idx];
+   if(s.options)for(const p of new Set(s.options))
+     yield* plans(body,idx+1,[...patch,'assign '+s.role+' '+p],[...program,{...s,p}]);
+   else yield* plans(body,idx+1,patch,[...program,s]);
+ }
+ return m.scenarios.map(d=>{
+   const results=[];
+   for(const {patch,program} of plans(d.body)){
+     const stack=[[seq(program,new Map()),fresh()]];
+     let count=0,passed=0,example,failure,codes=new Set();
+     while(stack.length){
+       tick();let [q,w]=stack.pop();
+       if(w.trace.length>300)throw Error('Trace limit. No verdict.');
+       if(q.length){for(const next of step(q,w))stack.push(next);continue}
+       count++;structure(w,'End');
+       for(const j of jobs)if(!w.paid.has(j.name))w.errors.push('End · OPEN '+j.name);
+       if(postcondition)postcondition(w);
+       if(!w.errors.length)passed++;else failure??=w;
+       example??=w;
+       for(const e of w.errors)codes.add(e.split(' · ')[1].split(' ')[0]);
+     }
+     if(!count)throw Error('Empty search. No verdict.');
+     results.push({edits:program.filter(s=>s.options).map(s=>[s.start,s.end,s.p]),patch,count,passed,ok:count===passed,codes:[...codes],witness:failure||example});
+   }
+   return {name:d.name,results};
+ });
+}
+if(typeof module!=='undefined')module.exports={compile,verify};
+
+},
+brief:(module,require)=>{
+'use strict';
+const C=require('./company');
+const initial=()=>({start:4,by:'Ava',bids:1,amount:12000,hold:10000,length:2,capacity:10,budget:14,training:'none'});
+const people=['Jules','Tess','Ben','Rae'];
+const block=(name,lines)=>'scenario '+name+' {\n  '+lines.join('\n  ')+'\n}\n';
+const modes={none:'No extra training',quick:'Full team only',double:'Two names per task',robust:'Cover every absence',within:'Most cases in budget'};
+// Recompute the choice, then emit *concrete* scenario programs so that the
+// downloaded result runs in the CLI with no knowledge of the visual interface.
+function create(source,s){
+ const decl=source.split('scenario Current')[0],settings=['capacity Rae '+s.capacity,'duration Import '+s.length];
+ const query=block('Compare',settings.concat('protect Launch against '+people.join(' ')+' within '+s.budget));
+ const compare=C.run(decl+query),r=compare.scenarios[0].reports[0];
+ const options={none:r.ledger[0],quick:r.ledger.find(x=>!x.failed.includes('(full)')),double:r.naive,robust:r.cheapest,within:r.bestWithin};
+ const selected=options[s.training],ids=selected?.ids||[];
+ const budgetOK=!!selected&&selected.hours<=s.budget;
+ const common=[...settings,'start Juniper Eli '+s.start,'record Partner '+s.bids,'amount Partner Training '+s.amount,'hold Services '+s.hold];
+ if(ids.length)common.push('take '+ids.join(' '));
+ const cases=[null,...people],program=cases.map(p=>block(p?p+'Out':'AsPlanned',common.concat(p?['away '+p+' from 1 to 10']:[],['inspect Juniper','check Partner by '+s.by,'schedule Launch']))).join('\n');
+ const answer=C.run(decl+program);
+ const [handoff,order,schedule]=answer.scenarios[0].reports;
+ const coverage=answer.scenarios.map((b,i)=>({who:cases[i],ok:b.status==='pass',schedule:b.reports[2]}));
+ const missed=coverage.filter(x=>x.schedule.status!=='pass');
+ const normal=coverage[0].ok&&budgetOK,all=coverage.every(x=>x.ok)&&budgetOK;
+ const original=C.compile(source).base;
+ const repair=(()=>{
+   if(!r.naive)return null;
+   const remaining=r.ledger.filter(l=>l.passed===r.total&&r.naive.ids.every(id=>l.ids.includes(id)));
+   return remaining[0]||null
+ })();
+ return {handoff,order,schedule,coverage,missed,normal,all,options,selected,r,repair,original,budgetOK,
+  source:decl+query+'\n'+program,stats:{checks:compare.calendarChecks,backtracks:compare.backtracks}}
+}
+module.exports={create,initial,people,modes}
+
+},
+roster:(module,require)=>{
+// Local conversion of a simple weekly ownership sheet to Coven.
+// Emit opaque names, with a separate local display legend for the sheet.
+'use strict';
+const C=require('./company');
+function inspectSheet(text){
+ const names=new Map(),accounts=new Map(),lines=[],seen=new Set();
+ const days=['Mon','Tue','Wed','Thu','Fri'];
+ const assign=(map,prefix,s)=>{
+  if(!map.has(s))map.set(s,prefix+(map.size+1));
+  return map.get(s)
+ };
+ const slot=(str,question)=>{
+  const v=days.findIndex(n=>n.toLowerCase()===str.toLowerCase())+1;
+  return v||(/^[1-5]$/.test(str)?Number(str):question&&str==='?'?'?':null)
+ };
+ const rows=text.trim().split(/\r?\n/);
+ if(rows.length>201||text.length>20000)throw Error('Try up to 200 rows and 20,000 characters.');
+ let any=false;
+ for(const [i,row] of rows.entries()){
+  const parts=row.split(row.includes('\t')?'\t':',').map(x=>x.trim());
+  const [a,p,start,end]=parts;
+  if(!i&&parts.join('|').toLowerCase()==='account|owner|start|end')continue;
+  if(!row.trim())continue;
+  const fail=t=>{throw Error('Row '+(i+1)+' · '+t)};
+  if(parts.length!==4||parts.some(s=>!s))fail('Supply account, owner, start and end.');
+  if(/[\r\n\t]/.test(a+p)||a.length>80||p.length>80)fail('Use short labels.');
+  const l=slot(start,true),r=slot(end,false);
+  if(!l||!r||l>r)fail('Use Mon through Fri in order, or ? for an unknown start.');
+  const acc=assign(accounts,'Account',a);
+  if(p==='-'){
+   if(l!==1||r!==5)fail('Use a dash only for a whole account with no listed owner, Mon to Fri.');
+   if(lines.some(k=>k.startsWith('owner '+acc+' ')))fail('This account already lists an owner.');
+   seen.add(acc);any=true;continue
+  }
+  if(seen.has(acc))fail('Remove the dash row when assigning owners.');
+  const owner=assign(names,'Person',p);
+  const key=acc+'|'+owner;
+  if(seen.has(key))fail('Only one interval per person and account. Check for duplicate rows.');
+  seen.add(key);any=true;
+  lines.push('owner '+acc+' '+owner+' from '+l+' to '+r)
+ }
+ if(!any)throw Error('Enter at least one assignment.');
+ if(names.size>40)throw Error('Use at most 40 different people.');
+ const program=['::company','calendar 5',...[...names.values()].map(n=>'person '+n),...[...accounts.values()].map(n=>'account '+n+' through 5'),...lines,'scenario Week {',...[...accounts.values()].map(n=>' inspect '+n),'}'].join('\n');
+ const reports=C.run(program).scenarios[0].reports;
+ const people=Object.fromEntries([...names].map(([a,b])=>[b,a]));
+ return {program,accounts:[...accounts.keys()],people,reports}
+}
+module.exports={inspectSheet}
+
+}},cache={};function req(n){let k=n.split("/").pop();if(!cache[k]){cache[k]={};lib[k](cache[k],req)}return cache[k].exports}
+const src={"approvals":"::company\ncalendar 1\nperson Buyer\nperson Director\naccount Client through 1\nfund Operating 100000\n# Illustrates new spend in the two lowest bands only. No RFP exception.\nrequire 2 bids from 25000\nlimit Director 90000\nlimit Buyer 90000\norder License for Client requested Buyer using Operating\nitem License Seats 24999\nbids License 0\nscenario Small {\n check License by Director\n}\nscenario TwoMissing {\n amount License Seats 30000\n check License by Director\n}\nscenario TwoReceived {\n amount License Seats 30000\n record License 2\n check License by Director\n}\nscenario Unconfirmed {\n amount License Seats 30000\n record License ?\n check License by Director\n}\nscenario Self {\n check License by Buyer\n}\n","friday":"::company\n# A two-week planning board. Day 1 is Monday and day 5 is Friday.\ncalendar 10\nperson Maya\nperson Eli\nperson Ava\nperson Nia\nperson Jules\nperson Tess\nperson Ben\nperson Rae\n\n# During launch week someone must own the Juniper account every day.\naccount Juniper through 5\naccount Harbor through 5\nowner Juniper Maya from 1 to 2\nowner Juniper Eli from 4 to 5\nowner Harbor Maya from 1 to 5\n\n# One new supplier commitment, considered before launch week.\nfund Services 50000\nreserve Services 10000\nrequire 2 bids from 25000\nlimit Maya 50000\nlimit Ava 20000\nlimit Nia 50000\norder Partner for Juniper requested Maya using Services\nitem Partner Setup 18000\nitem Partner Training 12000\nbids Partner 1\n\n# Delivery starts Monday only if the order has already cleared.\npromise Launch for Juniper by 5\npromise Renewal for Harbor by 2\ntask Import for Launch days 2 by Jules\ntask Verify for Launch days 1 by Tess after Import\ntask Train for Launch days 1 by Ben after Verify\ntask GoLive for Launch days 1 by Jules after Train\ntask Renew for Renewal days 1 by Jules\n\n# Available training before launch week. Each course adds one skill.\ncourse BillingRae hours 2 teach Rae Renew\ncourse BillingTess hours 4 teach Tess Renew\ncourse ImportRae hours 4 teach Rae Import\ncourse ImportBen hours 8 teach Ben Import\ncourse LaunchBen hours 2 teach Ben GoLive\ncourse LaunchTess hours 4 teach Tess GoLive\ncourse CheckBen hours 2 teach Ben Verify\ncourse CoachTess hours 2 teach Tess Train\n\nscenario Compare {\n  capacity Rae 10\n  duration Import 2\n  protect Launch against Jules Tess Ben Rae within 14\n}\n\nscenario AsPlanned {\n  capacity Rae 10\n  duration Import 2\n  start Juniper Eli 3\n  record Partner 2\n  amount Partner Training 12000\n  hold Services 10000\n  take BillingTess ImportRae LaunchBen CheckBen CoachTess\n  inspect Juniper\n  check Partner by Nia\n  schedule Launch\n}\n\nscenario JulesOut {\n  capacity Rae 10\n  duration Import 2\n  start Juniper Eli 3\n  record Partner 2\n  amount Partner Training 12000\n  hold Services 10000\n  take BillingTess ImportRae LaunchBen CheckBen CoachTess\n  away Jules from 1 to 10\n  inspect Juniper\n  check Partner by Nia\n  schedule Launch\n}\n\nscenario TessOut {\n  capacity Rae 10\n  duration Import 2\n  start Juniper Eli 3\n  record Partner 2\n  amount Partner Training 12000\n  hold Services 10000\n  take BillingTess ImportRae LaunchBen CheckBen CoachTess\n  away Tess from 1 to 10\n  inspect Juniper\n  check Partner by Nia\n  schedule Launch\n}\n\nscenario BenOut {\n  capacity Rae 10\n  duration Import 2\n  start Juniper Eli 3\n  record Partner 2\n  amount Partner Training 12000\n  hold Services 10000\n  take BillingTess ImportRae LaunchBen CheckBen CoachTess\n  away Ben from 1 to 10\n  inspect Juniper\n  check Partner by Nia\n  schedule Launch\n}\n\nscenario RaeOut {\n  capacity Rae 10\n  duration Import 2\n  start Juniper Eli 3\n  record Partner 2\n  amount Partner Training 12000\n  hold Services 10000\n  take BillingTess ImportRae LaunchBen CheckBen CoachTess\n  away Rae from 1 to 10\n  inspect Juniper\n  check Partner by Nia\n  schedule Launch\n}\n","handoff":"::company\ncalendar 5\nperson Maya\nperson Eli\naccount Juniper through 5\nowner Juniper Maya from 1 to 2\nowner Juniper Eli from 4 to 5\nscenario Gap {\n inspect Juniper\n}\nscenario Overlap {\n start Juniper Eli 2\n inspect Juniper\n}\nscenario Unclear {\n start Juniper Eli ?\n inspect Juniper\n}\nscenario Clear {\n start Juniper Eli 3\n inspect Juniper\n}\n","juniper":"::company\n# A two-week planning board. Day 1 is Monday and day 5 is Friday.\ncalendar 10\nperson Maya\nperson Eli\nperson Ava\nperson Nia\nperson Jules\nperson Tess\nperson Ben\nperson Rae\n\n# During launch week someone must own the Juniper account every day.\naccount Juniper through 5\naccount Harbor through 5\nowner Juniper Maya from 1 to 2\nowner Juniper Eli from 4 to 5\nowner Harbor Maya from 1 to 5\n\n# One new supplier commitment, considered before launch week.\nfund Services 50000\nreserve Services 10000\nrequire 2 bids from 25000\nlimit Maya 50000\nlimit Ava 20000\nlimit Nia 50000\norder Partner for Juniper requested Maya using Services\nitem Partner Setup 18000\nitem Partner Training 12000\nbids Partner 1\n\n# Delivery starts Monday only if the order has already cleared.\npromise Launch for Juniper by 5\npromise Renewal for Harbor by 2\ntask Import for Launch days 2 by Jules\ntask Verify for Launch days 1 by Tess after Import\ntask Train for Launch days 1 by Ben after Verify\ntask GoLive for Launch days 1 by Jules after Train\ntask Renew for Renewal days 1 by Jules\n\n# Available training before launch week. Each course adds one skill.\ncourse BillingRae hours 2 teach Rae Renew\ncourse BillingTess hours 4 teach Tess Renew\ncourse ImportRae hours 4 teach Rae Import\ncourse ImportBen hours 8 teach Ben Import\ncourse LaunchBen hours 2 teach Ben GoLive\ncourse LaunchTess hours 4 teach Tess GoLive\ncourse CheckBen hours 2 teach Ben Verify\ncourse CoachTess hours 2 teach Tess Train\n\nscenario Current {\n  inspect Juniper\n  check Partner by Ava\n  schedule Launch\n  protect Launch against Jules Tess Ben Rae within 14\n}\n\nscenario OrdinaryWeek {\n  start Juniper Eli 3\n  record Partner 2\n  take BillingRae\n  inspect Juniper\n  check Partner by Nia\n  schedule Launch\n}\n\nscenario JulesAway {\n  start Juniper Eli 3\n  record Partner 2\n  take BillingTess ImportRae LaunchBen CheckBen CoachTess\n  away Jules from 1 to 10\n  inspect Juniper\n  check Partner by Nia\n  schedule Launch\n}\n","project":"::company\n# Kramer and Jenkins, PMI, 2006. Exhibit 5 as precedence constraints.\n# Separate resources keep the example free of staffing conflicts.\ncalendar 20\nperson One\nperson Two\nperson Three\nperson Four\nperson Five\nperson Six\naccount Site through 20\npromise Completion for Site by 16\ntask A for Completion days 5 by One\ntask B for Completion days 6 by Two after A\ntask C for Completion days 3 by Three after A\ntask D for Completion days 4 by Four after B\ntask E for Completion days 2 by Five after B C\ntask F for Completion days 1 by Six after D E\nscenario Published {\n schedule Completion\n}\nscenario DelayC {\n duration C 8\n schedule Completion\n}\nscenario DelayB {\n duration B 7\n schedule Completion\n}\n","rotation":"::company\n# Each planning slot represents one week. At most one week in four per person.\ncalendar 4\nperson A capacity 1\nperson B capacity 1\nperson C capacity 1\nperson D capacity 1\nperson E capacity 1\nperson F capacity 1\nperson G capacity 1\nperson H capacity 1\naccount Duty through 4\npromise WeekOne for Duty by 1\npromise WeekTwo for Duty by 2\npromise WeekThree for Duty by 3\npromise WeekFour for Duty by 4\ntask Primary1 for WeekOne days 1 by A B C D E F G H\ntask Secondary1 for WeekOne days 1 by A B C D E F G H\ntask Primary2 for WeekTwo days 1 by A B C D E F G H after Primary1\ntask Secondary2 for WeekTwo days 1 by A B C D E F G H after Secondary1\ntask Primary3 for WeekThree days 1 by A B C D E F G H after Primary2\ntask Secondary3 for WeekThree days 1 by A B C D E F G H after Secondary2\ntask Primary4 for WeekFour days 1 by A B C D E F G H after Primary3\ntask Secondary4 for WeekFour days 1 by A B C D E F G H after Secondary3\nscenario Eight {\n schedule WeekFour\n}\nscenario Seven {\n away H from 1 to 4\n schedule WeekFour\n}\n"},tests={
+  "ownership": {
+    "cases": 25,
+    "shortcutErrors": 16
+  },
+  "spend": {
+    "cases": 960,
+    "splittingErrors": 96
+  },
+  "schedule": {
+    "cases": 360,
+    "shortcutErrors": 51
+  },
+  "coverage": {
+    "regular": {
+      "passed": 1280,
+      "successes": 24,
+      "cheapest": 14
+    },
+    "restricted": {
+      "passed": 1280,
+      "successes": 18,
+      "cheapest": 16
+    },
+    "repairHours": 4
+  },
+  "anchors": {
+    "PMI": [
+      16,
+      16,
+      17
+    ],
+    "rotation": [
+      "pass",
+      "blocked"
+    ],
+    "bids": [
+      "pass",
+      "blocked",
+      "pass",
+      "unknown",
+      "blocked"
+    ],
+    "handoff": [
+      "blocked",
+      "blocked",
+      "unknown",
+      "pass"
+    ]
+  },
+  "negatives": 14
+}
+;
+'use strict';
+const C=req('company'),B=req('brief'),$=id=>document.getElementById(id),money=C.cash;
+let s=B.initial(),b=B.create(src.juniper,s),out='Jules',file='live',draft=null,answer='';
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pages=['brief','handoff','purchase','deadline','backup','questions','sources','code'];
+const page=()=>pages.includes(location.hash.slice(1))?location.hash.slice(1):'brief';
+const arr=n=>Array.from({length:n},(_,i)=>i+1);
+const label={Renew:'Harbor renewal',Import:'Data move',Verify:'Data check',Train:'Client training',GoLive:'Go live'};
+const day=d=>(d>5?'next ':'')+['Monday','Tuesday','Wednesday','Thursday','Friday'][(d-1)%5];
+const chip=(v,title)=>'<span class="chip '+v+'">'+(title||({pass:'Ready',unknown:'Confirm',blocked:'Blocked'})[v])+'</span>';
+const dot=v=>'<i class="dot '+(v==='pass'?'ok':v)+'"></i>';
+const jump=(k,t)=>'<a class="inline" href="#'+k+'">'+t+' →</a>';
+const act=(id,t,cls='')=>'<button data-act="'+id+'" class="'+cls+'">'+t+'</button>';
+const heading=(version,title)=>'<div class="cap">'+version+'</div><h2>'+title+'</h2>';
+const table=(head,rows,extra='')=>'<div class="wide"><table class="'+extra+'"><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>typeof v==='object'?'<td class="'+v.cls+'">'+v.value+'</td>':'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const details=(t,c)=>'<details><summary>'+t+'</summary>'+c+'</details>';
+const note=(t,status='')=>'<div class="note padtop '+status+'">'+t+'</div>';
+const card=(a,d=false)=>'<section class="'+(d?'dark':'card')+'">'+a+'</section>';
+const pair=(a,d)=>'<div class="grid">'+card(a)+card(d)+'</div>';
+const status=x=>x?'pass':'blocked';
+const field=(id,prompt,options)=>'<label class="control"><span>'+prompt+'</span><select id="f-'+id+'" data-field="'+id+'">'+options.map(([value,text])=>'<option value="'+value+'" '+(String(s[id])===String(value)?'selected':'')+'>'+text+'</option>').join('')+'</select></label>';
+const choices=(key,rows,sel)=>'<div class="choices">'+rows.map(([v,t])=>'<button class="'+(v===sel?'pick':'')+'" aria-pressed="'+(v===sel)+'" data-key="'+key+'" data-value="'+v+'">'+t+'</button>').join('')+'</div>';
+function training(){
+ return field('training','Training plan',Object.entries(B.modes).map(([k,t])=>[k,t+(b.options[k]?' · '+b.options[k].hours+'h':' · impossible')]))
+}
+const hours=()=>field('budget','Training hours available before Monday',[0,2,4,8,10,12,14,16,18,24].map(t=>[t,t+' hours']));
+function handoffText(){
+ const x=b.handoff.first;
+ if(!x)return 'Maya owns Monday and Tuesday. Eli takes over on Wednesday.';
+ return x.status==='gap'?'Nobody owns '+day(x.d)+'.':x.status==='unknown'?'Eli’s start date is unconfirmed.':x.known.join(' and ')+' both own '+day(x.d)+'.'
+}
+function purchaseText(){
+ const z=b.order,errors=[];
+ if(z.who==='Maya')errors.push('Maya requested it');
+ if(z.limit<z.amount)errors.push(z.who+'’s limit is '+money(z.limit));
+ if(z.amount>z.available)errors.push('only '+money(z.available)+' is free');
+ if(z.checks[3].status!=='pass')errors.push(z.bids===null?'confirm the bid count':(z.required-z.bids)+' more bid'+(z.required-z.bids>1?'s':'')+' needed');
+ if(!errors.length)return z.who+' can sign under the modeled rules.';
+ return errors.map(t=>t[0].toUpperCase()+t.slice(1)+'.').join(' ')
+}
+const when=x=>x.earliest?'Earliest finish is '+day(x.earliest)+'.':'No finish in the next ten workdays.';
+function why(x){
+ const r=x.reason;
+ if(!r)return 'This calendar keeps Harbor’s renewal on time and meets Juniper’s deadline.';
+ if(r.kind==='capacity')return r.pool.join(' and ')+' need'+(r.pool.length===1?'s':'')+' '+r.demand+' workdays by '+day(r.cutoff)+', with only '+r.supply+' available. The conflicting tasks are '+r.tasks.map(k=>label[k]).join(' and ')+'.';
+ if(r.kind==='qualification')return 'Nobody available is trained for '+label[r.task].toLowerCase()+'.';
+ if(r.kind==='sequence')return 'Even with unlimited staffing, the launch takes '+x.dependencyOnly+' working days in sequence. Adding a backup cannot make it fit in five.';
+ return 'No assignment fits the available dates and skills by Friday.'
+}
+const roster=p=>p?p+' away':'Full team';
+function coverageText(){
+ if(!b.selected)return 'No plan of this kind can meet the deadline. Showing untrained staff.';
+ if(!b.budgetOK)return 'Requires '+(b.selected.hours-s.budget)+' more training hours.';
+ if(!b.missed.length)return 'All four individual absences are covered.';
+ if(b.missed.length===5)return 'Even full staffing misses Friday.';
+ const names=b.missed.map(x=>x.who).filter(Boolean);
+ return names.length===4?'Every absence breaks the schedule.':'Friday slips if '+names.join(' or ')+' is out.'
+}
+const four=()=>[b.handoff.status,b.order.status,status(b.schedule.status==='pass'&&b.budgetOK),status(!b.missed.length&&b.budgetOK)];
+function home(){
+ const sections=[
+ ['handoff','Who owns Juniper each day?',handoffText()],
+ ['purchase','Who can sign the '+money(b.order.amount)+' order?',purchaseText()],
+ ['deadline','Can we deliver without bumping Harbor?',when(b.schedule)+(b.budgetOK?'':' Check the training budget.')],
+ ['backup','What if one person is out?',coverageText()]];
+ const left=heading('Decision brief','Four checks before we commit')+sections.map(([key,t,a],i)=>'<a class="linkrow" href="#'+key+'"><span class="index">0'+(i+1)+'</span><span><b>'+t+'</b><small>'+a+'</small></span>'+chip(four()[i])+'</a>').join('');
+ const opt=b.options;
+ const right=heading('What would it take?',b.all?'A conditional yes':b.normal?'Ready with the full team':!b.options.quick?'Friday is out of reach':'A path to Friday')+
+ '<p>Before Monday, confirm the handoff, collect any missing bids, get a valid signature and finish the chosen training.</p>'+
+ '<div class="line"><h3>With everyone present</h3><p>'+(opt.quick?'At least '+opt.quick.hours+' training hours.':'No training package meets Friday.')+'</p></div>'+
+ '<div class="line"><h3>With any one person out</h3><p>'+(opt.robust?'At least '+opt.robust.hours+' training hours across the team.':'No package covers every absence.')+'</p></div>'+
+ '<div class="line"><p class="muted">“Preview a fix” changes the handoff, assumes two bids and Nia’s signature, and tries the least training that covers all four absences. It keeps your amounts, staffing limits and deadlines.</p></div>';
+ return '<div class="grid">'+card(left)+card(right,true)+'</div><div class="padtop">'+card('<div class="row between"><div><h3>What would you ask in your own company?</h3><p class="muted">Ten questions about customers, money, people and commitments, with the records to check.</p></div>'+jump('questions','Open the guide')+'</div>')+'</div>'
+}
+let sheet='Account,Owner,Start,End\nJuniper,Maya,Mon,Tue\nJuniper,Eli,Thu,Fri\nHarbor,Maya,Mon,Fri\nCedar,Jo,Mon,Wed\nCedar,Lee,Wed,Fri';
+function sheetResult(){
+ try{
+  const x=req('roster').inspectSheet(sheet);
+  const attention=x.reports.filter(r=>r.status!=='pass').length;
+  return '<p><b>'+attention+' of '+x.reports.length+' accounts need attention.</b></p>'+table(['Account','Mon','Tue','Wed','Thu','Fri'],x.reports.map((r,i)=>[esc(x.accounts[i]),...r.days.map(t=>t.status==='covered'?esc(x.people[t.known[0]]):chip(t.status==='unknown'?'unknown':'blocked',({unknown:'Check',overlap:'Overlap',gap:'Gap'})[t.status]))]))+
+  '<p class="muted padtop">Only the accounts you listed were checked. Exported source replaces labels with numbered IDs in order of first appearance.</p><div class="padtop">'+act('export-sheet','Save coded roster')+'</div>'
+ }catch(e){return note('No verdict · '+esc(e.message),'blocked')}
+}
+function sheetView(){
+ return '<div class="padtop" id="weekly">'+card(heading('Try your own week','Does every account have one owner?')+
+ '<p>Paste four columns from a spreadsheet using tabs or commas. Use one row per account and owner. Include every in-scope account. This separate check stays in your browser and leaves the launch example unchanged.</p>'+
+ '<label class="control"><span>Account, Owner, Start, End</span><textarea id="sheet" spellcheck="false" autocomplete="off">'+esc(sheet)+'</textarea></label>'+
+ '<p class="muted">Dates include both endpoints. Use Mon through Fri, or ? for an unconfirmed start. To include an account with no owner enter its name followed by ,-,Mon,Fri. Labels are case sensitive. Use up to 40 people. Avoid sensitive information.</p>'+
+ '<div class="row padtop">'+act('sheet','Check the week','primary')+act('clear','Clear data')+'</div><div class="padtop" id="sheet-result">'+sheetResult()+'</div>')+'</div>'
+}
+
+function handoff(){
+ const days=b.handoff.days.map(t=>'<div class="day '+t.status+'"><small>'+t.day+'</small><b>'+({gap:'Nobody',covered:t.known[0],overlap:'Both',unknown:'Check'})[t.status]+'</b></div>').join('');
+ const text=heading('0.9 · Ownership','If Juniper calls on Wednesday, who answers?')+
+ '<p>Maya is responsible through Tuesday. Eli will take over the account. We need exactly one person accountable on each workday.</p><div class="daygrid">'+days+'</div>'+
+ note(handoffText(),b.handoff.status)+
+ '<p class="muted padtop">Multiple people can help. The owner makes sure the customer gets an answer.</p>'+
+ details('Why check every day?','<p>If Eli starts Thursday, a Friday-only check passes. A customer escalation on Wednesday would have no accountable owner. Starting Tuesday instead creates overlapping responsibility.</p>');
+ return pair(text,'<h3>Move the handoff</h3>'+field('start','Eli takes responsibility starting',[[1,'Monday'],[2,'Tuesday'],[3,'Wednesday'],[4,'Thursday'],[5,'Friday'],['?','Not confirmed']])+
+ '<p class="muted">“Not confirmed” means the roster is incomplete. We need evidence before calling that a gap.</p><div class="padtop">'+act('owner','Try Wednesday','primary')+'</div><div class="line">'+jump('purchase','Check the purchase')+'</div><div class="line">'+act('open-sheet','Check your own roster ↓')+'</div>')+sheetView()
+}
+function purchase(){
+ const z=b.order;
+ const text=heading('0.10 · Spending','Can '+s.by+' sign this order?')+
+ '<p>One supplier quoted two line items for Juniper. Our policy applies to the entire commitment.</p>'+
+ '<div class="space">'+table(['Setup','Training','Total commitment'],[[money(18000),money(s.amount),'<b>'+money(z.amount)+'</b>']])+'</div>'+
+ table(['Check','Evidence','Result'],z.checks.map(x=>[x.name,x.message,chip(x.status,x.status==='pass'?'Pass':undefined)]))+
+ note(purchaseText(),z.status)+
+ '<p class="muted padtop">'+(z.individual&&z.amount>z.limit?'Each line fits '+s.by+'’s limit alone. The combined order does not. ':'')+'Eligible independent signers — '+(z.signers.join(', ')||'no one')+'. A passing check does not execute a purchase.</p>'+
+ details('Which rules are we applying?','<p>The supplier order needs two bids at $25,000 or more. Maya requested it, so she cannot sign. Ava’s limit is $20,000. Nia’s is $50,000. The services fund starts with $50,000. We deduct existing reservations before checking this one order.</p>');
+ const controls='<h3>Test another approval</h3>'+field('by','Proposed signer',[['Ava','Ava · manager'],['Nia','Nia · director'],['Maya','Maya · requester']])+
+ field('bids','Vendor bids on file',[[0,'None'],[1,'One'],[2,'Two'],['?','Not confirmed']])+
+ field('amount','Supplier training quote',[1000,2000,6999,7000,12000,24000,35000].map(v=>[v,money(v)]))+
+ field('hold','Money reserved for other work',[0,10000,20000,25000,35000].map(v=>[v,money(v)]))+
+ act('buy','Try Nia and two bids','primary')+
+ '<div class="line">'+jump('deadline','See the calendar')+'</div>';
+ return pair(text,controls)
+}
+function calendar(x){
+ if(!x.plan)return '';
+ const last=Math.max(5,...x.plan.map(v=>v.end));
+ return table(['Work',...arr(last).map(i=>C.day(i))],x.plan.slice().sort((a,b)=>(b.task==='Renew')-(a.task==='Renew')||a.start-b.start).map(t=>
+ ['<b>'+label[t.task]+'</b><small>'+t.worker+'</small>',...arr(last).map(d=>{
+  const busy=d>=t.start&&d<=t.end;
+  return {cls:busy?'busy '+(t.task==='Renew'?'renew':d>5?'late':''):(d===5?'due':''),value:busy?t.worker:'·'}
+ })]),'calendar');
+}
+function deadline(){
+ const x=b.schedule;
+ const text=heading('0.11 · Delivery',when(x))+
+ '<p>Juniper needs a data move, a check, client training and a launch, in that order. Harbor’s renewal must be done by Tuesday. Each person can work on one task at a time.</p>'+
+ note(why(x),x.status)+'<div class="padtop">'+calendar(x)+'</div>'+
+ '<p class="muted padtop">The calendar shows the earliest workable finish, even when it runs late. Blue marks Harbor. We assume the supplier is cleared and training is complete before Monday.</p>'+
+ details('Why the dependency list is insufficient','<p>The Juniper tasks alone take '+x.dependencyOnly+' days. Coven also checks who is free to do each task. It holds Harbor’s deadline fixed while finding the earliest Juniper finish.</p>');
+ const controls='<h3>Change the work</h3>'+
+ field('length','Data move duration',[[1,'One day'],[2,'Two days'],[3,'Three days']])+training()+hours()+
+ '<p class="muted">'+(b.options.quick?'The cheapest way to make Friday with everyone present costs '+b.options.quick.hours+' hours.':'No course combination makes a six-day sequence fit in five days.')+'</p>'+
+ '<div class="padtop">'+act('quick','Try the cheapest full-team plan','primary')+'</div>'+
+ (!b.budgetOK?note(coverageText(),'blocked'):'')+'<div class="line">'+jump('backup','Check for absences')+'</div>';
+ return pair(text,controls)
+}
+function courses(t){
+ if(!t)return '<p>There is no such training plan for this calendar. Showing the untrained roster.</p>';
+ if(!t.ids.length)return '<p>No one has been cross-trained.</p>';
+ return table(['Train','New skill','Hours'],t.ids.map(id=>{const c=b.original.courses[id];return [c.worker,label[c.task],c.hours]}))
+}
+function backup(){
+ const r=b.r,person=b.coverage.find(x=>x.who===out),x=person.schedule;
+ const changes=b.repair&&r.cheapest?b.repair.hours-r.cheapest.hours:0;
+ const title=r.cheapest?'Cover all four absences in '+r.cheapest.hours+' training hours.':'Training alone cannot save Friday.';
+ const list=Object.keys(B.modes).map(k=>{
+  let v=b.options[k];
+  if(!v)return [B.modes[k],'—','Impossible','—'];
+  let z=r.ledger.find(y=>y.ids.join()===v.ids.join());
+  return [B.modes[k]+(k===s.training?' ✓':''),v.hours,z.passed+' / '+r.total,z.failed.map(x=>x==='(full)'?'full team':x).join(', ')||'None']
+ });
+ const left=heading('0.12 · Continuity',title)+
+ '<p>Choose training before the week starts. On Monday morning, the team learns who is out and can rearrange the work. Test each person separately.</p>'+
+ '<div class="space">'+table(['Plan','Hours','Cases passed','Cases that fail'],list)+'</div>'+
+ '<p class="muted">Five cases include the full team and four single absences. These are checks of the delivery calendar. The hour budget and other approvals are separate.</p>'+
+ (changes>0?note('Buying the two-names plan first and adding courses later takes at least <b>'+b.repair.hours+' hours</b>. Choosing the right mix upfront saves '+changes+' hours.'):'')+
+ '<div class="line"><h3>Replay the selected plan</h3>'+choices('out',b.coverage.map(v=>[v.who||'full',roster(v.who)]),out||'full')+
+ note('<b>'+roster(out)+' · '+when(x)+'</b> '+why(x),x.status)+calendar(x)+'</div>'+
+ details('Inspect the search','<p>Coven checked '+r.ledger.length+' combinations across '+b.stats.checks+' calendars. '+r.robust+' combinations cover all five cases. '+r.affordable+' fit your training budget and cover all five. The solver backtracked '+b.stats.backtracks+' times inside the calendars.</p><p>'+act('log','Save the comparison table')+'</p>');
+ const right='<h3>Which backup is worth it?</h3>'+training()+hours()+field('capacity','Rae’s total time available',[[10,'Available throughout'],[1,'One day only']])+
+ '<div class="choices">'+act('double','Test two names')+act('robust','Test full coverage','primary')+'</div>'+
+ note(coverageText(),four()[3])+'<div class="line"><h4>Selected training</h4>'+courses(b.selected)+'</div>'+
+ '<div class="line">'+jump('brief','Review the decision')+'</div>';
+ return pair(left,right)
+}
+function questions(){
+ const rows=[
+ ['Who owns a customer after a handoff?','A renewal is at risk during a reorganization. List every day between the old and new assignments. Flag dates with no clear owner.','Customer list, outgoing and incoming owners, effective dates and leave.','handoff'],
+ ['Who can say yes to a purchase?','A supplier sends a split quote. Check the whole commitment against the signer’s authority, independence and remaining budget.','Quote, requester, approval limits, reserved spend and bid records.','purchase'],
+ ['Can Sales promise a delivery date?','Work backward from a launch. Can the same people still meet their earlier promises?','Job durations, deadlines, dependencies, skills and availability.','deadline'],
+ ['What breaks if someone is out?','Try each absence separately. Can another qualified person actually do the work on the right day?','Coverage roster, available days and other assigned work.','backup'],
+ ['Where would a hire or extra help matter?','Remove one constraint at a time. If the data move takes three days, a second specialist cannot shorten the six-day sequence to Friday under these rules. Model a candidate explicitly to test capacity.','Qualified staff, duration estimates and which work can be split. Hiring lead time and cost need a separate evaluation.','deadline'],
+ ['Which responsibility should we duplicate first?','Compare the cheapest training for an ordinary week with training that also works during leave. Check whether two jobs depend on the same backup.','Courses, skills gained, training time and deadlines.','backup'],
+ ['Which commitments would a reorganization put at risk?','Compare owner gaps, qualified staff and delivery dates before and after a change. Actual adoption of the new responsibilities needs follow-up.','Effective dates, live commitments and a proposed roster.','handoff'],
+ ['Which team is waiting on whom?','Use dependencies to identify the next required handoff. Measuring actual waiting time needs arrival, ready, start and completion events.','Workflow and event timestamps. The current planner provides a schedule, not a historical delay diagnosis.','deadline'],
+ ['Are we counting the same budget twice?','Subtract approved reservations from the budget before considering a new order. Checking a live portfolio also requires a complete ledger and consistent order identifiers.','Fund balance, reservations and open commitments.','purchase'],
+ ['Which project should we stop?','First identify the promises in conflict. To choose between them, compare customer impact, penalties and strategic value. Coven preserves both deadlines here. It cannot decide whose interests should come first.','Decision rights, customer contracts, value estimates and explicit priorities.',null]
+ ];
+ return card(heading('Manager’s guide','Ten questions worth asking')+'<p>Open any question to see what to check and where Coven can help. I chose these for practical consequences and ease of verification. The order reflects those choices, not survey results.</p><div class="padtop">'+rows.map(([q,a,e,k],i)=>'<details '+(i===0?'open':'')+'><summary>'+(i+1)+'. '+q+'</summary><p>'+a+'</p><p><b>Records to gather</b><br>'+e+'</p><p>'+(k?jump(k,i<4?'Test this question':'Explore part of the question'):'Requires a management judgment beyond the current model.')+'</p></details>').join('')+'</div>')+
+ '<div class="padtop">'+card(heading('Beyond the launch','What else belongs on the executive agenda?')+
+ '<p>These four questions require evidence beyond the launch example.</p>'+
+ details('Are we funding our stated priorities?','<p>Map project spending and staffing to the top three objectives. Start with the largest project that has no matching objective. Ask what obligation or outcome justifies keeping it.</p>')+
+ details('What happens if our biggest customer or supplier leaves?','<p>List the revenue, margin, replacement time, contractual terms and downstream commitments that depend on that relationship. Try a delay as well as a complete loss.</p>')+
+ details('Are our incentives rewarding the wrong outcome?','<p>If support tickets close faster, check reopened cases and repeat contacts too. Rising closures alone cannot tell you whether customer problems were solved.</p>')+
+ details('Who can authorize an emergency exception?','<p>Identify who can request, approve and independently review an exception. Check when it expires and whether someone actually reviewed the last one.</p>'))+'</div>'
+}
+function sources(){
+ const external=(url,t)=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+t+' ↗</a>';
+ return card(heading('Model boundaries','What came from practice?')+
+ '<p>Juniper and Harbor, the people, deadlines, quotes, job durations and training costs are fictional. The program uses the following public rules and worked examples as checks.</p>'+
+ '<h3 class="padtop">One accountable owner</h3><p>'+external('https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/','GitLab’s DRI guide')+' describes one accountable individual and cases needing additional approvals. We chose one named owner per workday. An unknown start date requires confirmation.</p>'+
+ '<h3 class="padtop">Buying rules</h3><p>'+external('https://handbook.gitlab.com/handbook/finance/procurement/','GitLab’s procurement guide')+' lists a two-bid requirement for new spend in its $25K–$100K quick-bid band. We use the two lowest bands as an illustration and choose our own signers, amounts, aggregation and budget rules. A passing check covers only the listed conditions.</p>'+
+ '<h3 class="padtop">Calendar arithmetic</h3><p>'+external('https://www.pmi.org/learning/library/critical-path-method-calculations-scheduling-8040','Kramer and Jenkins, Exhibit 5')+' gives six activities and a 16-day project. Coven reproduces the duration and path A, B, D, F. In our launch, workers also have limited time. Tasks use consecutive working days and one qualified person. No interruptions, overtime, funding delays or duration uncertainty are inferred.</p>'+
+ '<h3 class="padtop">Staffing and fallback</h3><p>'+external('https://sre.google/sre-book/being-on-call/','Google’s Being On-Call')+' derives a minimum of eight for two simultaneous duties at a 25% individual limit. Coven checks a four-week version. The launch uses separate staffing assumptions. Training occurs before Monday. Each listed course is assumed sufficient. The delivery team learns of one absence before work starts.</p>'+
+ '<h3 class="padtop">What a pass means</h3><p>The stated rules permit the plan. They cannot establish actual customer consent, enforce authority, prove competence or guarantee delivery. No change leaves this page. Keep the funding, ownership and calendar checks together before making a promise.</p><div class="line">'+jump('code','Inspect the programs')+'</div>')
+}
+const sourceText=()=>file==='live'?b.source:src[file];
+function execute(text){
+ try{
+  const r=C.run(text);
+  return r.scenarios.map(t=>t.id+' · '+t.status.toUpperCase()+'\n'+t.reports.map(x=>{
+   const prefix='  '+x.op+' '+x.name+' · '+x.status+'\n';
+   switch(x.op){
+    case 'inspect':return prefix+x.days.map(d=>'    '+d.day+' · '+d.status+' '+d.known.join(', ')).join('\n');
+    case 'check':return prefix+'    '+money(x.amount)+' · '+x.who+'\n'+x.checks.map(y=>'    '+y.status+' · '+y.message).join('\n');
+    case 'schedule':return prefix+'    Earliest slot '+(x.earliest||'unavailable')+' · due '+x.by+'\n'+(x.reason?'    '+JSON.stringify(x.reason)+'\n':'')+(x.plan||[]).map(a=>'    '+a.task+' · '+a.worker+' · '+a.start+'–'+a.end).join('\n');
+    case 'protect':return prefix+'    '+x.robust+' of '+x.ledger.length+' plans cover all cases.\n    '+(x.cheapest?'Minimum '+x.cheapest.hours+'h · '+x.cheapest.ids.join(', '):'No solution.');
+   }
+  }).join('\n')).join('\n\n')
+ }catch(e){return 'No verdict · '+e.message}
+}
+function code(){
+ const names={live:'Your current launch plan',juniper:'Original launch and alternatives',handoff:'Account handoff',approvals:'Signing rules',project:'Published project schedule',rotation:'Published staffing example'};
+ const text=draft??sourceText();
+ return heading('Workbench','Run an organization program')+'<p>The controls generate executable scenarios. The Compare scenario searches for training plans. AsPlanned runs your selection. Each scenario starts fresh. Changing the code here only affects this run.</p>'+
+ '<div class="grid equal padtop">'+card('<div class="row"><select aria-label="Example" id="file">'+Object.entries(names).map(([k,v])=>'<option value="'+k+'" '+(file===k?'selected':'')+'>'+v+'</option>').join('')+'</select>'+act('restore','Restore')+'</div><textarea aria-label="Program" id="source" spellcheck="false">'+esc(text)+'</textarea><div class="row">'+act('run','Run program','primary')+act('save','Save source')+'</div>')+
+ card('<h3>Result</h3><pre id="result">'+esc(answer||execute(text))+'</pre><p class="muted">A blocked example is a valid result. A syntax error or exhausted search yields no verdict. Use small, trusted inputs.</p>')+'</div>'+
+ details('How was this checked?','<p>We checked '+tests.ownership.cases+' handoff configurations and '+tests.spend.cases+' purchase cases. A separate scheduler checked '+tests.schedule.cases+' calendars plus '+(tests.coverage.regular.passed+tests.coverage.restricted.passed)+' backup scenarios. These are correctness checks on modeled worlds. The kit includes the source, comparisons, reference cases and documentation.</p>')
+}
+function render(){
+ const p=page(),business=pages.indexOf(p)<5;
+ $('heading').hidden=!business;
+ $('nav').innerHTML=pages.slice(0,5).map((k,j)=>'<a href="#'+k+'" '+(k===p?'class="current" aria-current="page"':'')+'>'+(j?dot(four()[j-1]):'')+['Brief','Handoff','Purchase','Deadline','Backup'][j]+'</a>').join('');
+ $('banner').className=b.all?'ok':'';
+ $('banner').innerHTML=b.all?'<b>Conditional yes.</b><span>The plan covers all five staffing cases if the approvals and training happen before Monday.</span>':b.normal?'<b>Yes with the full team.</b><span>'+coverageText()+'</span>':'<b>Don’t promise Friday yet.</b><span>'+[b.handoff.status!=='pass'?'Confirm the handoff.':'',b.order.status!=='pass'?'Resolve the supplier order.':'',b.schedule.status!=='pass'?'The work runs past Friday.':'',!b.budgetOK?coverageText():''].filter(Boolean).join(' ')+'</span>';
+ $('panel').innerHTML=({brief:home,handoff,purchase,deadline,backup,questions,sources,code})[p]();
+}
+const download=(name,text)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+function update(change,focus){
+ Object.assign(s,change);b=B.create(src.juniper,s);
+ if(file==='live'&&draft===null)answer='';
+ render();if(focus)$(focus)?.focus({preventScroll:true})
+}
+$('reset').onclick=()=>{out='Jules';update(B.initial())};
+$('repair').onclick=()=>update({start:3,by:'Nia',bids:2,training:'robust'});
+$('panel').oninput=e=>{if(e.target.id==='sheet'){sheet=e.target.value;$('sheet-result').textContent='Press Check the week to refresh.'}if(e.target.id==='source'){draft=e.target.value;answer='Edited. Run again to refresh.';$('result').textContent=answer}};
+$('panel').onchange=e=>{
+ const t=e.target,id=t.dataset.field;
+ if(id)update({[id]:Number.isNaN(Number(t.value))?t.value:+t.value},t.id);
+ if(t.id==='file'){file=t.value;draft=null;answer='';render()}
+};
+$('panel').onclick=e=>{
+ const t=e.target.closest('button');if(!t)return;
+ const {act:a,key,value}=t.dataset;
+ if(key==='out'){out=value==='full'?null:value;render();return}
+ if(a==='open-sheet')$('weekly').scrollIntoView();
+ if(a==='sheet')$('sheet-result').innerHTML=sheetResult();
+ if(a==='clear'){sheet='';$('sheet').value='';$('sheet-result').replaceChildren()}
+ if(a==='export-sheet')download('roster.coven',req('roster').inspectSheet(sheet).program);
+ if(['quick','double','robust'].includes(a)){update({training:a});return}
+ if(a==='owner')update({start:3});
+ if(a==='buy')update({by:'Nia',bids:2});
+ if(a==='restore'){draft=null;answer='';render()}
+ if(a==='run')$('result').textContent=answer=execute($('source').value);
+ if(a==='save')download(file+'.coven',$('source').value);
+ if(a==='log')download('training.csv',['hours,passed,fails,training',...b.r.ledger.map(x=>[x.hours,x.passed,x.failed.join(' '),x.ids.join(' ')].join(','))].join('\n'))
+};
+if(location.protocol==='file:'||location.pathname.endsWith('Coven-012.html'))$('kit').hidden=true;
+window.onhashchange=()=>{render();window.scrollTo(0,0)};
+render();
+
+})();</script>
+</body></html>

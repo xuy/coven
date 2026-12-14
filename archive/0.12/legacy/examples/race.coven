@@ -1,0 +1,30 @@
+# A shared queue receives two different claims.
+person Kim 1
+person Rob 1
+person Mia 1
+fund Float 800
+role Intake Mia
+role Review Kim
+grant Kim Review 500
+grant Rob Review 500
+promise East Review for Intake Float 300 by 1
+promise West Review for Intake Float 500 by 1
+
+proc route(x:Job) {
+  if slots(Review) == 0 {
+    assign Review Rob
+  }
+  fulfill x by Review for Intake
+}
+
+scenario Sequential {
+  route(East)
+  route(West)
+  assert balance(Float) == 0
+}
+scenario Concurrent {
+  parallel { route(East) | route(West) }
+}
+scenario Serialized {
+  parallel { atomic { route(East) } | atomic { route(West) } }
+}

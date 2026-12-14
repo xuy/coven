@@ -1,0 +1,47 @@
+# Ada has two review slots. Each replacement has one.
+person Ada 2
+person Ben 1
+person Cy 1
+person Dev 1
+person Eli 1
+fund Cash 14000
+role Buyer Dev
+role Payroll Ada
+role Vendor Ada
+role Audit Eli
+apart Buyer Payroll
+apart Buyer Vendor
+apart Audit Payroll
+apart Audit Vendor
+
+# Independent credentials stay with the person.
+grant Ada Payroll 9000
+grant Ada Vendor 5000
+grant Ben Payroll 9000
+grant Ben Vendor 5000
+grant Cy Vendor 5000
+grant Eli Vendor 5000
+
+promise Wages Payroll for Buyer Cash 9000 by 1
+promise Rent Vendor for Buyer Cash 5000 by 1
+
+proc settle(item:Job, desk:Role) {
+  fulfill item by desk for Buyer
+}
+
+scenario Today {
+  parallel { settle(Wages, Payroll) | settle(Rent, Vendor) }
+  advance
+}
+scenario Departure {
+  leave Ada
+  parallel { settle(Wages, Payroll) | settle(Rent, Vendor) }
+  advance
+}
+scenario Search {
+  leave Ada
+  assign Payroll ?(Ben Cy Eli)
+  assign Vendor ?(Ben Cy Eli)
+  parallel { settle(Wages, Payroll) | settle(Rent, Vendor) }
+  advance
+}

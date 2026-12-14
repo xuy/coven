@@ -1,0 +1,6 @@
+# Four identical public answers. Each unobserved key is binary.
+axis i = 4;
+input answer[i];
+latent key = {-1,1};
+estimate consensus = abs(sum(i,answer[i])) / 4;
+measure accuracy = count(i,answer[i] == key) / 4;

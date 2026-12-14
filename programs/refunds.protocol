@@ -1,0 +1,16 @@
+::protocol
+ask Billing in 0
+  seal Registry
+    on * do Decline
+  end
+else
+  ask Warehouse in 0
+    seal Registry
+      on * do Decline
+    end
+  else
+    seal Registry
+      on * do Refund
+    end
+  end
+end

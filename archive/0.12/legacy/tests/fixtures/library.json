@@ -1,0 +1,615 @@
+[
+ {
+  "id": 1,
+  "title": "Cognitive social structures",
+  "year": 1987,
+  "author": "Krackhardt",
+  "doi": "10.1016/0378-8733(87)90009-8",
+  "topic": "Whose network?",
+  "claim": "Two people can disagree about the same relationship. An observer is a third index on a social relation.",
+  "gap": "One global state erases disagreements. Store observer, sender and receiver separately.",
+  "mode": "Missing",
+  "measure": "Compare two observers on one directed tie, then count endorsements.",
+  "limit": "The archive supplies nominations, not every manager’s view of every pair. Collect a complete perception survey. Unlisted triples in the fixture mean explicit negatives.",
+  "program": "need believes triple;\nshow disagreement = believes(M1,M2,M3) != believes(M2,M2,M3);\nshow endorsements = count(p,believes(p,M2,M3));\n",
+  "fixture": {
+   "dept": [
+    1,
+    1,
+    2
+   ],
+   "believes": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     2,
+     3
+    ]
+   ]
+  },
+  "decision": "Add observer-indexed facts. Distinguish a negative report from an unanswered item before modeling real perception data.",
+  "result": "Two of three invented observers endorse the tie and two named observers disagree."
+ },
+ {
+  "id": 2,
+  "title": "Special Boundary Roles in the Innovation Process",
+  "year": 1977,
+  "author": "Tushman",
+  "doi": "10.2307/2392402",
+  "topic": "Boundary roles",
+  "claim": "Special communication roles connect an innovation system with information beyond its boundaries.",
+  "gap": "Roles in v1 carry authority. Actual cross-boundary communication needs a separate relation.",
+  "mode": "Proxy",
+  "measure": "Count distinct other operating departments from which each manager seeks advice. Count each target group once using its lowest ID.",
+  "limit": "Internal departments stand in for boundaries. No external sources, innovation stages or gatekeeping outcomes were measured.",
+  "program": "def external(x,y) = dept(y) > 0 and dept(x) != dept(y);\ndef first(y) = not some(z,dept(z)==dept(y) and index(z)<index(y));\nrank range(x) where dept(x)>0 by\n count(y,first(y) and external(x,y) and\n   some(z,dept(z)==dept(y) and advice(x,z)));\n",
+  "fixture": null,
+  "decision": "Keep a reusable boundary predicate in the library. Add external actors and channels only if the study observes them.",
+  "result": "At least one manager reaches all three other operating departments directly."
+ },
+ {
+  "id": 3,
+  "title": "Centrality in social networks conceptual clarification",
+  "year": 1978,
+  "author": "Freeman",
+  "doi": "10.1016/0378-8733(78)90021-7",
+  "topic": "Which centrality?",
+  "claim": "Degree, closeness and betweenness describe different kinds of structural position.",
+  "gap": "Role labels have no neighborhood. Add graph measures and specify the relation and direction.",
+  "mode": "Observed",
+  "measure": "Compare incoming nominations on two networks. These are directed degree variants.",
+  "limit": "The highest count need not imply brokerage, decision control or effectiveness. Only the degree family is evaluated here.",
+  "program": "rank formal(x) by count(y,reports(y,x));\nrank adviceIn(x) by count(y,advice(y,x));\nrank adviceOut(x) by count(y,advice(x,y));\n",
+  "fixture": null,
+  "decision": "Keep centrality measures in the library. Require direction and a named network in the analysis.",
+  "result": "M14 leads direct reports (7), M2 incoming advice (18), M15 outgoing advice (20)."
+ },
+ {
+  "id": 4,
+  "title": "The Strength of Weak Ties",
+  "year": 1973,
+  "author": "Granovetter",
+  "doi": "10.1086/225469",
+  "topic": "Overlap and tie strength",
+  "claim": "Stronger interpersonal ties tend to have more overlapping friendship neighborhoods.",
+  "gap": "Distinguish an edge from the neighborhood in which it sits.",
+  "mode": "Proxy",
+  "measure": "Among friendship nominations, split mutual from one-way nominations and count common outgoing friends. Compare totals divided by ties.",
+  "limit": "Reciprocity is a proxy for strength. Mutual dyads contribute twice. Survey intensity and duration would allow a closer test.",
+  "program": "def shared(x,y) = count(z,friends(x,z) and friends(y,z));\ndef mutual(x,y) = friends(x,y) and friends(y,x);\ndef oneWay(x,y) = friends(x,y) and not friends(y,x);\nshow reciprocal = sum(x,count(y,mutual(x,y)));\nshow sharedReciprocal = sum(x,sum(y,if(mutual(x,y),shared(x,y),0)));\nshow single = sum(x,count(y,oneWay(x,y)));\nshow sharedSingle = sum(x,sum(y,if(oneWay(x,y),shared(x,y),0)));\n",
+  "fixture": null,
+  "decision": "Model strength as a measured attribute of a tie. Reciprocity alone is insufficient.",
+  "result": "132 shared-friend counts over 46 mutual nominations versus 87 over 56 one-way nominations."
+ },
+ {
+  "id": 5,
+  "title": "Structural Holes and Good Ideas",
+  "year": 2004,
+  "author": "Burt",
+  "doi": "10.1086/421787",
+  "topic": "Structural holes",
+  "claim": "People spanning disconnected groups may encounter alternatives that support valuable ideas.",
+  "gap": "Measure connections among an actor’s contacts, not just the number of contacts.",
+  "mode": "Proxy",
+  "measure": "Count unordered pairs of nominated advisers with no observed advice tie either way.",
+  "limit": "This is an open-neighborhood statistic. It is sensitive to degree and differs from Burt’s constraint. No idea ratings are available.",
+  "program": "def openPair(x,y,z) = advice(x,y) and advice(x,z) and\n index(y)<index(z) and not advice(y,z) and not advice(z,y);\nrank gaps(x) by sum(y,count(z,openPair(x,y,z)));\n",
+  "fixture": null,
+  "decision": "Use neighborhood queries. A claim about idea quality needs an independent outcome table.",
+  "result": "M15 has 65 disconnected adviser pairs, with 20 nominations. The high degree matters."
+ },
+ {
+  "id": 6,
+  "title": "Structures of Mediation: A Formal Approach to Brokerage in Transaction Networks",
+  "year": 1989,
+  "author": "Gould & Fernandez",
+  "doi": "10.2307/270949",
+  "topic": "Five brokerage roles",
+  "claim": "A partition of actors distinguishes five forms of brokerage in directed exchange.",
+  "gap": "Represent directed triples and equality of group membership independently of formal job titles.",
+  "mode": "Observed",
+  "measure": "Count open two-step directed advice requests x → b → y with x != y and no x → y. Use the four operating departments only.",
+  "limit": "Raw opportunities, without chance correction. Representative and gatekeeper are oriented along the request, which may be opposite to information flow.",
+  "program": "def path(x,b,y) = dept(x)>0 and dept(b)>0 and dept(y)>0\n and x!=y and advice(x,b) and advice(b,y) and not advice(x,y);\ndef eq(x,y) = dept(x)==dept(y);\nshow coordinator = sum(b,sum(x,count(y,path(x,b,y) and eq(x,b) and eq(b,y))));\nshow itinerant = sum(b,sum(x,count(y,path(x,b,y) and eq(x,y) and not eq(x,b))));\nshow representative = sum(b,sum(x,count(y,path(x,b,y) and eq(x,b) and not eq(b,y))));\nshow gatekeeper = sum(b,sum(x,count(y,path(x,b,y) and not eq(x,b) and eq(b,y))));\nshow liaison = sum(b,sum(x,count(y,path(x,b,y) and not eq(x,b) and not eq(b,y) and not eq(x,y))));\nshow total = sum(b,sum(x,count(y,path(x,b,y))));\n",
+  "fixture": null,
+  "decision": "Keep brokerage roles as derived functions. Baking five roles into the grammar would confuse opportunities with jobs.",
+  "result": "406 open triples split into 28 coordinator, 62 itinerant, 84 representative, 60 gatekeeper and 172 liaison opportunities."
+ },
+ {
+  "id": 7,
+  "title": "Identifying sets of key players in a social network",
+  "year": 2006,
+  "author": "Borgatti",
+  "doi": "10.1007/s10588-006-7084-x",
+  "topic": "Key players under removal",
+  "claim": "The best set of actors to remove or seed depends on the network objective. Individual popularity alone can mislead.",
+  "gap": "Leave vacates a role in v1. We also need a counterfactual over the paths among people who stay.",
+  "mode": "Observed",
+  "measure": "Rank single absences by lost cross-department reach, then rank all feasible single additions by recovered pairs.",
+  "limit": "A custom bounded-distance objective inspired by key-player analysis. No behavioral adaptation, feasibility or original paper score is assumed.",
+  "program": "# Include the CEO as an endpoint? Dept 0 has one member.\nassume includeCEO = false;\nassume hops = 2;\nassume away = M18;\ndef eligible(x,y) = dept(x) != dept(y) and\n  (includeCEO or (dept(x) > 0 and dept(y) > 0));\ndef access(x,y) = within(advice,x,y,hops);\ndef lost(x,y) = eligible(x,y) and base(access(x,y)) and not access(x,y);\ndef gap() = sum(x,count(y,lost(x,y)));\nshow reachable = sum(x,count(y,eligible(x,y) and access(x,y)));\nrank exposure(h) by omit(h,gap());\nrank replacements(a,b) where a != b and a != away and b != away\n  and not advice(a,b)\n  by omit(away,gap() - add(advice,a,b,gap()));\n",
+  "fixture": null,
+  "decision": "Add scoped counterfactuals to the language. Leave path budget, eligible endpoints and intervention costs to the study.",
+  "result": "M18 leads at two steps. M21 leads at three. M10 and M18 together lose 29 pairs at two steps."
+ },
+ {
+  "id": 8,
+  "title": "Network Structure and Knowledge Transfer: The Effects of Cohesion and Range",
+  "year": 2003,
+  "author": "Reagans & McEvily",
+  "doi": "10.2307/3556658",
+  "topic": "Cohesion and range",
+  "claim": "Cohesion around ties and access to varied knowledge pools can each facilitate transfer.",
+  "gap": "Track local embedding separately from the variety of connections.",
+  "mode": "Proxy",
+  "measure": "Rank shared advisers per nomination and count cross-department advisers per actor.",
+  "limit": "Neither measure is a transfer outcome. Range here counts contacts, not the diversity of knowledge. Collect transfer difficulty and knowledge domains.",
+  "program": "rank overlap(x,y) where advice(x,y) by count(z,advice(x,z) and advice(y,z));\nrank outside(x) where dept(x)>0 by count(y,advice(x,y) and dept(y)>0 and dept(x)!=dept(y));\n",
+  "fixture": null,
+  "decision": "Separate measures of embeddedness and variety. Link them to observed transfer episodes before modeling learning.",
+  "result": "The largest overlap is 16 common advisers. The largest count of outside-department advisers is 14."
+ },
+ {
+  "id": 9,
+  "title": "The Search-Transfer Problem: The Role of Weak Ties in Sharing Knowledge across Organization Subunits",
+  "year": 1999,
+  "author": "Hansen",
+  "doi": "10.2307/2667032",
+  "topic": "Search versus transfer",
+  "claim": "Weak interunit ties can speed search while slowing transfer of complex knowledge.",
+  "gap": "A reachable party and a successful transfer are separate outcomes. Complexity changes the comparison.",
+  "mode": "Missing",
+  "measure": "Compare observed durations for a two-by-two design. The fixture sets one project in each cell.",
+  "limit": "The projects are synthetic. A project table, tie strength, knowledge complexity and timing are required. Cell totals only compare durations if the cell sizes match.",
+  "program": "need strong attribute;\nneed complex attribute;\nneed days attribute;\ndef total(s,c) = sum(p,if(strong(p)==strong(s) and complex(p)==complex(c),days(p),0));\nshow simpleWeak = total(M1,M1);\nshow simpleStrong = total(M2,M1);\nshow complexWeak = total(M1,M3);\nshow complexStrong = total(M2,M3);\nshow reversal = total(M1,M1)<total(M2,M1) and total(M1,M3)>total(M2,M3);\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "strong": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "complex": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "days": [
+    3,
+    5,
+    12,
+    6
+   ]
+  },
+  "decision": "Add typed projects, durations and tie attributes. Keep the hypothesized interaction in the study.",
+  "result": "The invented duration comparison reverses between simple and complex work."
+ },
+ {
+  "id": 10,
+  "title": "Birds of a Feather: Homophily in Social Networks",
+  "year": 2001,
+  "author": "McPherson, Smith-Lovin & Cook",
+  "doi": "10.1146/annurev.soc.27.1.415",
+  "topic": "Homophily",
+  "claim": "Similarity structures affiliation. Available opportunities affect the amount of similarity expected.",
+  "gap": "Comparing counts alone conflates opportunity and preference. Add denominators over possible dyads.",
+  "mode": "Observed",
+  "measure": "Compare within-department and between-department nomination rates, excluding the CEO. Test the rate inequality by cross multiplication.",
+  "limit": "Department is one dimension of similarity. Work assignment can explain sorting. No causal preference or significance test follows.",
+  "program": "def pair(x,y) = x!=y and dept(x)>0 and dept(y)>0;\ndef same(x,y) = pair(x,y) and dept(x)==dept(y);\ndef other(x,y) = pair(x,y) and dept(x)!=dept(y);\ndef inside() = sum(x,count(y,same(x,y) and advice(x,y)));\ndef outside() = sum(x,count(y,other(x,y) and advice(x,y)));\nshow withinTies = inside();\nshow withinPairs = sum(x,count(y,same(x,y)));\nshow acrossTies = outside();\nshow acrossPairs = sum(x,count(y,other(x,y)));\nshow higherInside = inside()*sum(x,count(y,other(x,y))) >\n outside()*sum(x,count(y,same(x,y)));\n",
+  "fixture": null,
+  "decision": "Add quantification over possible pairs. A defensible null model needs a separate statistical design.",
+  "result": "46/94 within-group versus 123/286 cross-group ties. The difference is modest under label permutation."
+ },
+ {
+  "id": 11,
+  "title": "Formal and Real Authority in Organizations",
+  "year": 1997,
+  "author": "Aghion & Tirole",
+  "doi": "10.1086/262063",
+  "topic": "Formal and real authority",
+  "claim": "The right to decide and effective control can diverge as information and initiative change.",
+  "gap": "Grant is permission. A decision record needs separate rights, proposals and outcomes.",
+  "mode": "Missing",
+  "measure": "Count decisions where the designated authority and the recorded effective controller differ. The relation runs from actor to decision ID.",
+  "limit": "Who actually controlled a decision requires a defensible coding protocol. Advice nominations cannot establish control. A disagreement is not evidence of misconduct.",
+  "program": "need entitled pair;\nneed controls pair;\nshow divergent = count(d,some(x,entitled(x,d)) and some(y,controls(y,d))\n and not some(z,entitled(z,d) and controls(z,d)));\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "entitled": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "controls": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "decision": "Separate decision rights, information, proposals and enacted decisions. Treat effective control as an inference requiring evidence.",
+  "result": "One of two invented decision records separates the right holder from the coded controller."
+ },
+ {
+  "id": 12,
+  "title": "Organization Design: An Information Processing View",
+  "year": 1974,
+  "author": "Galbraith",
+  "doi": "10.1287/inte.4.3.28",
+  "topic": "Information load",
+  "claim": "Task uncertainty changes information processing needs. Organizations can reduce demand or expand capacity.",
+  "gap": "Daily slots in v1 bound known tasks. They have no independent measure of unexpected exceptions.",
+  "mode": "Missing",
+  "measure": "Compute local shortfalls before and after a hypothetical increase in capacity.",
+  "limit": "Comparable loads, processing rates and task uncertainty need measurement. This is a one-period diagnostic with no queue or substitution.",
+  "program": "need exceptions attribute;\nneed capacity attribute;\nassume extra = 2;\nshow unmet = sum(x,if(exceptions(x)>capacity(x),exceptions(x)-capacity(x),0));\nshow after = sum(x,if(exceptions(x)>capacity(x)+extra,exceptions(x)-capacity(x)-extra,0));\n",
+  "fixture": {
+   "dept": [
+    1,
+    2
+   ],
+   "exceptions": [
+    8,
+    2
+   ],
+   "capacity": [
+    5,
+    5
+   ]
+  },
+  "decision": "Reuse capacity for known tasks. Add an arrival process and queues to simulate uncertainty.",
+  "result": "A hypothetical addition of two capacity units per site reduces local unmet load from three to one."
+ },
+ {
+  "id": 13,
+  "title": "Differentiation and Integration in Complex Organizations",
+  "year": 1967,
+  "author": "Lawrence & Lorsch",
+  "doi": "10.2307/2391211",
+  "topic": "Differentiation and integration",
+  "claim": "Subsystems can differ in goals, time horizons and orientations while needing integration appropriate to their environments.",
+  "gap": "A single parallel block cannot establish that differentiated units coordinate.",
+  "mode": "Proxy",
+  "measure": "Count operating-department pairs with at least one advice nomination in each direction. Then count pairs where the same two people reciprocate.",
+  "limit": "Membership stands in for differentiation. Reciprocal nominations do not establish effective integration. Collect joint work outcomes and unit orientations.",
+  "program": "def first(x) = dept(x)>0 and not some(z,dept(z)==dept(x) and index(z)<index(x));\ndef linked(x,y) = some(a,dept(a)==dept(x) and some(b,dept(b)==dept(y) and advice(a,b)));\ndef paired(x,y) = some(a,dept(a)==dept(x) and some(b,dept(b)==dept(y) and advice(a,b) and advice(b,a)));\ndef pair(x,y) = first(x) and first(y) and dept(x)<dept(y);\nshow possible = sum(x,count(y,pair(x,y)));\nshow bothWays = sum(x,count(y,pair(x,y) and linked(x,y) and linked(y,x)));\nshow sameDyad = sum(x,count(y,pair(x,y) and paired(x,y)));\n",
+  "fixture": null,
+  "decision": "Keep groups and relations distinct. Add measures of goals, time horizons and coordination outcomes.",
+  "result": "All six department pairs have advice in both directions. Five have a reciprocal dyad."
+ },
+ {
+  "id": 14,
+  "title": "A Behavioral Model of Rational Choice",
+  "year": 1955,
+  "author": "Simon",
+  "doi": "10.2307/1884852",
+  "topic": "Satisficing",
+  "claim": "Search can stop at an acceptable alternative rather than optimizing over everything available.",
+  "gap": "v1 can script a fixed if-chain. A general comparison needs an ordered set of candidates and an aspiration level.",
+  "mode": "Missing",
+  "measure": "Compare the first acceptable option with the highest scored option for a declared threshold.",
+  "limit": "A list of options, evaluation order and elicited adequacy threshold are needed. This rule has no learning or changing aspirations.",
+  "program": "need order attribute;\nneed quality attribute;\nassume threshold = 6;\ndef accepts(x) = quality(x)>=threshold;\nrank first(x) where accepts(x) and not some(y,accepts(y) and order(y)<order(x)) by quality(x);\nrank best(x) by quality(x);\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0
+   ],
+   "order": [
+    1,
+    2,
+    3
+   ],
+   "quality": [
+    4,
+    6,
+    9
+   ]
+  },
+  "decision": "A fixed search fits a v1 procedure. Add ordered collections and explicit stopping policies for general search.",
+  "result": "The first adequate option scores 6 while the best scores 9 in the fixture."
+ },
+ {
+  "id": 15,
+  "title": "Exploration and Exploitation in Organizational Learning",
+  "year": 1991,
+  "author": "March",
+  "doi": "10.1287/orsc.2.1.71",
+  "topic": "Exploration and exploitation",
+  "claim": "Fast refinement of current knowledge can crowd out exploration and undermine long-run adaptation.",
+  "gap": "A finite schedule of known obligations lacks adaptive search, belief updates and an organizational code.",
+  "mode": "Missing",
+  "measure": "Compare early and late cumulative performance rankings for two policies.",
+  "limit": "A crossover test on invented policy outcomes. It does not generate learning. A closer implementation needs repeated stochastic interaction, feedback and retention.",
+  "program": "need early attribute;\nneed late attribute;\nrank short(x) by early(x);\nrank long(x) by early(x)+late(x);\n",
+  "fixture": {
+   "dept": [
+    0,
+    0
+   ],
+   "early": [
+    8,
+    3
+   ],
+   "late": [
+    1,
+    9
+   ]
+  },
+  "decision": "Needs a stateful learning model with repeated updates and a stochastic runtime. Endpoint comparisons cannot implement March’s model.",
+  "result": "The fixture changes leader across horizons because its outcome numbers were chosen to do so."
+ },
+ {
+  "id": 16,
+  "title": "Absorptive Capacity: A New Perspective on Learning and Innovation",
+  "year": 1990,
+  "author": "Cohen & Levinthal",
+  "doi": "10.2307/2393553",
+  "topic": "Absorptive capacity",
+  "claim": "Prior related knowledge helps an organization recognize, assimilate and apply external knowledge.",
+  "gap": "Add prior knowledge and successful application as separate observations, independent of network access.",
+  "mode": "Missing",
+  "measure": "Cross-tabulate prior knowledge with successful application among exposed records.",
+  "limit": "Exposure, prior expertise and transfer outcomes need independent coding. The toy table cannot identify a cause or a firm-level capability.",
+  "program": "need exposed attribute;\nneed prior attribute;\nneed applied attribute;\nshow trained = count(x,exposed(x)==1 and prior(x)==1);\nshow trainedUse = count(x,exposed(x)==1 and prior(x)==1 and applied(x)==1);\nshow new = count(x,exposed(x)==1 and prior(x)==0);\nshow newUse = count(x,exposed(x)==1 and prior(x)==0 and applied(x)==1);\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exposed": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "prior": [
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "applied": [
+    1,
+    1,
+    0,
+    1,
+    1
+   ]
+  },
+  "decision": "Add time-indexed knowledge and application events. Model exposure separately from acquisition.",
+  "result": "Among exposed records in the fixture, application occurs in 2/2 trained and 1/2 untrained cases."
+ },
+ {
+  "id": 17,
+  "title": "Psychological Safety and Learning Behavior in Work Teams",
+  "year": 1999,
+  "author": "Edmondson",
+  "doi": "10.2307/2666999",
+  "topic": "Psychological safety",
+  "claim": "Team psychological safety was associated with learning behavior in a field study of 51 teams.",
+  "gap": "No graph statistic identifies a shared belief. Team measurement and aggregation validity matter.",
+  "mode": "Missing",
+  "measure": "Compare the ordering of measured team safety and learning scores, leaving ties out.",
+  "limit": "Use validated team-level measures, evidence of within-team agreement and an appropriate research design. This toy contrast does not estimate mediation or causal effects.",
+  "program": "need safety attribute;\nneed learning attribute;\nshow concordant = sum(x,count(y,safety(x)>safety(y) and learning(x)>learning(y)));\nshow discordant = sum(x,count(y,safety(x)>safety(y) and learning(x)<learning(y)));\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0
+   ],
+   "safety": [
+    2,
+    4,
+    5
+   ],
+   "learning": [
+    2,
+    5,
+    3
+   ]
+  },
+  "decision": "Use a validated measurement model outside the core. Never infer psychological safety from network density alone.",
+  "result": "The example has two concordant pairs and one discordant pair. No field result follows."
+ },
+ {
+  "id": 18,
+  "title": "On the Folly of Rewarding A, While Hoping for B",
+  "year": 1975,
+  "author": "Kerr",
+  "doi": "10.2307/255378",
+  "topic": "Rewarding the wrong behavior",
+  "claim": "The conduct an organization rewards may differ from the conduct it says it wants.",
+  "gap": "v1 can mark a promise complete without evaluating conflicting performance measures.",
+  "mode": "Missing",
+  "measure": "Find actions that win more reward while producing a worse result than another available action.",
+  "limit": "Requires comparable alternatives and explicit reward and objective metrics. An inversion is a design warning, not a prediction of choice.",
+  "program": "need bonus attribute;\nneed outcome attribute;\nrank inversions(x,y) where bonus(x)>bonus(y) and outcome(x)<outcome(y) by outcome(y)-outcome(x);\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0
+   ],
+   "bonus": [
+    10,
+    6,
+    4
+   ],
+   "outcome": [
+    4,
+    9,
+    3
+   ]
+  },
+  "decision": "Add multiple objective functions and comparisons. Keep the definition of success outside the runtime.",
+  "result": "One pair of invented actions inverts reward and outcome by five outcome units."
+ },
+ {
+  "id": 19,
+  "title": "Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design",
+  "year": 1991,
+  "author": "Holmström & Milgrom",
+  "doi": "10.1093/jleo/7.special_issue.24",
+  "topic": "Multitask incentives",
+  "claim": "Incentives on easily measured work can divert effort from other tasks when effort allocation interacts.",
+  "gap": "Capacity limits constrain feasible plans. Predicting a response requires a choice rule, payoffs and costs.",
+  "mode": "Missing",
+  "measure": "Rank feasible bundles by assumed net payoff under a low and high piece rate. Compare quality of the winning bundles.",
+  "limit": "A deterministic finite best response. Risk, monitoring, substitution and the paper’s contract solution are omitted. Costs and feasible alternatives need evidence.",
+  "program": "need volume attribute;\nneed care attribute;\nneed cost attribute;\nassume rate = 4;\nrank flat(x) by care(x)-cost(x);\nrank piece(x) by rate*volume(x)+care(x)-cost(x);\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0
+   ],
+   "volume": [
+    1,
+    2,
+    3
+   ],
+   "care": [
+    6,
+    4,
+    1
+   ],
+   "cost": [
+    2,
+    2,
+    2
+   ]
+  },
+  "decision": "Use a policy for response to incentives. Endogenous effort, uncertainty and optimal contracts need a richer model.",
+  "result": "Raising the piece rate changes the winning bundle from 1 to 3 in the example."
+ },
+ {
+  "id": 20,
+  "title": "Pooling of unshared information in group decision making: Biased information sampling during discussion.",
+  "year": 1985,
+  "author": "Stasser & Titus",
+  "doi": "10.1037/0022-3514.48.6.1467",
+  "topic": "Hidden profiles",
+  "claim": "Groups can overrepresent shared information in discussion even when pooling unique facts would improve the decision.",
+  "gap": "An atomic decision has no model of who knows a fact and whether it reaches discussion.",
+  "mode": "Missing",
+  "measure": "Enumerate all eight speaking subsets of three members. A fact held by all three has seven chances in eight to surface versus four for a fact held by one.",
+  "limit": "The fixture assumes independent equiprobable speaking and that speakers share everything. No discussion transcripts, preferences or recall dynamics are observed.",
+  "program": "need speaks pair;\nneed knows pair;\ndef heard(s,f) = some(p,speaks(p,s) and knows(p,f));\nshow shared = count(s,heard(s,M1));\nshow unique = count(s,heard(s,M2));\n",
+  "fixture": {
+   "dept": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "speaks": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ]
+   ],
+   "knows": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "decision": "Use separate private and shared information states. A process model needs explicit disclosure and belief updates.",
+  "result": "Seven of eight possible speaking sets surface the shared fact and four surface the unique fact."
+ }
+]

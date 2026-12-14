@@ -1,0 +1,27 @@
+# Bloom, Han & Liang (2024), Figure 2. A row is an employee.
+axis i = 1612;
+input treatment[i];
+input manager[i];
+input exit[i];
+param subgroup = -1;
+let include[i] = subgroup == -1 or manager[i] == subgroup;
+let hybrid[i] = include[i] and treatment[i] == 1;
+let office[i] = include[i] and treatment[i] == 0;
+let nH = count(i,hybrid[i]);
+let nO = count(i,office[i]);
+let qH = count(i,hybrid[i] and exit[i] == 1);
+let qO = count(i,office[i] and exit[i] == 1);
+let h = qH/nH;
+let o = qO/nO;
+let df = nH+nO-2;
+let pooled = (nH*h*(1-h) + nO*o*(1-o))/df;
+let se = sqrt(pooled*(1/nH+1/nO));
+estimate hybridN = nH;
+estimate hybridExits = qH;
+estimate officeN = nO;
+estimate officeExits = qO;
+estimate deltaPP = 100*(h-o);
+estimate relative = (h-o)/o;
+estimate errorPP = 100*se;
+estimate tOfficeMinusHybrid = (o-h)/se;
+estimate degrees = df;

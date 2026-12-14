@@ -1,0 +1,19 @@
+::protocol
+ask A in 3 7
+  ask B in 2
+    seal Accounts
+      on 0 do Basic Trial
+      on 1 do Renew Basic
+    end
+  else
+    seal Accounts
+      on 0 do Pro
+      on 1 do Renew Basic
+    end
+  end
+else
+  seal Accounts
+    on 0 do Basic Trial
+    on 1 do Renew Basic
+  end
+end

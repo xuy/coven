@@ -1,0 +1,48 @@
+# Trip.com. Treat the two exit rate estimates as fixed for sensitivity.
+# penalty is the cost of an induced exit in hundredths of one prevented exit.
+axis i = 1612;
+input treatment[i];
+input exit[i];
+param penalty = 200;
+let nH = count(i,treatment[i] == 1);
+let nO = count(i,treatment[i] == 0);
+let xH = count(i,treatment[i] == 1 and exit[i] == 1);
+let xO = count(i,treatment[i] == 0 and exit[i] == 1);
+
+# Work in common denominator units. These are masses, not employee counts.
+let total = nH*nO;
+let h = xH*nO;
+let o = xO*nH;
+let top = if(h<o,h,o);
+let bottom = if(h+o>total,h+o-total,0);
+latent overlap = {0,1};
+let both = bottom + overlap*(top-bottom);
+let induced = h-both;
+let prevented = o-both;
+
+# Search over relative costs from 1.00 to 3.00. Every compatible
+# coupling must yield strictly positive value. -1 means none passes.
+axis w = 2;
+axis price = 201;
+let loss[w] = h-if(w==0,top,bottom);
+let benefit[w] = o-if(w==0,top,bottom);
+let worst[price] = -max(w,(100+price)*loss[w]-100*benefit[w]);
+
+# Which assumption is just strong enough? Try caps from 0 to 100
+# percent of hybrid exits induced by assignment. Reject empty sets.
+axis cap = 101;
+let possible[cap] = cap*h >= 100*(h-top);
+let upper[cap] = if(cap*h<100*(h-bottom),cap*h,100*(h-bottom));
+let extreme[cap] = if(penalty>=100,upper[cap],100*(h-top));
+let passes[cap] = possible[cap] and
+      10000*(o-h) > (penalty-100)*extreme[cap];
+
+estimate hybridPct = 100*xH/nH;
+estimate officePct = 100*xO/nO;
+measure stayBothPct = 100*(total-h-o+both)/total;
+measure exitBothPct = 100*both/total;
+measure inducedPct = 100*induced/total;
+measure preventedPct = 100*prevented/total;
+measure valuePer100 = (100*prevented-penalty*induced)/total;
+measure largestPositivePrice = max(price,if(worst[price]>0,100+price,-1));
+measure largestPositiveCapPct = max(cap,if(passes[cap],cap,-1));

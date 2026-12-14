@@ -1,0 +1,5217 @@
+[
+  {
+    "ids": [],
+    "hours": 0,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae"
+    ],
+    "hours": 2,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "CheckBen"
+    ],
+    "hours": 2,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "CoachTess"
+    ],
+    "hours": 2,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen"
+    ],
+    "hours": 2,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingTess"
+    ],
+    "hours": 4,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae"
+    ],
+    "hours": 4,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "LaunchTess"
+    ],
+    "hours": 4,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "CheckBen"
+    ],
+    "hours": 4,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "CoachTess"
+    ],
+    "hours": 4,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen"
+    ],
+    "hours": 4,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 4,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 4,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 4,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess"
+    ],
+    "hours": 6,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae"
+    ],
+    "hours": 6,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchTess"
+    ],
+    "hours": 6,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "CheckBen"
+    ],
+    "hours": 6,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "CoachTess"
+    ],
+    "hours": 6,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen"
+    ],
+    "hours": 6,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "CheckBen"
+    ],
+    "hours": 6,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "CoachTess"
+    ],
+    "hours": 6,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen"
+    ],
+    "hours": 6,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 6,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 6,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 6,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 6,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 6,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 6,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 6,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "ImportBen"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchTess"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchTess"
+    ],
+    "hours": 8,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "CheckBen"
+    ],
+    "hours": 8,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "CheckBen"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen"
+    ],
+    "hours": 8,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 8,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 8,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 8,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchTess"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchTess"
+    ],
+    "hours": 10,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "CheckBen"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 10,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 10,
+    "passed": 0,
+    "twoDeep": false,
+    "failed": [
+      "(full)",
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Jules"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 12,
+    "passed": 1,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": true,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 12,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen"
+    ],
+    "hours": 14,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen"
+    ],
+    "hours": 14,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 14,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 14,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 14,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": true,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 14,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen"
+    ],
+    "hours": 16,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 16,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Import",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 16,
+    "passed": 3,
+    "twoDeep": true,
+    "failed": [
+      "Jules",
+      "Rae"
+    ],
+    "first": {
+      "kind": "capacity",
+      "pool": [
+        "Rae"
+      ],
+      "cutoff": 2,
+      "demand": 3,
+      "supply": 2,
+      "tasks": [
+        "Import",
+        "Renew"
+      ]
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen"
+    ],
+    "hours": 18,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 18,
+    "passed": 2,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 18,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "CheckBen"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Jules",
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 20,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess"
+    ],
+    "hours": 22,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 22,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "GoLive",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 22,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Jules"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Renew",
+      "out": "Jules"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess"
+    ],
+    "hours": 24,
+    "passed": 3,
+    "twoDeep": false,
+    "failed": [
+      "Tess",
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 24,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 24,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 24,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 24,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 24,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 24,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 24,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 24,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen"
+    ],
+    "hours": 26,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Ben"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Train",
+      "out": "Ben"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CoachTess"
+    ],
+    "hours": 26,
+    "passed": 4,
+    "twoDeep": false,
+    "failed": [
+      "Tess"
+    ],
+    "first": {
+      "kind": "qualification",
+      "task": "Verify",
+      "out": "Tess"
+    }
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 26,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 26,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  },
+  {
+    "ids": [
+      "BillingRae",
+      "BillingTess",
+      "ImportRae",
+      "ImportBen",
+      "LaunchBen",
+      "LaunchTess",
+      "CheckBen",
+      "CoachTess"
+    ],
+    "hours": 28,
+    "passed": 5,
+    "twoDeep": true,
+    "failed": []
+  }
+]

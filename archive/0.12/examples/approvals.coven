@@ -1,0 +1,33 @@
+::company
+calendar 1
+person Buyer
+person Director
+account Client through 1
+fund Operating 100000
+# Illustrates new spend in the two lowest bands only. No RFP exception.
+require 2 bids from 25000
+limit Director 90000
+limit Buyer 90000
+order License for Client requested Buyer using Operating
+item License Seats 24999
+bids License 0
+scenario Small {
+ check License by Director
+}
+scenario TwoMissing {
+ amount License Seats 30000
+ check License by Director
+}
+scenario TwoReceived {
+ amount License Seats 30000
+ record License 2
+ check License by Director
+}
+scenario Unconfirmed {
+ amount License Seats 30000
+ record License ?
+ check License by Director
+}
+scenario Self {
+ check License by Buyer
+}

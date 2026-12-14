@@ -1,0 +1,401 @@
+{
+  "finite": 52,
+  "checked": 180,
+  "leaves": 38,
+  "clean": 4,
+  "blocked": [
+    "Repeat",
+    "Public"
+  ],
+  "alias": [
+    "Repeat",
+    "Other"
+  ],
+  "repair": [
+    "probe Large cost=2 shared=1 private=-4 bonus=0 chair=-1;"
+  ],
+  "ablation": {
+    "greedy": 12,
+    "fixed": 18,
+    "exact": 10
+  },
+  "diagnostics": {
+    "nodes": 75076,
+    "pruned": 61035,
+    "hits": 51451
+  },
+  "offers": [
+    {
+      "cost": 0,
+      "offers": [],
+      "mask": 0,
+      "block": [
+        {
+          "pair": [
+            "Public",
+            "Repeat"
+          ],
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "offers": [
+        "BonusOnly"
+      ],
+      "mask": 1,
+      "block": [
+        {
+          "pair": [
+            "Public",
+            "Repeat"
+          ],
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "offers": [
+        "ChangeChair"
+      ],
+      "mask": 2,
+      "block": [
+        {
+          "pair": [
+            "Public",
+            "Repeat"
+          ],
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "cost": 2,
+      "offers": [
+        "BonusOnly",
+        "ChangeChair"
+      ],
+      "mask": 3,
+      "block": [
+        {
+          "pair": [
+            "Public",
+            "Repeat"
+          ],
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "cost": 2,
+      "offers": [
+        "Large"
+      ],
+      "mask": 4,
+      "block": []
+    },
+    {
+      "cost": 3,
+      "offers": [
+        "BonusOnly",
+        "Large"
+      ],
+      "mask": 5,
+      "block": []
+    },
+    {
+      "cost": 3,
+      "offers": [
+        "ChangeChair",
+        "Large"
+      ],
+      "mask": 6,
+      "block": []
+    },
+    {
+      "cost": 4,
+      "offers": [
+        "BonusOnly",
+        "ChangeChair",
+        "Large"
+      ],
+      "mask": 7,
+      "block": []
+    },
+    {
+      "cost": 3,
+      "offers": [
+        "Long"
+      ],
+      "mask": 8,
+      "block": []
+    },
+    {
+      "cost": 4,
+      "offers": [
+        "BonusOnly",
+        "Long"
+      ],
+      "mask": 9,
+      "block": []
+    },
+    {
+      "cost": 4,
+      "offers": [
+        "ChangeChair",
+        "Long"
+      ],
+      "mask": 10,
+      "block": []
+    },
+    {
+      "cost": 5,
+      "offers": [
+        "BonusOnly",
+        "ChangeChair",
+        "Long"
+      ],
+      "mask": 11,
+      "block": []
+    },
+    {
+      "cost": 5,
+      "offers": [
+        "Large",
+        "Long"
+      ],
+      "mask": 12,
+      "block": []
+    },
+    {
+      "cost": 6,
+      "offers": [
+        "BonusOnly",
+        "Large",
+        "Long"
+      ],
+      "mask": 13,
+      "block": []
+    },
+    {
+      "cost": 6,
+      "offers": [
+        "ChangeChair",
+        "Large",
+        "Long"
+      ],
+      "mask": 14,
+      "block": []
+    },
+    {
+      "cost": 7,
+      "offers": [
+        "BonusOnly",
+        "ChangeChair",
+        "Large",
+        "Long"
+      ],
+      "mask": 15,
+      "block": []
+    }
+  ],
+  "branches": [
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Tie",
+      "operation": "try",
+      "status": "incumbent",
+      "cost": 10
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Appeal",
+      "operation": "try",
+      "status": "discard",
+      "cost": 11
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Dissent",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 11
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Sponsor",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 12
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "First",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 12
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Evidence",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 11
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Agenda",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 12
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Reverse",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 11
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Private",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 12
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "NewOrder",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 11
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Override",
+      "operation": "try",
+      "status": "discard",
+      "cost": 12
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Large",
+      "operation": "try",
+      "status": "backtrack",
+      "cost": 12
+    },
+    {
+      "who": [
+        "Pool",
+        "Repeat",
+        "Public",
+        "Reward",
+        "Chair",
+        "Stop"
+      ],
+      "depth": 0,
+      "probe": "Hidden",
+      "operation": "try",
+      "status": "discard",
+      "cost": 13
+    }
+  ]
+}

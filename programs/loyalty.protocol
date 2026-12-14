@@ -1,0 +1,14 @@
+::protocol
+ask Contract in 0
+  seal Market
+    on 500 do NewDeal
+    on 3000 do NewDeal
+    on 6000 do NewDeal
+  end
+else
+  seal Market
+    on 500 do Incumbent
+    on 3000 do Incumbent
+    on 6000 do Incumbent
+  end
+end

@@ -1,0 +1,22 @@
+::company
+calendar 5
+person Maya
+person Eli
+account Juniper through 5
+owner Juniper Maya from 1 to 2
+owner Juniper Eli from 4 to 5
+scenario Gap {
+ inspect Juniper
+}
+scenario Overlap {
+ start Juniper Eli 2
+ inspect Juniper
+}
+scenario Unclear {
+ start Juniper Eli ?
+ inspect Juniper
+}
+scenario Clear {
+ start Juniper Eli 3
+ inspect Juniper
+}

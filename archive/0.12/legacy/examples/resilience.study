@@ -1,0 +1,14 @@
+# Include the CEO as an endpoint? Dept 0 has one member.
+assume includeCEO = false;
+assume hops = 2;
+assume away = M18;
+def eligible(x,y) = dept(x) != dept(y) and
+  (includeCEO or (dept(x) > 0 and dept(y) > 0));
+def access(x,y) = within(advice,x,y,hops);
+def lost(x,y) = eligible(x,y) and base(access(x,y)) and not access(x,y);
+def gap() = sum(x,count(y,lost(x,y)));
+show reachable = sum(x,count(y,eligible(x,y) and access(x,y)));
+rank exposure(h) by omit(h,gap());
+rank replacements(a,b) where a != b and a != away and b != away
+  and not advice(a,b)
+  by omit(away,gap() - add(advice,a,b,gap()));

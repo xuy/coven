@@ -1,0 +1,36 @@
+# Mitomi & Takahashi (2015), Appendix A
+axis i = 50;
+axis q = 30;
+param copy = .07;
+param adapt = .5;
+param priorVote = 0;
+
+let truth[q] = if(coin(.5),-1,1);
+let draw[q,i] = uniform();
+state belief[i,q] = if(draw[q,i] <= .3333333,-1,
+                    if(draw[q,i] <= .6666667,0,1));
+state code[q] = 0;
+
+step {
+  let score = count(q,code[q] == truth[q]);
+  let expert[i] = count(q,belief[i,q] == truth[q]) > score;
+  let updated[i,q] = if(code[q] != 0 and code[q] != belief[i,q]
+                       and coin(copy), code[q], belief[i,q]);
+  let vote[i,q] = if(priorVote == 1,belief[i,q],updated[i,q]);
+  let pos[q] = count(i,expert[i] and vote[i,q] == 1);
+  let neg[q] = count(i,expert[i] and vote[i,q] == -1);
+  let total = count(i,expert[i]);
+  let neutral[q] = total - pos[q] - neg[q];
+  let pick[q] = if(pos[q] > neg[q] and pos[q] > neutral[q],1,
+                if(neg[q] > pos[q] and neg[q] > neutral[q],-1,
+                if(neutral[q] > pos[q] and neutral[q] > neg[q],0,code[q])));
+  let agree[q] = if(code[q] == 1,pos[q],if(code[q] == -1,neg[q],neutral[q]));
+  let margin[q] = total - 2 * agree[q];
+
+  next belief[i,q] = updated[i,q];
+  next code[q] = if(pick[q] != code[q] and margin[q] > 0 and
+                    coin(1 - pow(1-adapt,margin[q])),pick[q],code[q]);
+}
+measure accuracy = sum(i,count(q,belief[i,q] == truth[q])) / 1500;
+measure codeAccuracy = count(q,code[q] == truth[q]) / 30;
+measure consensus = if(sum(i,count(q,belief[i,q] != code[q])) == 0,1,0);

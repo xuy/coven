@@ -1,0 +1,29 @@
+::company
+# Kramer and Jenkins, PMI, 2006. Exhibit 5 as precedence constraints.
+# Separate resources keep the example free of staffing conflicts.
+calendar 20
+person One
+person Two
+person Three
+person Four
+person Five
+person Six
+account Site through 20
+promise Completion for Site by 16
+task A for Completion days 5 by One
+task B for Completion days 6 by Two after A
+task C for Completion days 3 by Three after A
+task D for Completion days 4 by Four after B
+task E for Completion days 2 by Five after B C
+task F for Completion days 1 by Six after D E
+scenario Published {
+ schedule Completion
+}
+scenario DelayC {
+ duration C 8
+ schedule Completion
+}
+scenario DelayB {
+ duration B 7
+ schedule Completion
+}

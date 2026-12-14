@@ -1,0 +1,31 @@
+::company
+# Each planning slot represents one week. At most one week in four per person.
+calendar 4
+person A capacity 1
+person B capacity 1
+person C capacity 1
+person D capacity 1
+person E capacity 1
+person F capacity 1
+person G capacity 1
+person H capacity 1
+account Duty through 4
+promise WeekOne for Duty by 1
+promise WeekTwo for Duty by 2
+promise WeekThree for Duty by 3
+promise WeekFour for Duty by 4
+task Primary1 for WeekOne days 1 by A B C D E F G H
+task Secondary1 for WeekOne days 1 by A B C D E F G H
+task Primary2 for WeekTwo days 1 by A B C D E F G H after Primary1
+task Secondary2 for WeekTwo days 1 by A B C D E F G H after Secondary1
+task Primary3 for WeekThree days 1 by A B C D E F G H after Primary2
+task Secondary3 for WeekThree days 1 by A B C D E F G H after Secondary2
+task Primary4 for WeekFour days 1 by A B C D E F G H after Primary3
+task Secondary4 for WeekFour days 1 by A B C D E F G H after Secondary3
+scenario Eight {
+ schedule WeekFour
+}
+scenario Seven {
+ away H from 1 to 4
+ schedule WeekFour
+}

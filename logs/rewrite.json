@@ -1,0 +1,263 @@
+{
+  "proposal": "::firm\n# One customer has a right to renew at a fixed rate.\nfact renewed in 0 1\nfact offer in 500 3000 6000\nview Contract sees renewed\nview Market sees offer\nasset Cover 1\neffect Incumbent uses Cover 1\neffect NewDeal uses Cover 1\n\nrequire Incumbent + NewDeal == 1\nrequire Incumbent <= renewed\nmaximize 1000 * Incumbent + offer * NewDeal\nspeak Contract Market\nseal Market\nmessages open\ndepth 3\n",
+  "audit": {
+    "ok": false,
+    "violations": [
+      {
+        "world": 3,
+        "input": {
+          "renewed": 1,
+          "offer": 500
+        },
+        "bundle": [
+          "NewDeal"
+        ],
+        "failed": [
+          "owe Incumbent when renewed == 1"
+        ],
+        "value": 500
+      },
+      {
+        "world": 4,
+        "input": {
+          "renewed": 1,
+          "offer": 3000
+        },
+        "bundle": [
+          "NewDeal"
+        ],
+        "failed": [
+          "owe Incumbent when renewed == 1"
+        ],
+        "value": 3000
+      },
+      {
+        "world": 5,
+        "input": {
+          "renewed": 1,
+          "offer": 6000
+        },
+        "bundle": [
+          "NewDeal"
+        ],
+        "failed": [
+          "owe Incumbent when renewed == 1"
+        ],
+        "value": 6000
+      }
+    ],
+    "winners": [
+      {
+        "world": 4,
+        "input": {
+          "renewed": 1,
+          "offer": 3000
+        },
+        "bundle": [
+          "NewDeal"
+        ],
+        "failed": [
+          "owe Incumbent when renewed == 1"
+        ],
+        "value": 3000
+      },
+      {
+        "world": 5,
+        "input": {
+          "renewed": 1,
+          "offer": 6000
+        },
+        "bundle": [
+          "NewDeal"
+        ],
+        "failed": [
+          "owe Incumbent when renewed == 1"
+        ],
+        "value": 6000
+      }
+    ],
+    "empty": [],
+    "changed": [
+      {
+        "input": {
+          "renewed": 1,
+          "offer": 3000
+        },
+        "was": [
+          "Incumbent"
+        ],
+        "now": [
+          "NewDeal"
+        ]
+      },
+      {
+        "input": {
+          "renewed": 1,
+          "offer": 6000
+        },
+        "was": [
+          "Incumbent"
+        ],
+        "now": [
+          "NewDeal"
+        ]
+      }
+    ],
+    "worlds": 6
+  },
+  "repair": {
+    "source": "::firm\n# One customer has a right to renew at a fixed rate.\nfact renewed in 0 1\nfact offer in 500 3000 6000\nview Contract sees renewed\nview Market sees offer\nasset Cover 1\neffect Incumbent uses Cover 1\neffect NewDeal uses Cover 1\n\nrequire Incumbent + NewDeal == 1\nrequire Incumbent <= renewed\nmaximize 1000 * Incumbent + offer * NewDeal\nspeak Contract Market\nseal Market\nmessages open\ndepth 3\nowe Incumbent when renewed == 1\n",
+    "patch": [
+      "owe Incumbent when renewed == 1"
+    ],
+    "ledger": [
+      {
+        "patch": [],
+        "ok": false,
+        "exact": null,
+        "counterexample": {
+          "world": 3,
+          "input": {
+            "renewed": 1,
+            "offer": 500
+          },
+          "bundle": [
+            "NewDeal"
+          ],
+          "failed": [
+            "owe Incumbent when renewed == 1"
+          ],
+          "value": 500
+        }
+      },
+      {
+        "patch": [
+          "owe Incumbent when renewed == 1"
+        ],
+        "ok": true,
+        "exact": 1,
+        "counterexample": null
+      }
+    ]
+  },
+  "loyalty": {
+    "audit": {
+      "ok": false,
+      "violations": [
+        {
+          "world": 3,
+          "input": {
+            "renewed": 1,
+            "offer": 500
+          },
+          "bundle": [
+            "NewDeal"
+          ],
+          "failed": [
+            "owe Incumbent when renewed == 1"
+          ],
+          "value": 500
+        },
+        {
+          "world": 4,
+          "input": {
+            "renewed": 1,
+            "offer": 3000
+          },
+          "bundle": [
+            "NewDeal"
+          ],
+          "failed": [
+            "owe Incumbent when renewed == 1"
+          ],
+          "value": 3000
+        },
+        {
+          "world": 5,
+          "input": {
+            "renewed": 1,
+            "offer": 6000
+          },
+          "bundle": [
+            "NewDeal"
+          ],
+          "failed": [
+            "owe Incumbent when renewed == 1"
+          ],
+          "value": 6000
+        }
+      ],
+      "winners": [],
+      "empty": [],
+      "changed": [],
+      "worlds": 6
+    },
+    "repair": {
+      "source": "::firm\n# Proposed rewrite. It rewards renewal with internal points.\n# It does not entitle a customer to renew.\nfact renewed in 0 1\nfact offer in 500 3000 6000\nview Contract sees renewed\nview Market sees offer\nasset Cover 1\neffect Incumbent uses Cover 1\neffect NewDeal uses Cover 1\nrequire Incumbent + NewDeal == 1\nrequire Incumbent <= renewed\nmaximize 10000 * Incumbent + offer * NewDeal\nspeak Contract Market\nseal Market\nmessages open\ndepth 3\nowe Incumbent when renewed == 1\n",
+      "patch": [
+        "owe Incumbent when renewed == 1"
+      ],
+      "ledger": [
+        {
+          "patch": [],
+          "ok": false,
+          "exact": null,
+          "counterexample": {
+            "world": 3,
+            "input": {
+              "renewed": 1,
+              "offer": 500
+            },
+            "bundle": [
+              "NewDeal"
+            ],
+            "failed": [
+              "owe Incumbent when renewed == 1"
+            ],
+            "value": 500
+          }
+        },
+        {
+          "patch": [
+            "owe Incumbent when renewed == 1"
+          ],
+          "ok": true,
+          "exact": 1,
+          "counterexample": null
+        }
+      ]
+    },
+    "extension": {
+      "variable": "offer",
+      "contexts": 2,
+      "first": "10001",
+      "violations": [
+        {
+          "context": {
+            "renewed": 1
+          },
+          "bundle": [
+            "NewDeal"
+          ],
+          "from": "10001",
+          "through": null,
+          "tests": [
+            {
+              "competitor": [
+                "Incumbent"
+              ],
+              "coefficient": "1",
+              "minimum": "10001"
+            }
+          ]
+        }
+      ]
+    },
+    "afterRepair": {
+      "variable": "offer",
+      "contexts": 2,
+      "first": null,
+      "violations": []
+    }
+  }
+}

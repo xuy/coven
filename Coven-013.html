@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Coven 0.13 · An agent-run firm</title>
+<style>:root{--bg:#f7f7f3;--card:white;--ink:#211e37;--muted:#615f70;--line:#dfdfe3;--plum:#2b2351;--deep:#332862;--acid:#deff89;--vio:#58439d;--lav:#ebe8fc;--green:#126a5b;--mint:#dcf3ec;--honey:#fff0cb;--orange:#984021;--peach:#ffe9dd;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.shell{max-width:1280px;padding:0 clamp(16px,4.5vw,64px);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.head,nav,.row,footer,.pills{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.head,.spread,footer{justify-content:space-between}
+.head{min-height:78px}
+a{color:var(--vio);text-underline-offset:4px}
+.brand,.kit,nav a{text-decoration:none;color:var(--ink);font-weight:550}
+.brand{font:bold 26px Georgia,serif;letter-spacing:-1px;display:flex;align-items:center;gap:9px}
+.brand span{font:13px var(--mono);letter-spacing:0;background:#efedf9;border-radius:6px;padding:4px 6px}
+.kit{font-size:14px;border:1px solid #cfcdda;padding:8px 13px;border-radius:9px}
+nav a{font-size:14px;white-space:nowrap;padding:9px 13px;border-radius:8px}
+nav a.active{background:var(--lav);color:#42348a}
+.kit:hover,nav a:hover{background:#f2f0fa}
+main{min-height:70vh}
+h1,h2,h3,p{margin:0}
+.hero{padding:clamp(24px,3vw,42px) 0 22px}
+h1,h2,.number{font:normal clamp(40px,4.9vw,64px)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.047em;margin:8px 0 12px}
+h2{font-size:clamp(27px,2.6vw,34px);letter-spacing:-.035em}
+h3{font-size:18px;line-height:1.35;letter-spacing:-.02em;margin:6px 0 10px}
+p{max-width:850px}
+p+p{margin-top:10px}
+.lead{font-size:18px;line-height:1.48;color:var(--muted);max-width:910px}
+.tag{color:var(--muted);font:12px/1.55 var(--mono);text-transform:uppercase;letter-spacing:.09em}
+.small,small{font-size:14px;color:var(--muted);line-height:1.5}
+button,select{font:inherit;font-size:14px;color:inherit;cursor:pointer;background:#fff;border:1px solid #ceccd8;border-radius:8px;max-width:100%;padding:9px 13px}
+button{font-weight:550;line-height:1.35}
+button:hover,select:hover{background:#f0eff7;border-color:#938ab4}
+button.primary,button.sel{background:var(--plum);color:white;border-color:var(--plum)}
+button.primary:hover,button.sel:hover{background:#433773}
+button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #876bfb;outline-offset:3px}
+.pills{gap:6px}.pills button{min-width:42px}
+.models{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.models button{text-align:left;padding:15px 18px;display:flex;gap:14px;align-items:center;border-radius:12px}
+.models .sel{background:#eeecfd;border-color:var(--vio);box-shadow:inset 0 0 0 1px var(--vio);color:#342662}
+.models .sel:hover{background:#e4e0f8}
+.models svg{width:48px;flex-shrink:0}
+.models strong{font-size:16px;display:block;margin-bottom:4px}
+.models small{display:block;font-weight:400;font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(0,1fr);gap:18px}
+.grid.equal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.grid>*{min-width:0}
+.box,.dark{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.2vw,30px);min-width:0}
+.dark{background:var(--plum);color:white;border-color:var(--plum)}
+.dark h2,.dark .number,.dark a{color:var(--acid)}
+.dark .small,.dark small,.dark .tag{color:#d1cbe7}
+.dark button{background:#42376e;border-color:#746d91;color:#fff}
+.dark button:hover{background:#594e88}
+.dark button.sel,.dark button.primary{background:var(--acid);border-color:var(--acid);color:var(--plum)}
+.line{border-top:1px solid var(--line);margin-top:18px;padding-top:15px}
+.dark .line{border-color:#534c74}
+.mt{margin-top:18px}.mb{margin-bottom:18px}.number{font-size:46px;margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stats>div+div{padding-left:22px;border-left:1px solid #554977}
+.note{padding:14px 16px;border-radius:9px;background:#efeff8;color:#393457;font-size:15px;margin-top:14px}
+.note.good{background:var(--mint);color:#135144}.note.warn{background:var(--peach);color:#7f341c}
+.blue{color:var(--vio)}.green{color:var(--green)}.orange{color:var(--orange)}
+.key{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;margin-right:14px}
+.key i{width:10px;height:10px;border-radius:3px}
+.north{background:var(--lav);color:#49378b}.south{background:var(--mint);color:var(--green)}
+.matrix{display:grid;grid-template-columns:64px repeat(4,1fr);gap:6px;margin:12px 0 15px;align-items:center}
+.matrix .axis{text-align:center;font:13px/1.6 var(--mono);color:var(--muted)}
+.matrix .cell{padding:10px 0;border:1px solid transparent;position:relative;min-height:48px;margin:0}
+.matrix .cell:hover{filter:brightness(.96)}
+.matrix .bad{color:var(--orange);background:var(--peach)}
+.matrix .cell.chosen{border-color:#261e44;box-shadow:inset 0 0 0 1.5px #261e44}
+.matrix .cell.unknown{background:#f1f1f5;color:#665f76}
+.matrix .cell.chosen:after{content:"";position:absolute;width:6px;height:6px;right:5px;top:5px;border-radius:4px;background:currentColor}
+.step{display:grid;grid-template-columns:24px 1fr auto;align-items:center;gap:10px;border-top:1px solid #514770;padding:10px 0;font-size:14px}
+.step i{font:12px var(--mono);color:#d2cfeb}
+.step b{font-size:13px;color:var(--acid);font-weight:600}
+.decision{padding:13px 16px;border-radius:9px;background:#403567;color:white;margin-top:8px}
+.decision strong{color:var(--acid)}
+.next{font-size:15px;display:inline-block;margin-right:18px;margin-top:18px}
+.wide{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+td,th{padding:12px 10px;vertical-align:top;line-height:1.45;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{padding-left:0}
+th{color:var(--muted);font-size:13px;font-weight:550}
+tr:last-child td{border:none}
+pre,textarea,code{font:13px/1.55 var(--mono)}
+pre{padding:14px;border-radius:9px;background:#f3f3f8;color:var(--ink);max-height:460px;white-space:pre-wrap;overflow:auto;overflow-wrap:anywhere}
+textarea{display:block;width:100%;height:390px;resize:vertical;tab-size:2;white-space:pre;background:#211e37;color:#eeefea;border:0;border-radius:10px;padding:16px;margin:15px 0}
+details{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+summary{cursor:pointer;font-weight:600;color:var(--vio)}
+details p{margin-top:12px}
+.link{display:inline-block;margin-top:16px;color:var(--vio);font-weight:550}
+footer.shell{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;padding-bottom:36px;font-size:13px;color:var(--muted)}
+label{display:block;font-size:14px;font-weight:550}
+label select{font-weight:400;margin:6px 0}
+[hidden]{display:none!important}
+@media(max-width:990px){
+ .head{padding-block:13px}nav{order:3;width:100%;gap:5px}nav a{flex-grow:1;text-align:center;padding:8px}
+ .grid,.grid.equal{grid-template-columns:1fr}.models button{padding:12px}.models svg{display:none}
+ .matrix .cell{min-height:43px}.hero{padding-top:24px}
+}
+@media(max-width:640px){
+ .shell{padding-inline:15px}.hero{padding:17px 0}h1{font-size:39px}.lead{font-size:16px}
+ nav a{font-size:13px;padding:6px}nav{gap:3px}.head{gap:10px}.kit{font-size:13px}
+ .models{gap:6px;margin-bottom:12px}.models button{padding:9px 7px;text-align:center;justify-content:center}
+ .models strong{font-size:13px;margin:0}.models small{display:none}
+ .box,.dark{padding:16px;border-radius:13px}.matrix{grid-template-columns:45px repeat(4,1fr);gap:4px}
+ .matrix .cell{font-size:12px;min-height:39px}.matrix .axis{font-size:11px}.matrix .cell.chosen:after{display:none}
+ .stats>div+div{padding-left:12px}.key{margin-right:7px;font-size:11px}td,th{font-size:13px;padding:10px 5px}
+ .tag{font-size:11px}.row{gap:8px}.number{font-size:35px}
+ .pills button{padding:9px 10px}textarea{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header><div class="shell head">
+<a class="brand" href="#firm"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#2b2351"/><path d="M25 9H12v18h13M18 13v10M22 18h7" stroke="#e6ff96" stroke-width="2.4" fill="none"/></svg>Coven <span>0.13</span></a>
+<nav><a href="#firm">The firm</a><a href="#copies">Copy the agents</a><a href="#change">Change the rules</a><a href="#search">Design search</a><a href="#code">Code</a></nav>
+<a class="kit" id="kit" href="../Coven-013.zip" download>Offline kit ↓</a>
+</div></header>
+<main class="shell" id="app"><noscript>Enable JavaScript to use the interactive lab.</noscript></main>
+<footer class="shell"><div>Fictional firm · Local simulation · No external actions</div><a href="#scope">Assumptions &amp; research</a></footer>
+<script>(()=>{"use strict";const libs={charter:(module,require)=>{
+'use strict';
+function check(ok,reason){if(!ok)throw Error(reason)}
+const unique=a=>[...new Set(a)];
+function int(x,lo=0,hi=1000000){
+ check(/^-?\d+$/.test(x)&&+x>=lo&&+x<=hi,'Expected an integer in ['+lo+', '+hi+']');return +x
+}
+function identifier(x){
+ check(/^[A-Za-z][A-Za-z0-9_]{0,35}$/.test(x)&&!Object.hasOwn(Object.prototype,x)&&!['and','or','not'].includes(x),'Invalid name '+x);return x
+}
+const safe=x=>{check(Number.isSafeInteger(x)&&Math.abs(x)<2**51,'Unsafe arithmetic');return x};
+const rank={'or':1,'and':2,'==':3,'!=':3,'<':3,'>':3,'<=':3,'>=':3,'+':4,'-':4,'*':5};
+const apply={'+':(a,b)=>safe(a+b),'-':(a,b)=>safe(a-b),'*':(a,b)=>safe(a*b),'==':(a,b)=>a===b,'!=':(a,b)=>a!==b,'<':(a,b)=>a<b,'>':(a,b)=>a>b,'<=':(a,b)=>a<=b,'>=':(a,b)=>a>=b,and:(a,b)=>a&&b,or:(a,b)=>a||b};
+function expression(text,names,want){
+ const toks=text.match(/\d+|[A-Za-z_]\w*|==|!=|>=|<=|\S/g)||[];
+ check(toks.length<180,'Expression limit');let i=0;
+ const node=(t,f,ast)=>({t,f,ast}),refs=new Set();
+ function expr(min=0){
+  const s=toks[i++];let a;
+  if(s==='('){a=expr();check(toks[i++]===')','Expected )')}
+  else if(s==='-'||s==='not'){
+    const x=expr(6);check(x.t===(s==='-'?'num':'bool'),'Invalid unary operator');
+    a=node(x.t,e=>s==='-'?-x.f(e):!x.f(e),{op:'neg',x:x.ast})
+  }else if(/^\d+$/.test(s)){const v=int(s);a=node('num',()=>v,{number:v})}
+  else{check(names.has(s),'Expected numeric name, got '+s);refs.add(s);a=node('num',e=>e[s],{name:s})}
+  while(Object.hasOwn(rank,toks[i])&&rank[toks[i]]>min){
+    const op=toks[i++],r=rank[op],left=a,b=expr(r),t=r<3?'bool':'num';
+    check(left.t===t&&b.t===t,'Type mismatch around '+op);
+    a=node(r<=3?'bool':'num',e=>apply[op](left.f(e),b.f(e)),{op,l:left.ast,r:b.ast})
+  }
+  return a
+ }
+ const x=expr();check(i===toks.length&&x.t===want,'Expected '+want+' expression');x.f.refs=refs;x.f.ast=x.ast;return x.f
+}
+function compile(text){
+ check(typeof text==='string'&&text.length<=16000,'Charter length limit');
+ const lines=text.split(/\r?\n/).map((s,i)=>[s.split('#')[0].trim(),i+1]).filter(([s])=>s);
+ check(lines.shift()?.[0]==='::firm','Expected ::firm');
+ const kinds=new Map(),facts={},assets={},views={},effects={},conditions=[],variables=new Set();
+ let depth=null,speakers,sealers,privacy,score;
+ for(const [s,line]of lines)try{
+   const [op,...a]=s.split(/\s+/);
+   const ref=(x,t)=>{check(kinds.get(x)===t,'Expected '+t+' name, got '+x);return x};
+   const name=t=>{const x=identifier(a[0]);check(!kinds.has(x),'Duplicate '+x);kinds.set(x,t);return x};
+   function list(xs,t){if(xs.length===1&&xs[0]==='-')return [];check(xs.length>0&&unique(xs).length===xs.length,'Expected distinct '+t+' names');return xs.map(x=>ref(x,t))}
+   let k;
+   switch(op){
+    case 'fact':{
+     k=name('fact');check(a[1]==='in'&&a.length>=3,'Expected fact F in ...');
+     const domain=a.slice(2).map(x=>int(x,-1000000));check(unique(domain).length===domain.length,'Repeat in domain');
+     facts[k]=domain;variables.add(k);break
+    }
+    case 'view':k=name('view');check(a[1]==='sees','Expected view V sees ...');views[k]=list(a.slice(2),'fact');break;
+    case 'asset':k=name('asset');check(a.length===2,'Expected asset R quantity');assets[k]=int(a[1]);break;
+    case 'effect':{
+     k=name('effect');check(a[1]==='uses','Expected effect E uses ...');
+     const consumption={};effects[k]=consumption;variables.add(k);
+     if(a[2]==='-'&&a.length===3)break;
+     check(a.length>=4&&a.length%2===0,'Expected asset and positive amount pairs');
+     for(let i=2;i<a.length;i+=2){let key=ref(a[i],'asset');check(!Object.hasOwn(consumption,key),'Repeated asset');consumption[key]=int(a[i+1],1)}
+     break
+    }
+    case 'require':conditions.push({line,test:expression(a.join(' '),variables,'bool'),s});break;
+    case 'owe':{
+     const id=ref(a[0],'effect');check(a[1]==='when','Expected when');
+     const pred=expression(a.slice(2).join(' '),new Set(Object.keys(facts)),'bool');
+     conditions.push({line,test:e=>!pred(e)||e[id]===1,s,refs:pred.refs});break
+    }
+    case 'maximize':check(!score,'Duplicate objective');score=expression(a.join(' '),variables,'num');break;
+    case 'speak':check(!speakers,'Duplicate speak');speakers=list(a,'view');break;
+    case 'seal':check(!sealers,'Duplicate seal');sealers=list(a,'view');break;
+    case 'messages':check(!privacy&&a.length===1&&['open','outcome'].includes(a[0]),'Expected messages open or outcome');privacy=a[0];break;
+    case 'depth':check(depth===null&&a.length===1,'Expected one depth');depth=int(a[0],0,8);break;
+    default:throw Error('Unknown statement '+op)
+   }
+ }catch(e){throw Error('Line '+line+' · '+e.message)}
+ check(score&&speakers&&sealers&&privacy&&depth!==null,'Declare maximize, speak, seal, messages and depth');
+ const ids=Object.keys(effects),cols=Object.entries(facts),resources=Object.keys(assets);
+ check(ids.length&&ids.length<=9&&cols.length<=10&&Object.keys(views).length<=16,'Use 1–9 effects, at most 10 facts and 16 views');
+ const size=cols.reduce((n,[,v])=>n*v.length,1);check(size<=64,'Limit of 64 input worlds');
+ const plans=[];
+ for(let mask=0;mask<2**ids.length;mask++){
+  const bundle=ids.filter((k,i)=>mask&(1<<i));
+  const cost=Object.fromEntries(resources.map(r=>[r,bundle.reduce((n,k)=>n+(effects[k][r]||0),0)]));
+  if(resources.some(r=>cost[r]>assets[r]))continue;
+  plans.push({bundle,cost,mask,flags:Object.fromEntries(ids.map(k=>[k,+bundle.includes(k)]))})
+ }
+ const inputs=cols.reduce((rows,[key,domain])=>rows.flatMap(x=>domain.map(v=>({...x,[key]:v}))),[{}]);
+ const observations={};
+ for(const [k,keys] of Object.entries(views)){
+   observations[k]=unique(inputs.map(input=>keys.map(f=>input[f]).join(',')||'*'));
+   if(speakers.includes(k))check(observations[k].length<=8,'A speaking view can have at most eight distinct tuples. '+k+' has '+observations[k].length)
+ }
+ const worlds=inputs.map((input,id)=>{
+  const values=plans.map(p=>{const env={...input,...p.flags};return conditions.every(c=>c.test(env))?score(env):null});
+  const ok=values.filter(x=>x!==null);
+  const best=ok.length?Math.max(...ok):null,ideal=best===null?-1:values.indexOf(best);
+  const obs=Object.fromEntries(Object.entries(views).map(([k,keys])=>[k,keys.map(f=>input[f]).join(',')||'*']));
+  return {id,input,obs,values,best,ideal}
+ });
+ return {text,facts,assets,views,effects,plans,speakers,sealers,privacy,depth,observations,worlds,conditions,objective:score.ast}
+}
+module.exports={compile,unique,check,int};
+
+},
+search:(module,require)=>{
+'use strict';
+const {unique,check}=require('./charter');
+// Exact minimax synthesis for the finite public decision-tree model.
+function synthesize(m,{limit=200000}={}){
+ const stats={states:0,partitions:0,pruned:0,memoHits:0,blockedByOutcome:0};
+ const blocked=[],examples=[],memo=new Map(),questions=new Map(),terminals=new Map();
+ const all=m.worlds.map(w=>w.id),W=m.worlds,strict=m.privacy==='outcome';
+ const impossible=W.find(w=>w.ideal<0);
+ if(impossible)return {frontier:[],stats,reason:'The charter itself has no legal outcome.',witness:impossible.input};
+ if(!m.sealers.length)return {frontier:[],stats,reason:'No view has the right to commit.'};
+ const losses=unique(W.flatMap(w=>w.values.filter(x=>x!==null).map(x=>w.best-x))).sort((a,b)=>a-b);
+ const group=(ids,k)=>{
+  const g=new Map();for(const i of ids){const v=W[i].obs[k];if(!g.has(v))g.set(v,[]);g.get(v).push(i)}
+  return g
+ };
+ function leaves(ids){
+  const tag=ids.join('.');
+  if(terminals.has(tag))return terminals.get(tag);
+  const candidates=[];
+  for(const view of m.sealers){
+   let loss=0,rows=[];
+   for(const [key,part]of group(ids,view)){
+    let current=Infinity,plan;
+    for(let j=0;j<m.plans.length;j++){
+     let worst=0;
+     for(const i of part){
+      const w=W[i],v=w.values[j];
+      if(v===null||(strict&&w.ideal!==j)){worst=Infinity;break}
+      worst=Math.max(worst,w.best-v)
+     }
+     if(worst<current){current=worst;plan=j}
+    }
+    if(!Number.isFinite(current)){loss=Infinity;break}
+    loss=Math.max(loss,current);rows.push({key,plan})
+   }
+   if(Number.isFinite(loss))candidates.push({op:'seal',view,rows,loss,nodes:0,depth:0})
+  }
+  candidates.sort((a,b)=>a.loss-b.loss||a.rows.length-b.rows.length);
+  terminals.set(tag,candidates);return candidates
+ }
+ function splits(ids){
+  const tag=ids.join('.');
+  if(questions.has(tag))return questions.get(tag);
+  const found=new Set(),out=[];
+  for(const view of m.speakers){
+   const keys=[...group(ids,view).keys()];
+   // Only test subsets containing the first local tuple. Negating a
+   // question and exchanging both branches gives the same decision tree.
+   for(let n=1;n<(1<<keys.length)-1;n+=2){
+    const yes=keys.filter((v,i)=>n&(1<<i)),L=[],R=[];
+    for(const i of ids)(yes.includes(W[i].obs[view])?L:R).push(i);
+    const code=L.join('.');if(found.has(code))continue;
+    found.add(code);
+    if(strict){
+     const y=L.find(i=>R.some(j=>W[j].ideal===W[i].ideal));
+     if(y!==undefined){
+      stats.blockedByOutcome++;
+      if(ids.length===all.length)blocked.push({view,yes,left:y,right:R.find(j=>W[j].ideal===W[y].ideal)});
+      continue
+     }
+    }
+    out.push({view,yes,L,R})
+   }
+  }
+  out.sort((a,b)=>Math.abs(a.L.length-a.R.length)-Math.abs(b.L.length-b.R.length));
+  questions.set(tag,out);return out
+ }
+ function solve(ids,d,bound){
+  const key=d+'/'+bound+'/'+ids.join('.');
+  if(memo.has(key)){stats.memoHits++;return memo.get(key)}
+  check(++stats.states<=limit,'Search limit reached. No verdict.');
+  const direct=leaves(ids)[0];
+  let best=direct&&direct.loss<=bound?direct:null;
+  if(!best&&d){
+   for(const {view,yes,L,R} of splits(ids)){
+    stats.partitions++;
+    check(stats.partitions<=limit*8,'Partition limit reached. No verdict.');
+    const trace=ids.length===all.length&&examples.length<150;
+    const record=status=>{if(trace)examples.push({bound,depth:d,view,yes,status})};
+    const left=solve(L,d-1,bound);
+    if(!left||(best&&1+left.nodes>=best.nodes)){stats.pruned++;record(!left?'left fails':'size bound');continue}
+    const right=solve(R,d-1,bound);
+    if(!right){record('right fails');continue}
+    const nodes=1+left.nodes+right.nodes;
+    if(!best||nodes<best.nodes){
+     best={op:'ask',view,yes,left,right,nodes,depth:1+Math.max(left.depth,right.depth),loss:Math.max(left.loss,right.loss)};
+     record('improved');if(nodes===1)break
+    }else record('discarded')
+   }
+  }
+  memo.set(key,best);return best
+ }
+ const frontier=[];
+ for(let d=0;d<=m.depth;d++){
+  const prev=frontier.at(-1);
+  let best=prev?.tree||null;
+  let lo=0,hi=strict?0:best?losses.indexOf(best.loss)-1:losses.length-1;
+  if(best?.loss===0)hi=-1;
+  while(lo<=hi){
+   const j=(lo+hi)>>1,trial=solve(all,d,losses[j]);
+   if(trial){best=trial;hi=j-1}else lo=j+1
+  }
+  frontier.push({budget:d,tree:best,loss:best?.loss??null,depth:best?.depth??null,nodes:best?.nodes??null})
+ }
+ const exact=frontier.find(f=>f.loss===0)?.budget??null;
+ return {frontier,stats,exact,examples,blocked,reason:frontier.at(-1)?.tree?null:'No admissible protocol within the declared answer bound.'}
+}
+module.exports={synthesize};
+
+},
+protocol:(module,require)=>{
+'use strict';
+const {check,unique}=require('./charter');
+function emit(m,tree){
+ check(tree,'No program could be emitted');
+ function print(t,indent){
+  const inner=indent+'  ';
+  if(t.op==='ask')return [indent+'ask '+t.view+' in '+t.yes.join(' '),print(t.left,inner),indent+'else',print(t.right,inner),indent+'end'].join('\n');
+  return [indent+'seal '+t.view,...t.rows.map(({key,plan})=>inner+'on '+key+' do '+(m.plans[plan].bundle.join(' ')||'-')),indent+'end'].join('\n')
+ }
+ return '::protocol\n'+print(tree,'')+'\n'
+}
+function parse(m,text){
+ check(text.length<=100000,'Program too large');
+ const rows=text.split(/\r?\n/).map(x=>x.split('#')[0].trim()).filter(Boolean);
+ let i=0;
+ const keyword=k=>check(rows[i++]===k,'Expected '+k+' at instruction '+i);
+ keyword('::protocol');
+ function node(d){
+  check(d<=m.depth,'Public answer limit exceeded');
+  const [op,view,...args]=(rows[i++]||'').split(/\s+/);
+  const allowed=m.observations[view];
+  if(op==='ask'){
+   check(m.speakers.includes(view),'Question outside a speaking view');
+   const yes=args.slice(1);
+   check(args[0]==='in'&&yes.length&&unique(yes).length===yes.length&&yes.every(x=>allowed.includes(x)),'Invalid local predicate');
+   const left=node(d+1);keyword('else');const right=node(d+1);keyword('end');
+   return {op,view,yes,left,right}
+  }
+  check(op==='seal'&&m.sealers.includes(view)&&!args.length,'Invalid closing authority');
+  const table=[];
+  while(rows[i]?.startsWith('on ')){
+   const [on,key,sep,...ids]=rows[i++].split(/\s+/);
+   check(on==='on'&&sep==='do'&&allowed.includes(key)&&!table.some(t=>t.key===key),'Invalid or repeated observation');
+   check(ids.length>0,'Missing effect');
+   const plan=m.plans.findIndex(p=>(p.bundle.join(' ')||'-')===ids.join(' '));
+   check(plan>=0,'Unknown or overdrawn bundle. List effects in declaration order.');
+   table.push({key,plan})
+  }
+  keyword('end');check(table.length,'Empty closing table');
+  return {op,view,rows:table}
+ }
+ const root=node(0);check(i===rows.length,'Trailing instructions');return root
+}
+// A pure worker. Its complete private input is the single tuple in packet.
+// There is no worker directory, shared conversation or authority on the worker.
+function worker(packet){
+ if(packet.op==='ask')return packet.yes.includes(packet.tuple);
+ return packet.rows.find(x=>x.key===packet.tuple)?.plan
+}
+function run(m,tree,input,agent=worker){
+ check(Object.keys(input).length===Object.keys(m.facts).length&&Object.entries(m.facts).every(([k,v])=>v.includes(input[k])),'Input outside charter');
+ let t=tree,path=[],transcript=[];
+ for(let i=0;i<=m.depth;i++){
+  const tuple=m.views[t.view].map(k=>input[k]).join(',')||'*';
+  const packet=t.op==='ask'?{op:'ask',view:t.view,yes:t.yes,tuple}:{op:'seal',view:t.view,rows:t.rows,tuple};
+  const expected=worker(packet);
+  check(expected!==undefined,'Uncovered local observation at '+t.view);
+  const reply=agent===worker?expected:agent(structuredClone(packet));
+  check(reply===expected,'Worker reply differs from the certified local rule');
+  if(t.op==='ask'){
+   transcript.push(t.view+' '+(reply?'yes':'no'));
+   path.push({view:t.view,op:'ask',yes:t.yes,answer:reply});t=reply?t.left:t.right
+  }else{
+   transcript.push('seal '+t.view);path.push({view:t.view,op:'seal'});
+   return {plan:reply,bundle:m.plans[reply].bundle.slice(),path,transcript:transcript.join(' / ')}
+  }
+ }
+ throw Error('Too many questions')
+}
+function verify(m,tree){
+ let worst=-1,depth=0,witness;const cases=[],byChoice=new Map();let leak=null;
+ for(const w of m.worlds){
+  check(w.ideal>=0,'No legal result in world '+w.id);
+  const result=run(m,tree,w.input),value=w.values[result.plan];
+  check(value!==null,'Hard rule violated in world '+w.id);
+  const loss=w.best-value,record={id:w.id,input:w.input,...result,value,loss,best:w.best,ideal:w.ideal};
+  cases.push(record);depth=Math.max(depth,result.path.length-1);
+  if(loss>worst){worst=loss;witness=record}
+  const prev=byChoice.get(result.plan);
+  if(prev&&prev.transcript!==result.transcript&&!leak)leak={a:prev.id,b:w.id};
+  if(!prev)byChoice.set(result.plan,record);
+  if(m.privacy==='outcome'){
+   check(w.ideal===result.plan,'Outcome rule requires the canonical optimum');
+   check(!leak,'Different public transcripts for the same decision')
+  }
+ }
+ return {worst,depth,witness,cases,leak}
+}
+// Single-process model of one company's durable opportunity. prepare may be
+// run repeatedly. Only publish can change the ledger. Replacement is prospective.
+function office(m,code,input,key='Issue1'){
+ let policy,revision=0,receipt=null,balance={...m.assets};
+ const notes=[],facts={...input};
+ const replace=newCode=>{
+  const parsed=parse(m,newCode);verify(m,parsed);policy=parsed;revision++;
+  notes.push({event:'replace',revision})
+ };
+ replace(code);
+ function prepare(agent=worker){
+  const result=run(m,policy,facts,agent);
+  return {key,revision,plan:result.plan,transcript:result.transcript}
+ }
+ function publish(ticket){
+  check(ticket.key===key,'Wrong opportunity');
+  if(receipt)return {status:'replay',receipt:structuredClone(receipt)};
+  if(ticket.revision!==revision)return {status:'stale'};
+  const checked=prepare();
+  check(ticket.plan===checked.plan&&ticket.transcript===checked.transcript,'Proposal differs from program');
+  const p=m.plans[checked.plan],next={...balance};
+  for(const [asset,amount] of Object.entries(p.cost)){check(next[asset]>=amount,'Overdrawn');next[asset]-=amount}
+  // One logical transaction with no interleaving in this interpreter.
+  balance=next;receipt={key,revision,bundle:p.bundle.slice()};
+  notes.push({event:'commit',...receipt});
+  return {status:'committed',receipt:structuredClone(receipt)}
+ }
+ return {prepare,publish,replace,snapshot:()=>structuredClone({revision,balance,receipt,notes})}
+}
+module.exports={emit,parse,worker,run,verify,office};
+
+},
+firm:(module,require)=>{
+'use strict';
+const {compile,check}=require('./charter'),{synthesize}=require('./search'),P=require('./protocol');
+function evaluate(source,options){
+ const m=compile(source),r=synthesize(m,options);
+ const frontier=r.frontier.map(row=>{
+  if(!row.tree)return {...row,program:null};
+  const program=P.emit(m,row.tree),parsed=P.parse(m,program),audit=P.verify(m,parsed);
+  check(audit.worst===row.loss&&audit.depth===row.depth,'Compiler and replay disagree');
+  return {budget:row.budget,depth:row.depth,nodes:row.nodes,loss:row.loss,program,audit}
+ });
+ return {m,r:{...r,frontier}}
+}
+function adjust(src,edits){
+ // All design variants are expressible as source-level edits.
+ return src.split('\n').map(line=>{
+  const k=line.trim().split(/\s+/)[0];return Object.hasOwn(edits,k)?k+' '+edits[k]:line
+ }).join('\n')
+}
+module.exports={evaluate,adjust};
+
+},
+rewrite:(module,require)=>{
+'use strict';
+const {compile,check}=require('./charter'),{evaluate,adjust}=require('./firm');
+function audit(before,after){
+ const a=compile(before),b=compile(after);
+ for(const key of ['facts','effects','assets'])check(JSON.stringify(a[key])===JSON.stringify(b[key]),'Migration needs identical '+key+' interfaces');
+ const violations=[],winners=[],empty=[],changed=[];
+ for(const w of b.worlds){
+  const prior=a.worlds[w.id].ideal;
+  if(prior!==w.ideal)changed.push({input:w.input,was:a.plans[prior]?.bundle??null,now:b.plans[w.ideal]?.bundle??null});
+  if(w.ideal===-1){empty.push(w.input);continue}
+  for(let i=0;i<w.values.length;i++)if(w.values[i]!==null&&a.worlds[w.id].values[i]===null){
+   const p=b.plans[i],env={...w.input,...p.flags};
+   const v={world:w.id,input:w.input,bundle:p.bundle,failed:a.conditions.filter(c=>!c.test(env)).map(c=>c.s),value:w.values[i]};
+   violations.push(v);if(i===w.ideal)winners.push(v)
+  }
+ }
+ return {ok:!violations.length&&!empty.length,violations,winners,empty,changed,worlds:b.worlds.length}
+}
+// Search code repairs. Restoring the fewest old constraints is permitted.
+// No fact, payment, rights, or customer term is fabricated.
+function repair(before,proposal){
+ const missing=compile(before).conditions.map(x=>x.s).filter(s=>!proposal.split('\n').map(x=>x.trim()).includes(s));
+ check(missing.length<=10,'At most ten candidate conditions');
+ const trials=Array.from({length:2**missing.length},(_,n)=>missing.filter((_,i)=>n&(1<<i))).sort((a,b)=>a.length-b.length);
+ const ledger=[];
+ for(const patch of trials){
+  const source=proposal.trim()+'\n'+patch.join('\n')+'\n',a=audit(before,source);
+  let exact=null;
+  if(a.ok)exact=evaluate(source).r.exact;
+  ledger.push({patch,ok:a.ok,exact,counterexample:a.violations[0]||a.empty[0]||null});
+  if(a.ok&&exact!==null)return {source,patch,ledger}
+ }
+ return {source:null,ledger}
+}
+function variants(source){
+ const m=compile(source),keys=Object.keys(m.facts);
+ check(keys.length===2&&!m.views.Joint,'Expected two private facts');
+ const joined=source.replace(/^seal .+$/m,'view Joint sees '+keys.join(' ')+'\nseal Joint');
+ return {registry:source,delegated:adjust(source,{seal:m.speakers.join(' ')}),joined:adjust(joined,{speak:'-'})}
+}
+// Enumerate possible organizational interfaces. A dormant view with no
+// speaking or signing access is never invoked. A newly joined view can only sign.
+function designs(source){
+ const m=compile(source),names=Object.keys(m.views);
+ check(names.length<=4,'At most four starting views');
+ const subsets=a=>Array.from({length:2**a.length},(_,n)=>a.filter((_,i)=>n&(1<<i)));
+ const joint=variants(source).joined,results=[];
+ for(const messages of ['open','outcome']){
+  for(const speak of subsets(m.speakers))for(const seal of subsets([...names,'Joint']).slice(1)){
+   const joins=seal.includes('Joint')?1:0;
+   const code=adjust(joins?joint:source,{messages,speak:speak.join(' ')||'-',seal:seal.join(' ')});
+   const solved=evaluate(code).r;
+   const exact=solved.exact,extra=seal.filter(x=>!m.sealers.includes(x)).length;
+   results.push({messages,speak,seal,joins,extra,exact,curve:solved.frontier.map(x=>x.loss),loss:solved.frontier.at(-1)?.loss??null})
+  }
+ }
+ const dominates=(a,b)=>{
+  const x=[a.joins,a.extra,a.exact,a.speak.length],y=[b.joins,b.extra,b.exact,b.speak.length];
+  return a.messages===b.messages&&a.exact!==null&&x.every((v,i)=>v<=y[i])&&x.some((v,i)=>v<y[i])
+ };
+ const efficient=results.filter(b=>b.exact!==null&&!results.some(a=>dominates(a,b)));
+ return {results,efficient}
+}
+module.exports={audit,repair,variants,designs}
+
+},
+threshold:(module,require)=>{
+'use strict';
+// Outside the finite test grid, analyze a single nonnegative integer fact
+// under the additional hypothesis that eligibility does not depend on it.
+// The formulas and tie handling use exact BigInt throughout.
+const {compile,check}=require('./charter');
+function affine(ast,env,key){
+ if('number' in ast)return [0n,BigInt(ast.number)];
+ if(ast.name)return ast.name===key?[1n,0n]:[0n,BigInt(env[ast.name])];
+ if(ast.op==='neg')return affine(ast.x,env,key).map(x=>-x);
+ const [a,b]=affine(ast.l,env,key),[c,d]=affine(ast.r,env,key);
+ if(ast.op==='+')return [a+c,b+d];if(ast.op==='-')return [a-c,b-d];
+ check(ast.op==='*'&&a*c===0n,'Value is nonlinear in '+key+'. No unbounded verdict.');
+ return [a*d+b*c,b*d]
+}
+function floor(x,d){return x/d-(x%d<0n?1n:0n)}
+const ceil=(x,d)=>-floor(-x,d);
+function extend(before,after,key){
+ const a=compile(before),b=compile(after);
+ for(const name of ['facts','effects','assets'])check(JSON.stringify(a[name])===JSON.stringify(b[name]),'Interface mismatch');
+ check(Object.hasOwn(a.facts,key),'Unknown variable '+key);
+ for(const m of [a,b])for(const c of m.conditions)check(!(c.refs||c.test.refs).has(key),'Eligibility depends on '+key+'. No unbounded verdict.');
+ let contexts=0;const violations=[];
+ for(const w of b.worlds){
+  if(w.input[key]!==b.facts[key][0])continue;
+  contexts++;const env={...w.input};delete env[key];
+  check(w.ideal>=0&&a.worlds[w.id].ideal>=0,'Infeasible context. No unbounded verdict.');
+  const allowed=b.plans.flatMap((p,i)=>w.values[i]===null?[]:[{i,p,line:affine(b.objective,{...env,...p.flags},key)}]);
+  for(const x of allowed){
+   if(a.worlds[w.id].values[x.i]!==null)continue;
+   const tests=[];let feasible=true,lo=0n,hi=null;
+   for(const y of allowed){
+    if(y.i===x.i)continue;
+    const coefficient=x.line[0]-y.line[0];
+    const minimum=y.line[1]-x.line[1]+BigInt(y.i<x.i);
+    tests.push({competitor:y.p.bundle,coefficient:String(coefficient),minimum:String(minimum)});
+    if(coefficient>0n){const n=ceil(minimum,coefficient);if(n>lo)lo=n}
+    else if(coefficient<0n){const n=floor(-minimum,-coefficient);if(hi===null||n<hi)hi=n}
+    else if(minimum>0n)feasible=false;
+   }
+   if(feasible&&(hi===null||lo<=hi))violations.push({context:env,bundle:x.p.bundle,from:String(lo),through:hi===null?null:String(hi),tests})
+  }
+ }
+ violations.sort((x,y)=>BigInt(x.from)<BigInt(y.from)?-1:BigInt(x.from)>BigInt(y.from)?1:0);
+ return {variable:key,contexts,first:violations[0]?.from??null,violations}
+}
+module.exports={extend};
+
+}},cache={};function req(n){let k=n.split("/").pop();if(!cache[k]){cache[k]={};libs[k](cache[k],req)}return cache[k].exports}
+const ex={"copies":"::firm\n# A digital product with no shared stock limit. A license is owed to each buyer.\nfact juniper in 0 1\nfact harbor in 0 1\nview Store sees juniper harbor\neffect SendJuniper uses -\neffect SendHarbor uses -\nrequire SendJuniper == juniper\nrequire SendHarbor == harbor\nmaximize 100 * SendJuniper + 80 * SendHarbor\nspeak -\nseal Store\nmessages open\ndepth 0\n","loyalty":"::firm\n# Proposed rewrite. It rewards renewal with internal points.\n# It does not entitle a customer to renew.\nfact renewed in 0 1\nfact offer in 500 3000 6000\nview Contract sees renewed\nview Market sees offer\nasset Cover 1\neffect Incumbent uses Cover 1\neffect NewDeal uses Cover 1\nrequire Incumbent + NewDeal == 1\nrequire Incumbent \u003c= renewed\nmaximize 10000 * Incumbent + offer * NewDeal\nspeak Contract Market\nseal Market\nmessages open\ndepth 3\n","portfolio":"::firm\n# A firm sells subscriptions. Two orders may share a limited pool of credits.\nfact priceA in 3 7 11\nfact priceB in 2 8 12\nfact prepaid in 0 1\nview A sees priceA\nview B sees priceB\nview Accounts sees prepaid\nasset Credits 4\nasset Premium 1\neffect Renew uses Credits 2\neffect Basic uses Credits 2\neffect Pro uses Credits 3 Premium 1\neffect Trial uses Credits 1 Premium 1\nowe Renew when prepaid == 1\nrequire Renew \u003c= prepaid\nmaximize Basic * priceA + Pro * priceB + Trial\nspeak A B Accounts\nseal Accounts\nmessages open\ndepth 4\n","press":"::firm\n# An autonomous publisher. One exclusive cover, two private bids.\nfact north in 1000 3000 5000 7000\nfact south in 2000 4000 6000 8000\nview North sees north\nview South sees south\nview Registry sees -\nasset Cover 1\neffect BookNorth uses Cover 1\neffect BookSouth uses Cover 1\nrequire BookNorth + BookSouth == 1\nmaximize north * BookNorth + south * BookSouth\nspeak North South\nseal Registry\nmessages open\ndepth 4\n","refunds":"::firm\n# The refund must be issued exactly when payment cleared and goods came back.\nfact paid in 0 1\nfact returned in 0 1\nview Billing sees paid\nview Warehouse sees returned\nview Registry sees -\nasset Claim 1\neffect Refund uses Claim 1\neffect Decline uses Claim 1\nrequire Refund + Decline == 1\nrequire Refund == 0 or (paid == 1 and returned == 1)\nowe Refund when paid == 1 and returned == 1\nmaximize Refund * 90\nspeak Billing Warehouse\nseal Registry\nmessages open\ndepth 3\n","reserved":"::firm\n# One customer has a right to renew at a fixed rate.\nfact renewed in 0 1\nfact offer in 500 3000 6000\nview Contract sees renewed\nview Market sees offer\nasset Cover 1\neffect Incumbent uses Cover 1\neffect NewDeal uses Cover 1\nowe Incumbent when renewed == 1\nrequire Incumbent + NewDeal == 1\nrequire Incumbent \u003c= renewed\nmaximize 1000 * Incumbent + offer * NewDeal\nspeak Contract Market\nseal Market\nmessages open\ndepth 3\n"},prior=[
+  {
+    "copies": 1,
+    "days": 2,
+    "earliest": 6,
+    "lower": 5,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 2,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Jules",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 2,
+    "days": 2,
+    "earliest": 5,
+    "lower": 5,
+    "status": "pass",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 2,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 3,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 4,
+    "days": 2,
+    "earliest": 5,
+    "lower": 5,
+    "status": "pass",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 2,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 3,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 16,
+    "days": 2,
+    "earliest": 5,
+    "lower": 5,
+    "status": "pass",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 2,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 3,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 1,
+    "days": 3,
+    "earliest": 7,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 2,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 7,
+        "end": 7,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Jules",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 2,
+    "days": 3,
+    "earliest": 6,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 4,
+    "days": 3,
+    "earliest": 6,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 16,
+    "days": 3,
+    "earliest": 6,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  }
+]
+;const designs=req("rewrite").designs(ex.press);
+'use strict';
+const F=req('firm'),R=req('rewrite'),C=req('charter'),P=req('protocol');
+const $=s=>document.getElementById(s),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd=x=>'$'+x.toLocaleString('en-US'),short=x=>'$'+(x/1000)+'k',winner=x=>x.bundle[0].slice(4);
+const forms=R.variants(ex.press);
+const examples={...ex,delegated:forms.delegated,joined:forms.joined,private:F.adjust(ex.press,{messages:'outcome'}),missing:ex.refunds.replace('view Warehouse sees returned','view Warehouse sees -')};
+const tag=t=>'<div class="tag">'+t+'</div>',box=(c,d=false)=>'<section class="'+(d?'dark':'box')+'">'+c+'</section>';
+const grid=(a,b,more='')=>'<div class="grid '+more+'">'+box(a)+box(b,true)+'</div>';
+const hero=(k,title,sub)=>'<div class="hero">'+tag(k)+'<h1>'+title+'</h1><p class="lead">'+sub+'</p></div>';
+const note=(t,tone='')=>'<div class="note '+tone+'">'+t+'</div>';
+const details=(title,t)=>'<details><summary>'+title+'</summary>'+t+'</details>';
+const link=(id,t)=>'<a class="next" href="#'+id+'">'+t+' →</a>';
+const row=(a,b)=>'<div class="row spread">'+a+b+'</div>';
+const stat=(label,x,hint)=>'<div>'+tag(label)+'<div class="number">'+x+'</div><small>'+hint+'</small></div>';
+const pills=(key,opts,value)=>'<div class="pills">'+opts.map(([v,label])=>'<button data-key="'+key+'" data-value="'+v+'" aria-pressed="'+(value===v)+'" class="'+(value===v?'sel':'')+'">'+label+'</button>').join('')+'</div>';
+const button=(v,t,primary=false)=>'<button class="'+(primary?'primary':'')+'" data-action="'+v+'">'+t+'</button>';
+const table=(h,rows)=>'<div class="wide"><table><thead><tr>'+h.map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const setting={mode:'registry',id:10,depth:3,privacy:'open',copies:1000,version:'loyalty',offer:6000,renewed:1};
+const layoutNames={registry:'Separate registry',delegated:'Delegate closing',joined:'Combine the bids'};
+const explanations={
+ registry:'Only a neutral registry may commit. It sees no raw bid, only public answers.',
+ delegated:'Either bidding context can close using its own private bid and public answers.',
+ joined:'One authorized context can read both bids and close. It needs no public questions.'
+};
+function sketch(i){
+ return '<svg aria-hidden="true" width="48" height="37" viewBox="0 0 48 37" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><circle cx="7" cy="30" r="5"/>'+
+ ['<path d="M12 7h6v11h12M12 30h6V18"/><rect x="30" y="12" width="13" height="13" rx="2"/>',
+  '<path d="M12 7h20M12 30h20M7 12v13" stroke-dasharray="3 2"/><rect x="31" y="2" width="11" height="11" rx="2"/><rect x="31" y="24" width="11" height="11" rx="2"/>',
+  '<path d="M12 7h5l10 10M12 30h5l10-10"/><circle cx="34" cy="18" r="9"/><path d="M30 18l3 3 5-6"/>'][i]+'</svg>'
+}
+function modes(){
+ const sub=['Only a neutral agent can commit.','Either sales agent can commit.','One trusted agent sees both bids.'];
+ return '<div class="models">'+Object.entries(layoutNames).map(([k,v],i)=>'<button class="'+(setting.mode===k?'sel':'')+'" data-key="mode" data-value="'+k+'" aria-pressed="'+(setting.mode===k)+'">'+sketch(i)+'<span><strong>'+v+'</strong><small>'+sub[i]+'</small></span></button>').join('')+'</div>'
+}
+const firmSrc=()=>F.adjust(forms[setting.mode],{messages:setting.privacy});
+function matrix(m,f){
+ const btn=w=>{
+  const a=f?.audit?.cases[w.id],who=a?winner(a):'—',bad=a?.loss>0,sel=setting.id===w.id;
+  const title='North '+usd(w.input.north)+', South '+usd(w.input.south)+' · '+(a?who+' wins, '+usd(a.loss)+' missed':'no protocol');
+  return '<button aria-label="'+title+'" title="'+title+'" aria-pressed="'+sel+'" data-key="id" data-value="'+w.id+'" class="cell '+(bad?'bad':a?who.toLowerCase():'unknown')+(sel?' chosen':'')+'">'+(bad?'−'+short(a.loss):who)+'</button>'
+ };
+ return '<div class="matrix"><span></span>'+m.facts.south.map(x=>'<span class="axis">'+short(x)+'</span>').join('')+
+ m.facts.north.map((x,i)=>'<span class="axis">'+short(x)+'</span>'+m.worlds.slice(i*4,i*4+4).map(btn).join('')).join('')+'</div>'
+}
+const caption=w=>'North '+usd(w.input.north)+' · South '+usd(w.input.south);
+function result(m,r,f){
+ const w=m.worlds[setting.id],rec=f?.audit?.cases[w.id];
+ if(!rec)return tag('No admissible protocol')+'<h2>The first question already reveals too much.</h2><p>We tried all '+r.blocked.length+' distinct first splits, after removing equivalent reversals. Each distinguishes two cases with the same winner.</p><div class="line"><h3>One counterexample</h3><p>South offers $8,000. North might offer $1,000 or $3,000. South wins either way.</p><p>Asking “Is North’s bid $1,000?” would expose a difference the winner alone never reveals.</p></div><div class="line"><p class="small">This applies to ordinary public questions in this language. A trusted joint comparison changes who has access.</p>'+button('join','Try a joint comparison',true)+'</div>';
+ const steps=rec.path.filter(x=>x.op==='ask');
+ return '<div class="stats">'+stat('Answers needed',r.exact,'Worst case for a perfect choice')+stat('Missed revenue',usd(f.loss),'Worst loss at the chosen limit')+'</div>'+
+ '<div class="line">'+tag('One deal · decision trace')+'<h3>'+caption(w)+'</h3>'+
+ (steps.length?steps.map((x,i)=>'<div class="step"><i>0'+(i+1)+'</i><span>'+x.view+' bid is '+x.yes.map(t=>usd(+t)).join(' or ')+'?</span><b>'+(x.answer?'YES':'NO')+'</b></div>').join(''):'<p class="small mb">'+(setting.mode==='joined'?'The joint context compares the two bids privately.':'No public answer is used on this path.')+'</p>')+
+ '<div class="decision"><strong>'+winner(rec)+' gets the cover for '+usd(rec.value)+'.</strong><br><small>'+rec.path.at(-1).view+' commits · '+(rec.loss?usd(rec.loss)+' below best':'best offer secured')+'</small></div></div>'+
+ '<div class="line"><p class="small">'+explanations[setting.mode]+'</p>'+link('code','See the generated program')+'</div>'
+}
+function firm(){
+ const {m,r}=F.evaluate(firmSrc()),f=r.frontier[setting.depth],strict=setting.privacy==='outcome';
+ const left=row(tag('All 16 deals'),'<span class="small">Choose any square</span>')+'<h2>Who gets the cover?</h2>'+
+ '<p class="small">North bids down the left. South bids across the top. Each cell shows the winner or the value lost by choosing the lower offer.</p>'+matrix(m,f)+
+ '<div><span class="key"><i class="north"></i>North</span><span class="key"><i class="south"></i>South</span><span class="key"><i style="background:#ffc5ac"></i>Missed revenue</span></div>'+
+ '<div class="line">'+row('<b>Public answer limit</b>',pills('depth',[0,1,2,3].map(n=>[n,n]),setting.depth))+
+ '<p class="small mt">Each answer is a public yes or no. The final sale is always announced. The simulator can see the full grid. Agents see only their permitted inputs.</p></div>';
+ const bottom=row('<div><h3>What may the public record reveal?</h3><p class="small">Winner only requires the same public conversation for any two deals with the same winner.</p></div>',pills('privacy',[['open','Allow questions'],['outcome','Winner only']],setting.privacy));
+ return hero('Coven 0.13 · An agent-run publisher','One cover. Unlimited agents.','Two agents bring private offers for one exclusive sponsorship. Both can be copied for free. What is the least they must tell each other to always take the better offer?')+
+ modes()+grid(left,result(m,r,f))+'<div class="mt">'+box(bottom+
+ (strict?note(r.exact===null?'Even unlimited public replies cannot solve this version. No informative first question is allowed.':'The comparison is private to the joint context. Outsiders see only the winning side.',r.exact===null?'warn':'good'):note('Under these rules a neutral registry needs three answers in the worst case. Delegation needs two. One joint computation needs zero. The cost of joining is access to both private offers.'))+
+ details('What exactly is being counted?','<p>Each public reply is one bit. Everyone knows the program, so the next question follows from earlier answers. The final binding choice, input collection, execution time and the cost of granting access are excluded. A perfect choice takes the higher of the two fixed offers. Neither side is bargaining or misreporting.</p>')+
+ link('search','Explore 120 designs')+link('copies','Replace every agent'))+'</div>'
+}
+function copies(){
+ const {m,r}=F.evaluate(ex.press),exact=r.frontier[3].program,draft=r.frontier[0].program,w=m.worlds[setting.id];
+ const office=P.office(m,draft,w.input),old=office.prepare();office.replace(exact);
+ const late=office.publish(old),requests=Array.from({length:setting.copies},()=>office.prepare(x=>P.worker(x)));
+ const stats={committed:0,replay:0};requests.reverse().forEach(ticket=>stats[office.publish(ticket).status]++);
+ office.replace(draft);const final=office.publish(office.prepare()),snap=office.snapshot();
+ const left=tag('One shared commitment')+'<h2>Run the same deal again</h2><p>'+caption(w)+'. Every copy of the generated program starts from the same facts. The firm stores the right to this cover and the receipt.</p><div class="mt">'+pills('copies',[1,2,10,1000].map(x=>[x,x.toLocaleString('en-US')+' '+(x===1?'copy':'copies')]),setting.copies)+'</div><div class="mt">'+
+ table(['Event','Result'],[['Replace the first decision program','A pending proposal is '+late.status+'.'],['Start '+requests.length.toLocaleString('en-US')+' fresh copies','Each produces a closing proposal.'],['Commit proposals in reverse order',stats.committed+' new sale · '+stats.replay+' repeats'],['Replace every worker and retry','Original receipt for '+final.receipt.bundle[0].slice(4)],['Remaining covers',snap.balance.Cover]])+'</div>'+
+ note('We simulated one atomic ledger. If every worker independently sent a binding order, the same input could produce '+requests.length.toLocaleString('en-US')+' separate submissions.','good');
+ const right=tag('The firm after replacement')+'<div class="stats mt">'+stat('Workers kept','0','New execution for every step')+stat('Sales kept',stats.committed,'One durable receipt')+'</div>'+
+ '<div class="line"><h2>The promise survives.</h2><p>Workers can disappear. The next worker still finds the prior sale. Copying the decision program cannot copy the right to sell the same cover.</p><p class="small">This simulation keeps a single ledger in memory. It does not send orders or provide real payment guarantees.</p></div>'+link('change','Try rewriting the contract');
+ return hero('Replacement test','What belongs to the firm?','Take away the entire workforce, including the model that made the decision. Leave the record of the company’s commitments intact.')+
+ grid(left,right)+'<div class="mt">'+box(tag('Replay of Coven 0.12')+'<h2>The old staffing result changes</h2><p>Jules used to be the only person who could move data and handle a renewal. Give the company free copies with the same skills. Keep the original task lengths and sequence fixed.</p><div class="mt">'+table(['Work time for data move','1 instance','2 instances','4 instances','16 instances'],[2,3].map(d=>[d+' days',...prior.filter(x=>x.days===d).map(x=>({5:'Friday',6:'Next Monday',7:'Next Tuesday'})[x.earliest])]))+'</div><p class="small mt">Calendar only. The original purchase and handoff require separate checks. If the work itself becomes instantaneous, this duration limit also disappears. Nothing in the new core requires those durations.</p>')+'</div>'
+}
+function change(){
+ const first=Number(req('threshold').extend(ex.reserved,ex.loyalty,'offer').first);
+ const extended=setting.offer>6000;
+ const add=src=>extended?src.replace('500 3000 6000','500 3000 6000 '+setting.offer):src;
+ const old=add(ex.reserved),proposal=old.replace(/^owe .*$/m,''),loyalty=add(ex.loyalty);
+ const fix=R.repair(old,loyalty);
+ const candidate=({original:old,proposal,loyalty,repaired:fix.source})[setting.version];
+ const audit=R.audit(old,candidate),model=F.evaluate(candidate),w=model.m.worlds.find(w=>w.input.renewed===setting.renewed&&w.input.offer===setting.offer);
+ const best=model.r.frontier.at(-1).audit.cases[w.id],prior=F.evaluate(old).r.frontier.at(-1).audit.cases[w.id];
+ const bad=audit.winners.some(v=>v.world===w.id);
+ const sale=t=>t.bundle[0]==='Incumbent'?'Existing customer':'New customer';
+ const revenue=t=>t.bundle[0]==='Incumbent'?1000:setting.offer;
+ const left=tag('Test a proposed rewrite')+'<h2>What if we pay agents to be loyal?</h2><p>Our sponsor has the right to renew for $1,000. A new program deletes that right and awards 10,000 points for keeping the sponsor. Each dollar from a new deal earns one point.</p>'+
+ '<div class="line">'+pills('version',[['original','Original'],['proposal','Revenue only'],['loyalty','Reward loyalty'],['repaired','Auto-repair']],setting.version)+'</div>'+
+ '<div class="line">'+row('<b>Renewal exercised?</b>',pills('renewed',[[1,'Yes'],[0,'No']],setting.renewed))+'</div>'+
+ '<div class="line">'+row('<b>New offer</b>',pills('offer',[500,3000,6000,first,12000].map(n=>[n,usd(n)]),setting.offer))+'</div>'+
+ '<div class="mt">'+table(['Policy','Selected deal','Revenue'],[['Original',sale(prior),usd(revenue(prior))],['Selected',sale(best),usd(revenue(best))]])+'</div>'+
+ note(bad?'The extra '+usd(revenue(best)-revenue(prior))+' comes from breaking a promise. The proposed rule fails.':audit.ok?'The existing right is preserved across all '+audit.worlds+' cases.':!audit.changed.length?'All six deals look identical. The customer could still lose their right. Try '+usd(first)+'.':'This deal happens to honor the old promise, but the new rules allow a breach.',audit.ok?'good':'warn');
+ const right=tag('Audit · '+audit.worlds+' input combinations')+'<h2>'+(audit.ok?'Promise preserved.':'Reject the rewrite.')+'</h2><div class="stats mt">'+
+ stat('Changed deals',audit.changed.length,'Decisions differ from the original')+stat('New violations',audit.violations.length,'Decisions now permitted that violate the original rules')+'</div>'+
+ '<div class="line"><p>The auditor compares every decision the new rules permit with the earlier commitment. The most profitable decision can change when a bigger offer arrives.</p><pre>'+esc(audit.ok?'owe Incumbent when renewed == 1':'# renewal obligation removed')+'</pre>'+
+ '<p class="small">Auto-repair keeps the loyalty score and restores the smallest sufficient set of omitted rules. The search finds one required line.</p><div class="mt">'+button('repair','Restore the promise',true)+'</div></div>';
+ return hero('Autonomous reorganization','Is a reward as good as a promise?','Give the agents permission to rewrite how they work. Which obligations must survive after every agent and decision rule has been replaced?')+
+ grid(left,right)+'<div class="mt">'+box(tag('A bid that was never in the test cases')+'<h2>The first breach is at '+usd(first)+'.</h2><p>The original examples stop at $6,000. Coven compares both scoring formulas for every nonnegative whole-dollar offer. The incumbent wins ties. The first bid that beats the loyalty score is '+usd(first)+'. Restoring the obligation removes the breach at every price.</p><div class="mt">'+button('threshold','Try the first breach',true)+'</div><h3 class="line">What the check protects</h3><p>Selecting a higher bid adds two new cases, with and without renewal. The previous six cases stay in the test. We compare charters with identical facts, resources and action meanings. This does not authorize a change of ownership or establish what the parties legally agreed to.</p>'+link('code','Read the charters'))+'</div>'
+}
+function search(){
+ const rows=designs.results,ok=rows.filter(r=>r.exact!==null),accessible=ok.filter(r=>r.messages==='outcome'&&r.joins===0);
+ const left=tag('Organizational design')+'<h2>Start with the goal, then generate the roles.</h2><p>Vary who may answer, who may close and whether public replies may reveal more than the winner. A joint context is optional. No headcount, job names or reporting lines enter the search.</p>'+
+ '<div class="mt">'+table(['Arrangement','0 replies','1','2','3'],Object.entries(forms).map(([k,v])=>[layoutNames[k],...F.evaluate(v).r.frontier.slice(0,4).map(x=>x.loss?'−'+short(x.loss):'$0')]))+'</div><p class="small mt">Worst missed revenue over all 16 deals at each answer limit. A lower loss is better. Messages are open in this table.</p>'+
+ note('With one reply, a neutral registry can still leave $3,000 on the table. At two replies, moving closing authority to the informed side removes the remaining loss.');
+ const right=tag('No human in the loop')+'<div class="stats mt">'+stat('Designs checked',rows.length,'4 speaking sets × 15 closing sets × 2 record rules')+stat('Exact designs',ok.length,'Perfect allocation with at most four replies')+'</div>'+
+ '<div class="line"><h2>'+accessible.length+' private solutions without a joint view.</h2><p>When the public conversation must reveal only the winner, every workable design gives a trusted context access to both bids.</p><p class="small">A different architecture could allow confidential computation. This language tests deterministic public conversations and explicitly approved joint access only.</p></div><div class="mt">'+button('experiment','Try winner only',true)+'</div>';
+ const body=tag('Inspect the alternatives')+'<h2>What must we grant?</h2><p>The search keeps alternatives where no other exact design under the same record rule uses fewer or equal joins, added closing permissions, replies and speakers, with at least one strictly better. Different grants can have the same scores.</p><div class="mt">'+
+ table(['Public record','Can answer','Can close','Worst replies'],designs.efficient.map(d=>[d.messages==='open'?'Open':'Winner only',d.speak.join(', ')||'None',d.seal.join(', '),d.exact]))+'</div>'+details('How was the result checked?','<p>Each speaking context can ask any binary question about its permitted input. The solver considers every useful split, backtracks on failure and checks the emitted program on all inputs. A separate Python solver matched every design and 160 further price grids. These are finite model checks, not evidence about how real bidders behave.</p>')+
+ '<div class="mt">'+button('csv','Download 120 designs')+'</div>';
+ return hero('Search results','Which organization is necessary?','We kept the same goal and bids. The compiler searched over the instructions agents could follow and the permissions they would require.')+grid(left,right)+'<div class="mt">'+box(body)+'</div>'
+}
+let editor='active',draft=null,last=null;
+const source=()=>draft??(editor==='active'?firmSrc():examples[editor]);
+const labels={active:'Publisher · active rules',press:'Neutral registry',delegated:'Delegated closing',joined:'Joint access',private:'Winner only',refunds:'Refund obligation',missing:'Refund with missing evidence',reserved:'Renewal rights',loyalty:'Loyalty points instead',copies:'Unlimited digital deliveries',portfolio:'Shared resource pool'};
+function code(){
+ return hero('Editable lab','Write the company’s rules.','Choose an example or edit its source. Compile to generate a program. Then edit the generated instructions and verify them against every listed input.')+
+ '<div class="grid equal">'+box(row(tag('01 / Company charter'),'<select id="file" aria-label="Example">'+Object.entries(labels).map(([k,v])=>'<option value="'+k+'" '+(editor===k?'selected':'')+'>'+v+'</option>').join('')+'</select>')+
+ '<textarea id="charter" aria-label="Charter source" spellcheck="false">'+esc(source())+'</textarea><div class="row">'+button('compile','Compile',true)+button('restore','Restore')+button('save','Save charter')+'</div>')+
+ box(row(tag('02 / Generated program'),'<select id="level" aria-label="Answer limit"></select>')+
+ '<textarea id="program" aria-label="Protocol source" spellcheck="false"></textarea><div class="row">'+button('verify','Verify',true)+button('saveProgram','Save program')+'</div>')+'</div><div id="answer" aria-live="polite"></div>'+
+ '<div class="mt">'+box('<h3>How to read it</h3><p><b>fact</b> lists possible inputs. <b>view</b> says which facts an invocation can see. <b>asset</b> gives limited stock. <b>effect</b> consumes stock. In a decision, a selected effect has value 1 and an unselected effect has value 0. <b>require</b> and <b>owe</b> impose hard constraints before <b>maximize</b> compares legal outcomes.</p><p><b>ask</b> tests whether a local tuple belongs to a list. Follow the first branch for yes and the second for no. <b>seal</b> selects a legal bundle using a closing context’s local table. An asterisk means no private input. A dash means no effect.</p><p class="small">This editor is independent of the other pages. Files stay local. Use small, trusted programs only.</p>')+'</div>'
+}
+function answer(text,tone){$('answer').innerHTML=note(esc(text),tone)}
+function checkProgram(){
+ try{
+  const m=C.compile($('charter').value);const d=+$('level').value;
+  const ast=P.parse({...m,depth:d},$('program').value),v=P.verify(m,ast);
+  answer('Legal on '+v.cases.length+' inputs. Worst foregone value '+v.worst+'. At most '+v.depth+' public replies.'+(v.leak?' Some deals with the same result have different public conversations.':''),v.worst?'warn':'good')
+ }catch(e){answer('No certificate. '+e.message,'warn')}
+}
+function level(){
+ const f=last.r.frontier[+$('level').value];$('program').value=f?.program||'';
+ if(f?.program)checkProgram();
+ else answer((last.r.reason||'No legal solution at this answer limit.')+(last.r.witness?' Example '+JSON.stringify(last.r.witness):''),'warn')
+}
+function compile(){
+ try{
+  last=F.evaluate($('charter').value);
+  const def=editor==='active'&&draft===null?setting.depth:(last.r.exact??last.m.depth);
+  $('level').innerHTML=last.r.frontier.map(x=>'<option value="'+x.budget+'" '+(x.budget===def?'selected':'')+'>'+x.budget+' replies · '+(x.loss===null?'impossible':'loss '+x.loss)+'</option>').join('');
+  level()
+ }catch(e){last=null;$('level').replaceChildren();$('program').value='';answer('No certificate. '+e.message,'warn')}
+}
+function scope(){
+ const cite=(doi,name)=>'<a href="https://doi.org/'+doi+'" target="_blank" rel="noreferrer">'+name+'</a>';
+ return hero('Model boundaries','What has actually been established?','These are consequences of small, executable assumptions. There are no employees, external model calls or real sales in this simulation.')+
+ box('<h2>What is the company?</h2><p>A charter defines facts, permissions, resources, promises and value. A compiler invents communication rules. The company also owns a ledger. Workers execute small, replaceable pieces of the compiled rules. The same underlying model could run every piece, provided the information boundaries are enforced.</p>'+
+ '<h3 class="line">What does free intelligence mean?</h3><p>The model grants perfect local computation, truthful inputs and free copies. A fork receives the same permitted facts. It cannot independently observe missing facts. No worker has private goals or a motive to lie. These are strong assumptions. The results do not demonstrate that live AI systems have these properties.</p>'+
+ '<h3 class="line">What counts as a message?</h3><p>A public coordinator starts without bids. Every question is a predetermined function of prior answers. Each speaking view can return a single yes or no per step, using its private input. The final decision is always public. Only the winning side is announced in the model. Prices shown to you are for inspection. Input collection, timing, side channels and payment processing are outside this calculation.</p>'+
+ '<h3 class="line">Why can’t private questions solve it?</h3><p>At the first step, any nonconstant question to North distinguishes two North bids. Hold South at $8,000. South wins for every North bid. Likewise a first question to South can distinguish two bids even when North is fixed at $1,000 and South always wins. The other side’s bid can change the winner, so neither view can close perfectly by itself. A joint view changes the premise. Confidential channels and secure computation are outside the tested language.</p>'+
+ '<h3 class="line">What was checked?</h3><p>Each selected protocol was parsed back and run on every listed input. The independent solver checks the bid results. The receipt demonstration serializes commits to one in-memory service. It cannot guarantee exactly-once delivery by a real external service. The rewrite test checks declared constraints on an unchanged interface. It cannot validate the truth of the charter or the authority to change it.</p>')+
+ '<div class="mt">'+box('<h2>Research behind the design</h2><p>'+cite('10.1214/aoms/1177704455','Radner, Team Decision Problems')+' motivates a common objective with unequal local information. '+cite('10.1086/262063','Aghion and Tirole, Formal and Real Authority')+' motivates separating who can decide from who knows enough to decide.</p><p>'+cite('10.1145/800135.804414','Yao on communication complexity')+' motivates measuring communication with local work treated as free. '+cite('10.1257/aer.20240579','Haupt and Hitzig, Contextually Private Mechanisms')+' motivates asking what the conversation reveals. Our winner-only test is a particularly strong condition on the public transcript. The numerical examples and implementation are new.</p>'+link('code','Inspect the source'))+'</div>'
+}
+const pages={firm,copies,change,search,code,scope};
+function render(){
+ const p=location.hash.slice(1),which=Object.hasOwn(pages,p)?p:'firm';
+ document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+which;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ $('app').innerHTML=pages[which]();if(which==='code')compile()
+}
+function save(name,text){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('app').onclick=e=>{
+ const el=e.target.closest('button');if(!el)return;
+ const {action,key,value}=el.dataset;
+ if(key){setting[key]=typeof setting[key]==='number'?+value:value;render();document.querySelector('[data-key="'+key+'"][data-value="'+value+'"]')?.focus({preventScroll:true});return}
+ switch(action){
+ case 'compile':compile();break;
+ case 'save':save('company.coven',$('charter').value);break;
+ case 'saveProgram':if($('program').value)save('company.protocol',$('program').value);else answer('There is no program to save.','warn');break;
+ case 'verify':checkProgram();break;
+ case 'restore':draft=null;render();break;
+ case 'join':setting.mode='joined';render();break;
+ case 'threshold':setting.offer=Number(req('threshold').extend(ex.reserved,ex.loyalty,'offer').first);setting.version='loyalty';setting.renewed=1;render();break;
+ case 'repair':setting.version='repaired';render();break;
+ case 'experiment':setting.mode='registry';setting.privacy='outcome';location.hash='firm';break;
+ case 'csv':save('designs.csv',['record,speaking,closing,joined,added_permissions,exact_depth,loss',...designs.results.map(r=>[r.messages,r.speak.join(' '),r.seal.join(' '),r.joins,r.extra,r.exact??'none',r.loss??'infeasible'].join(','))].join('\n'));break;
+ }
+};
+$('app').oninput=e=>{
+ if(e.target.id==='charter'){draft=e.target.value;last=null;$('level').replaceChildren();$('program').value='';answer('Edited. Compile the new charter.','')}
+ if(e.target.id==='program')answer('Edited. Verify the new instructions.','')
+};
+$('app').onchange=e=>{
+ if(e.target.id==='file'){editor=e.target.value;draft=null;render()}
+ if(e.target.id==='level'&&last)level()
+};
+window.onhashchange=()=>{render();window.scrollTo(0,0)};
+if(location.protocol==='file:'||location.pathname.endsWith('Coven-013.html'))$('kit').hidden=true;
+render();
+
+})();</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+::firm
+# Proposed rewrite. It rewards renewal with internal points.
+# It does not entitle a customer to renew.
+fact renewed in 0 1
+fact offer in 500 3000 6000
+view Contract sees renewed
+view Market sees offer
+asset Cover 1
+effect Incumbent uses Cover 1
+effect NewDeal uses Cover 1
+require Incumbent + NewDeal == 1
+require Incumbent <= renewed
+maximize 10000 * Incumbent + offer * NewDeal
+speak Contract Market
+seal Market
+messages open
+depth 3

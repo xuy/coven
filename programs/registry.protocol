@@ -1,0 +1,40 @@
+::protocol
+ask North in 1000 3000
+  ask North in 1000
+    seal Registry
+      on * do BookSouth
+    end
+  else
+    ask South in 2000
+      seal Registry
+        on * do BookNorth
+      end
+    else
+      seal Registry
+        on * do BookSouth
+      end
+    end
+  end
+else
+  ask North in 5000
+    ask South in 2000 4000
+      seal Registry
+        on * do BookNorth
+      end
+    else
+      seal Registry
+        on * do BookSouth
+      end
+    end
+  else
+    ask South in 2000 4000 6000
+      seal Registry
+        on * do BookNorth
+      end
+    else
+      seal Registry
+        on * do BookSouth
+      end
+    end
+  end
+end

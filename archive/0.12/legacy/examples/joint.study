@@ -1,0 +1,12 @@
+# Are the two highest individual scores enough to pick the highest pair?
+assume steps = 2;
+def eligible(x,y) = dept(x)>0 and dept(y)>0 and dept(x)!=dept(y);
+def access(x,y) = within(advice,x,y,steps);
+def loss() = sum(x,count(y,eligible(x,y) and base(access(x,y)) and not access(x,y)));
+rank alone(h) by omit(h,loss());
+rank together(a,b) where index(a)<index(b) by omit(a,omit(b,loss()));
+# Show the actual intermediaries for one surviving pair.
+rank routes(b) where advice(M4,b) and advice(b,M5) by 1;
+show noDirect = not advice(M4,M5);
+show eitherSuffices = omit(M10,access(M4,M5)) and omit(M18,access(M4,M5));
+show jointFailure = omit(M10,omit(M18,not access(M4,M5)));

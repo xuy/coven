@@ -1,0 +1,13 @@
+{
+  "checked": 23375,
+  "maxAbsError": 7.771561172376096e-16,
+  "omittingOneValidationDate": {
+    "self:10:8@0.25+transition:10:0": 1,
+    "transition:10:0@0.75+weekday:10:0": 6,
+    "transition:0:0@0.75+weekday:10:0": 3,
+    "transition:10:0@0.75+weekday:5:0": 1,
+    "self:20:0@0.25+transition:0:0": 1,
+    "self:2:2@0.5+transition:10:0": 2,
+    "self:2:2@0.5+transition:0:0": 1
+  }
+}

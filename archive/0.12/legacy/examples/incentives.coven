@@ -1,0 +1,16 @@
+# x and y are effort grid indices, 0 through 320.
+axis x = 321;
+axis y = 321;
+param rate = 3;
+param other = 2;
+param cross = .5;
+param unit = .025;
+let a[x] = x * unit;
+let b[y] = y * unit;
+let cost[x,y] = (a[x]*a[x] + b[y]*b[y])/2 + cross*a[x]*b[y];
+let payoff[x,y] = rate*a[x] + other*b[y] - cost[x,y];
+let best[x] = max(y,payoff[x,y]);
+let choice = argmax(x,best[x]);
+measure first = choice * unit;
+measure second = sum(x,if(x == choice,argmax(y,payoff[x,y]),0)) * unit;
+measure utility = max(x,best[x]);

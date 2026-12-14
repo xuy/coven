@@ -1,0 +1,354 @@
+[
+  {
+    "copies": 1,
+    "days": 2,
+    "earliest": 6,
+    "lower": 5,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 2,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Jules",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 2,
+    "days": 2,
+    "earliest": 5,
+    "lower": 5,
+    "status": "pass",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 2,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 3,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 4,
+    "days": 2,
+    "earliest": 5,
+    "lower": 5,
+    "status": "pass",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 2,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 3,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 16,
+    "days": 2,
+    "earliest": 5,
+    "lower": 5,
+    "status": "pass",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 2,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 3,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 1,
+    "days": 3,
+    "earliest": 7,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 2,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 7,
+        "end": 7,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Jules",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 2,
+    "days": 3,
+    "earliest": 6,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 4,
+    "days": 3,
+    "earliest": 6,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  },
+  {
+    "copies": 16,
+    "days": 3,
+    "earliest": 6,
+    "lower": 6,
+    "status": "blocked",
+    "plan": [
+      {
+        "task": "Import",
+        "worker": "Jules",
+        "start": 1,
+        "end": 3,
+        "promise": "Launch"
+      },
+      {
+        "task": "Verify",
+        "worker": "Tess",
+        "start": 4,
+        "end": 4,
+        "promise": "Launch"
+      },
+      {
+        "task": "Train",
+        "worker": "Ben",
+        "start": 5,
+        "end": 5,
+        "promise": "Launch"
+      },
+      {
+        "task": "GoLive",
+        "worker": "Jules",
+        "start": 6,
+        "end": 6,
+        "promise": "Launch"
+      },
+      {
+        "task": "Renew",
+        "worker": "Replica1",
+        "start": 1,
+        "end": 1,
+        "promise": "Renewal"
+      }
+    ]
+  }
+]

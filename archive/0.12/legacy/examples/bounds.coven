@@ -1,0 +1,14 @@
+# Same observed trial, different missing potential outcomes.
+# Each latent chooses the missing arm's value for a whole group.
+axis i = 1612;
+input treatment[i];
+input exit[i];
+latent unseenHybrid = {0,1};
+latent unseenOffice = {0,1};
+let h[i] = if(treatment[i] == 1,exit[i],unseenHybrid);
+let o[i] = if(treatment[i] == 0,exit[i],unseenOffice);
+estimate exitsSeen = sum(i,exit[i]);
+measure contradictions = count(i,if(treatment[i] == 1,h[i],o[i]) != exit[i]);
+measure exitsPrevented = count(i,h[i] < o[i]);
+measure exitsCaused = count(i,h[i] > o[i]);
+measure effectPP = 100*sum(i,h[i]-o[i])/1612;

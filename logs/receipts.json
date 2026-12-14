@@ -1,0 +1,1026 @@
+[
+  {
+    "world": 0,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 0,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 0,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 0,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 1,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 1,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 1,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 1,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 2,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 2,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 2,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 2,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 3,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 3,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 3,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 3,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 4,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 4,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 4,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 4,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 5,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 5,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 5,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 5,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 6,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 6,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 6,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 6,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 7,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 7,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 7,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 7,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 8,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 8,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 8,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 8,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 9,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 9,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 9,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 9,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 10,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 10,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 10,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 10,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 11,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 11,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 11,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 11,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 12,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 12,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 12,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 12,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 13,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 13,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 13,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 13,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 14,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 14,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 14,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 14,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookNorth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookNorth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 15,
+    "n": 1,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 0,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 15,
+    "n": 2,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 1,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 15,
+    "n": 10,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 9,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  },
+  {
+    "world": 15,
+    "n": 1000,
+    "stale": "stale",
+    "committed": 1,
+    "repeated": 999,
+    "balance": 0,
+    "choice": [
+      "BookSouth"
+    ],
+    "late": "replay",
+    "receipt": [
+      "BookSouth"
+    ],
+    "commits": 1
+  }
+]

@@ -1,0 +1,1424 @@
+{
+  "chosen": "mean3",
+  "policies": [
+    {
+      "name": "pooled",
+      "models": [
+        "pooled"
+      ],
+      "method": "mean"
+    },
+    {
+      "name": "own",
+      "models": [
+        "own"
+      ],
+      "method": "mean"
+    },
+    {
+      "name": "recent",
+      "models": [
+        "recent"
+      ],
+      "method": "mean"
+    },
+    {
+      "name": "transition",
+      "models": [
+        "transition"
+      ],
+      "method": "mean"
+    },
+    {
+      "name": "winner",
+      "models": [
+        "winner"
+      ],
+      "method": "mean"
+    },
+    {
+      "name": "greedy",
+      "models": [
+        "greedy"
+      ],
+      "method": "mean"
+    },
+    {
+      "name": "portfolio",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle"
+      ],
+      "method": "mean"
+    }
+  ],
+  "validation": [
+    {
+      "name": "pooled",
+      "models": [
+        "pooled"
+      ],
+      "method": "mean",
+      "hits": 10,
+      "slots": 30,
+      "precision": 0.3333333333333333,
+      "recall": 0.16393442622950818,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "own",
+      "models": [
+        "own"
+      ],
+      "method": "mean",
+      "hits": 9,
+      "slots": 30,
+      "precision": 0.3,
+      "recall": 0.14754098360655737,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "recent",
+      "models": [
+        "recent"
+      ],
+      "method": "mean",
+      "hits": 20,
+      "slots": 30,
+      "precision": 0.6666666666666666,
+      "recall": 0.32786885245901637,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "transition",
+      "models": [
+        "transition"
+      ],
+      "method": "mean",
+      "hits": 22,
+      "slots": 30,
+      "precision": 0.7333333333333333,
+      "recall": 0.36065573770491804,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "mean3",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle"
+      ],
+      "method": "mean",
+      "hits": 22,
+      "slots": 30,
+      "precision": 0.7333333333333333,
+      "recall": 0.36065573770491804,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "minimum3",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle"
+      ],
+      "method": "minimum",
+      "hits": 22,
+      "slots": 30,
+      "precision": 0.7333333333333333,
+      "recall": 0.36065573770491804,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "regret3",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle"
+      ],
+      "method": "regret",
+      "hits": 22,
+      "slots": 30,
+      "precision": 0.7333333333333333,
+      "recall": 0.36065573770491804,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "mean5",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle",
+        "transition",
+        "best_self"
+      ],
+      "method": "mean",
+      "hits": 22,
+      "slots": 30,
+      "precision": 0.7333333333333333,
+      "recall": 0.36065573770491804,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "minimum5",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle",
+        "transition",
+        "best_self"
+      ],
+      "method": "minimum",
+      "hits": 22,
+      "slots": 30,
+      "precision": 0.7333333333333333,
+      "recall": 0.36065573770491804,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "regret5",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle",
+        "transition",
+        "best_self"
+      ],
+      "method": "regret",
+      "hits": 22,
+      "slots": 30,
+      "precision": 0.7333333333333333,
+      "recall": 0.36065573770491804,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "mean7",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle",
+        "transition",
+        "best_self",
+        "recent",
+        "own"
+      ],
+      "method": "mean",
+      "hits": 20,
+      "slots": 30,
+      "precision": 0.6666666666666666,
+      "recall": 0.32786885245901637,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "minimum7",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle",
+        "transition",
+        "best_self",
+        "recent",
+        "own"
+      ],
+      "method": "minimum",
+      "hits": 17,
+      "slots": 30,
+      "precision": 0.5666666666666667,
+      "recall": 0.2786885245901639,
+      "violations": 0,
+      "noPlan": 0
+    },
+    {
+      "name": "regret7",
+      "models": [
+        "winner",
+        "greedy",
+        "bestSingle",
+        "transition",
+        "best_self",
+        "recent",
+        "own"
+      ],
+      "method": "regret",
+      "hits": 20,
+      "slots": 30,
+      "precision": 0.6666666666666666,
+      "recall": 0.32786885245901637,
+      "violations": 0,
+      "noPlan": 0
+    }
+  ],
+  "possible": 27,
+  "misses": 61,
+  "audit": {
+    "kind": "design",
+    "matrix": [
+      [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    ],
+    "hypotheses": [
+      {
+        "label": "pooled"
+      },
+      {
+        "label": "own"
+      },
+      {
+        "label": "recent"
+      },
+      {
+        "label": "transition"
+      }
+    ],
+    "probes": [
+      {
+        "cost": 1,
+        "label": "2015-02-04 / T1"
+      },
+      {
+        "cost": 1,
+        "label": "2015-02-04 / T7"
+      },
+      {
+        "cost": 1,
+        "label": "2015-02-05 / T4"
+      },
+      {
+        "cost": 1,
+        "label": "2015-02-05 / T5"
+      },
+      {
+        "cost": 1,
+        "label": "2015-02-08 / T4"
+      },
+      {
+        "cost": 1,
+        "label": "2015-02-10 / T4"
+      }
+    ],
+    "slips": 0,
+    "tree": {
+      "cost": 2,
+      "who": [
+        "pooled",
+        "own",
+        "recent",
+        "transition"
+      ],
+      "probe": "2015-02-05 / T5",
+      "j": 3,
+      "children": [
+        {
+          "cost": 1,
+          "who": [
+            "pooled",
+            "transition"
+          ],
+          "probe": "2015-02-04 / T1",
+          "j": 0,
+          "children": [
+            {
+              "cost": 0,
+              "who": [
+                "transition"
+              ]
+            },
+            {
+              "cost": 0,
+              "who": [
+                "pooled"
+              ]
+            }
+          ]
+        },
+        {
+          "cost": 1,
+          "who": [
+            "own",
+            "recent"
+          ],
+          "probe": "2015-02-04 / T7",
+          "j": 1,
+          "children": [
+            {
+              "cost": 0,
+              "who": [
+                "own"
+              ]
+            },
+            {
+              "cost": 0,
+              "who": [
+                "recent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "greedy": {
+      "cost": 2,
+      "who": [
+        "pooled",
+        "own",
+        "recent",
+        "transition"
+      ],
+      "probe": "2015-02-05 / T5",
+      "j": 3,
+      "children": [
+        {
+          "cost": 1,
+          "who": [
+            "pooled",
+            "transition"
+          ],
+          "probe": "2015-02-04 / T1",
+          "j": 0,
+          "children": [
+            {
+              "cost": 0,
+              "who": [
+                "transition"
+              ]
+            },
+            {
+              "cost": 0,
+              "who": [
+                "pooled"
+              ]
+            }
+          ]
+        },
+        {
+          "cost": 1,
+          "who": [
+            "own",
+            "recent"
+          ],
+          "probe": "2015-02-04 / T7",
+          "j": 1,
+          "children": [
+            {
+              "cost": 0,
+              "who": [
+                "own"
+              ]
+            },
+            {
+              "cost": 0,
+              "who": [
+                "recent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "fixed": {
+      "cost": 2,
+      "probes": [
+        "2015-02-05 / T5",
+        "2015-02-08 / T4"
+      ]
+    },
+    "diagnostics": {
+      "nodes": 74,
+      "pruned": 50,
+      "hits": 6
+    },
+    "ledger": [
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 0,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 0,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 2
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "discard",
+        "cost": 2
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "discard",
+        "cost": 2
+      },
+      {
+        "who": [
+          "own",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 0,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 3
+      },
+      {
+        "who": [
+          "pooled",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "recent",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "discard",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "recent",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 0,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "discard",
+        "cost": 3
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "discard",
+        "cost": 2
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "own",
+          "recent"
+        ],
+        "depth": 2,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "discard",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent"
+        ],
+        "depth": 1,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 0,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 3
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "discard",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "transition"
+        ],
+        "depth": 2,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T1",
+        "operation": "try",
+        "status": "incumbent",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-04 / T7",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own"
+        ],
+        "depth": 2,
+        "probe": "2015-02-05 / T5",
+        "operation": "try",
+        "status": "bound",
+        "cost": 1
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "transition"
+        ],
+        "depth": 1,
+        "probe": "2015-02-08 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 2
+      },
+      {
+        "who": [
+          "pooled",
+          "own",
+          "recent",
+          "transition"
+        ],
+        "depth": 0,
+        "probe": "2015-02-10 / T4",
+        "operation": "try",
+        "status": "backtrack",
+        "cost": 3
+      }
+    ]
+  }
+}

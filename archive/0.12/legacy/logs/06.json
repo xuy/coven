@@ -1,0 +1,239 @@
+{
+  "validationRows": 175,
+  "dates": 15,
+  "threshold": 0.7,
+  "leaves": 23375,
+  "atoms": 125,
+  "changes": [
+    {
+      "a": "transition:10:8",
+      "key": "transition:10:8",
+      "terms": 1,
+      "brier": 0.16607631019404878,
+      "gap": 0.046918518886324034
+    },
+    {
+      "a": "all:0:0",
+      "b": "transition:0:0",
+      "w": 0.25,
+      "key": "all:0:0@0.25+transition:0:0",
+      "terms": 2,
+      "brier": 0.16600677578642495,
+      "gap": 0.045685511064933765
+    },
+    {
+      "a": "all:0:0",
+      "b": "transition:10:0",
+      "w": 0.25,
+      "key": "all:0:0@0.25+transition:10:0",
+      "terms": 2,
+      "brier": 0.16536969110708918,
+      "gap": 0.039749474436196544
+    },
+    {
+      "a": "all:10:0",
+      "b": "transition:10:0",
+      "w": 0.25,
+      "key": "all:10:0@0.25+transition:10:0",
+      "terms": 2,
+      "brier": 0.16524319575427382,
+      "gap": 0.02981423299978997
+    },
+    {
+      "a": "all:10:2",
+      "b": "transition:10:0",
+      "w": 0.25,
+      "key": "all:10:2@0.25+transition:10:0",
+      "terms": 2,
+      "brier": 0.1652430599861216,
+      "gap": 0.029981744307379772
+    },
+    {
+      "a": "all:20:0",
+      "b": "transition:10:0",
+      "w": 0.25,
+      "key": "all:20:0@0.25+transition:10:0",
+      "terms": 2,
+      "brier": 0.1650946406707658,
+      "gap": 0.030750614906805664
+    },
+    {
+      "a": "self:0:0",
+      "b": "transition:0:0",
+      "w": 0.25,
+      "key": "self:0:0@0.25+transition:0:0",
+      "terms": 2,
+      "brier": 0.16436077550890033,
+      "gap": 0.04448601748348464
+    },
+    {
+      "a": "self:0:0",
+      "b": "transition:10:0",
+      "w": 0.25,
+      "key": "self:0:0@0.25+transition:10:0",
+      "terms": 2,
+      "brier": 0.16428232357672226,
+      "gap": 0.038549980854747444
+    },
+    {
+      "a": "self:0:2",
+      "b": "transition:10:0",
+      "w": 0.25,
+      "key": "self:0:2@0.25+transition:10:0",
+      "terms": 2,
+      "brier": 0.16426685157990906,
+      "gap": 0.03862296478376708
+    },
+    {
+      "a": "self:0:8",
+      "b": "transition:10:0",
+      "w": 0.25,
+      "key": "self:0:8@0.25+transition:10:0",
+      "terms": 2,
+      "brier": 0.1642652243724009,
+      "gap": 0.03879633358700283
+    },
+    {
+      "a": "transition:0:0",
+      "b": "weekday:10:0",
+      "w": 0.75,
+      "key": "transition:0:0@0.75+weekday:10:0",
+      "terms": 2,
+      "brier": 0.16381786619322133,
+      "gap": 0.03312763716012415
+    },
+    {
+      "a": "transition:10:0",
+      "b": "weekday:10:0",
+      "w": 0.75,
+      "key": "transition:10:0@0.75+weekday:10:0",
+      "terms": 2,
+      "brier": 0.16357938241288988,
+      "gap": 0.0271916005313869
+    }
+  ],
+  "finalists": {
+    "winner": {
+      "a": "transition:10:0",
+      "b": "weekday:10:0",
+      "w": 0.75,
+      "key": "transition:10:0@0.75+weekday:10:0",
+      "terms": 2,
+      "brier": 0.16357938241288988,
+      "gap": 0.0271916005313869,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(transition,10,0);\nbind b = rate(weekday,10,0);\n::numeric\nparam a = 0;\nparam b = 0;\nmeasure risk = 0.75*a + 0.25*b;\n"
+    },
+    "greedy": {
+      "a": "self:2:2",
+      "b": "transition:10:8",
+      "w": 0.25,
+      "key": "self:2:2@0.25+transition:10:8",
+      "terms": 2,
+      "brier": 0.16525149986271578,
+      "gap": 0.048288585350582724,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(self,2,2);\nbind b = rate(transition,10,8);\n::numeric\nparam a = 0;\nparam b = 0;\nmeasure risk = 0.25*a + 0.75*b;\n"
+    },
+    "bestSingle": {
+      "a": "transition:10:8",
+      "key": "transition:10:8",
+      "terms": 1,
+      "brier": 0.16607631019404878,
+      "gap": 0.046918518886324034,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(transition,10,8);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "pooled": {
+      "a": "all:0:0",
+      "key": "all:0:0",
+      "terms": 1,
+      "brier": 0.23323792044862193,
+      "gap": 0.08235270774045064,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(all,0,0);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "own": {
+      "a": "self:0:0",
+      "key": "self:0:0",
+      "terms": 1,
+      "brier": 0.22188973438536214,
+      "gap": 0.07755473341465421,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(self,0,0);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "recent": {
+      "a": "self:3:0",
+      "key": "self:3:0",
+      "terms": 1,
+      "brier": 0.20666666666666653,
+      "gap": 0.007619047619047629,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(self,3,0);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "shortPool": {
+      "a": "all:3:0",
+      "key": "all:3:0",
+      "terms": 1,
+      "brier": 0.23233516571187243,
+      "gap": 0.02166760037348273,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(all,3,0);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "weekday": {
+      "a": "weekday:0:0",
+      "key": "weekday:0:0",
+      "terms": 1,
+      "brier": 0.23182349990771883,
+      "gap": 0.08430683504346297,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(weekday,0,0);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "transition": {
+      "a": "transition:0:0",
+      "key": "transition:0:0",
+      "terms": 1,
+      "brier": 0.1679971826622399,
+      "gap": 0.0334631121730948,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(transition,0,0);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "best_all": {
+      "a": "all:2:24",
+      "key": "all:2:24",
+      "terms": 1,
+      "brier": 0.22920494013064419,
+      "gap": 0.05322675060681934,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(all,2,24);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "best_self": {
+      "a": "self:2:2",
+      "key": "self:2:2",
+      "terms": 1,
+      "brier": 0.17432426996731246,
+      "gap": 0.05239878474335903,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(self,2,2);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "best_other": {
+      "a": "other:20:24",
+      "key": "other:20:24",
+      "terms": 1,
+      "brier": 0.2354476540168874,
+      "gap": 0.050480046614801696,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(other,20,24);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "best_weekday": {
+      "a": "weekday:5:0",
+      "key": "weekday:5:0",
+      "terms": 1,
+      "brier": 0.22889524988666973,
+      "gap": 0.06583096861001589,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(weekday,5,0);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    },
+    "best_transition": {
+      "a": "transition:10:8",
+      "key": "transition:10:8",
+      "terms": 1,
+      "brier": 0.16607631019404878,
+      "gap": 0.046918518886324034,
+      "source": "::stream\nevent below 0.7;\nbind a = rate(transition,10,8);\n::numeric\nparam a = 0;\nmeasure risk = a;\n"
+    }
+  },
+  "digest": {
+    "grammar": "083d674ea5e7e2e0088eb9ab6cd8e3e28b04a487208de1280f7903404026078b",
+    "scores": "18b39ea9d7cd0f279332c6e6c541aedc67199c94955363906349c28e5239632d",
+    "dev": "cd81f3b59d6d1903c85210012b8bd6ac51e393391df31f41e4de1311d8966d5b",
+    "test": "4cc28dadf32693eedd255ac2f659e3b93993fe3b3cc5fa5be9a23ba1cfb68e74"
+  }
+}

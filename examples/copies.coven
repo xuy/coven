@@ -1,0 +1,14 @@
+::firm
+# A digital product with no shared stock limit. A license is owed to each buyer.
+fact juniper in 0 1
+fact harbor in 0 1
+view Store sees juniper harbor
+effect SendJuniper uses -
+effect SendHarbor uses -
+require SendJuniper == juniper
+require SendHarbor == harbor
+maximize 100 * SendJuniper + 80 * SendHarbor
+speak -
+seal Store
+messages open
+depth 0

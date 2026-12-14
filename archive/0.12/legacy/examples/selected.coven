@@ -1,0 +1,8 @@
+::stream
+event below 0.7;
+bind a = rate(transition,10,0);
+bind b = rate(weekday,10,0);
+::numeric
+param a = 0;
+param b = 0;
+measure risk = 0.75*a + 0.25*b;

@@ -1,0 +1,21 @@
+::firm
+# A firm sells subscriptions. Two orders may share a limited pool of credits.
+fact priceA in 3 7 11
+fact priceB in 2 8 12
+fact prepaid in 0 1
+view A sees priceA
+view B sees priceB
+view Accounts sees prepaid
+asset Credits 4
+asset Premium 1
+effect Renew uses Credits 2
+effect Basic uses Credits 2
+effect Pro uses Credits 3 Premium 1
+effect Trial uses Credits 1 Premium 1
+owe Renew when prepaid == 1
+require Renew <= prepaid
+maximize Basic * priceA + Pro * priceB + Trial
+speak A B Accounts
+seal Accounts
+messages open
+depth 4

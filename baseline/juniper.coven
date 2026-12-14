@@ -1,0 +1,75 @@
+::company
+# A two-week planning board. Day 1 is Monday and day 5 is Friday.
+calendar 10
+person Maya
+person Eli
+person Ava
+person Nia
+person Jules
+person Tess
+person Ben
+person Rae
+
+# During launch week someone must own the Juniper account every day.
+account Juniper through 5
+account Harbor through 5
+owner Juniper Maya from 1 to 2
+owner Juniper Eli from 4 to 5
+owner Harbor Maya from 1 to 5
+
+# One new supplier commitment, considered before launch week.
+fund Services 50000
+reserve Services 10000
+require 2 bids from 25000
+limit Maya 50000
+limit Ava 20000
+limit Nia 50000
+order Partner for Juniper requested Maya using Services
+item Partner Setup 18000
+item Partner Training 12000
+bids Partner 1
+
+# Delivery starts Monday only if the order has already cleared.
+promise Launch for Juniper by 5
+promise Renewal for Harbor by 2
+task Import for Launch days 2 by Jules
+task Verify for Launch days 1 by Tess after Import
+task Train for Launch days 1 by Ben after Verify
+task GoLive for Launch days 1 by Jules after Train
+task Renew for Renewal days 1 by Jules
+
+# Available training before launch week. Each course adds one skill.
+course BillingRae hours 2 teach Rae Renew
+course BillingTess hours 4 teach Tess Renew
+course ImportRae hours 4 teach Rae Import
+course ImportBen hours 8 teach Ben Import
+course LaunchBen hours 2 teach Ben GoLive
+course LaunchTess hours 4 teach Tess GoLive
+course CheckBen hours 2 teach Ben Verify
+course CoachTess hours 2 teach Tess Train
+
+scenario Current {
+  inspect Juniper
+  check Partner by Ava
+  schedule Launch
+  protect Launch against Jules Tess Ben Rae within 14
+}
+
+scenario OrdinaryWeek {
+  start Juniper Eli 3
+  record Partner 2
+  take BillingRae
+  inspect Juniper
+  check Partner by Nia
+  schedule Launch
+}
+
+scenario JulesAway {
+  start Juniper Eli 3
+  record Partner 2
+  take BillingTess ImportRae LaunchBen CheckBen CoachTess
+  away Jules from 1 to 10
+  inspect Juniper
+  check Partner by Nia
+  schedule Launch
+}

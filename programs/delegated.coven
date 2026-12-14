@@ -1,0 +1,16 @@
+::firm
+# An autonomous publisher. One exclusive cover, two private bids.
+fact north in 1000 3000 5000 7000
+fact south in 2000 4000 6000 8000
+view North sees north
+view South sees south
+view Registry sees -
+asset Cover 1
+effect BookNorth uses Cover 1
+effect BookSouth uses Cover 1
+require BookNorth + BookSouth == 1
+maximize north * BookNorth + south * BookSouth
+speak North South
+seal North South
+messages open
+depth 4

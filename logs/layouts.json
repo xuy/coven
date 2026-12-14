@@ -1,0 +1,2689 @@
+{
+  "results": [
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": null,
+      "curve": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "loss": 5000
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": null,
+      "curve": [
+        5000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": null,
+      "curve": [
+        5000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "loss": 3000
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": 3,
+      "curve": [
+        5000,
+        3000,
+        1000,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 2,
+      "exact": null,
+      "curve": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "loss": null
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 2,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "North",
+        "South",
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 3,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    }
+  ],
+  "efficient": [
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North"
+      ],
+      "seal": [
+        "South",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "South"
+      ],
+      "seal": [
+        "North",
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 1,
+      "exact": 2,
+      "curve": [
+        3000,
+        1000,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "open",
+      "speak": [
+        "North",
+        "South"
+      ],
+      "seal": [
+        "Registry"
+      ],
+      "joins": 0,
+      "extra": 0,
+      "exact": 3,
+      "curve": [
+        5000,
+        3000,
+        1000,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    },
+    {
+      "messages": "outcome",
+      "speak": [],
+      "seal": [
+        "Registry",
+        "Joint"
+      ],
+      "joins": 1,
+      "extra": 1,
+      "exact": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "loss": 0
+    }
+  ]
+}

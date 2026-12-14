@@ -1,0 +1,18 @@
+::firm
+# The refund must be issued exactly when payment cleared and goods came back.
+fact paid in 0 1
+fact returned in 0 1
+view Billing sees paid
+view Warehouse sees returned
+view Registry sees -
+asset Claim 1
+effect Refund uses Claim 1
+effect Decline uses Claim 1
+require Refund + Decline == 1
+require Refund == 0 or (paid == 1 and returned == 1)
+owe Refund when paid == 1 and returned == 1
+maximize Refund * 90
+speak Billing Warehouse
+seal Registry
+messages open
+depth 3

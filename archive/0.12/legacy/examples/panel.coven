@@ -1,0 +1,46 @@
+::numeric
+# A panel chooses a project. Net evidence is in signed points for A.
+# Public information is shared by three members. Private is additional evidence.
+param shared = 0;
+param private = 0;
+param bonus = 0;
+param chair = 0;
+param privateFirst = 0;
+# Theory-specific decisions. A zero score keeps the status quo B.
+param repeat = 1;
+param listen = 1;
+param reward = 0;
+param follow = 0;
+param stop = 0;
+let initial = if(privateFirst == 1, private, shared);
+let allInfo = repeat * shared + listen * private;
+let value = if(follow == 1,chair,
+             if(stop == 1 and abs(initial) >= 2, initial, allInfo + reward * bonus));
+measure chooseA = if(value > 0, 1, 0);
+
+::design
+theory Pool;
+theory Repeat repeat=3;
+theory Public listen=0;
+theory Reward reward=1;
+theory Chair follow=1;
+theory Stop stop=1;
+observe chooseA;
+slips 0;
+probe Dissent cost=2 shared=1 private=-2 bonus=0 chair=-1;
+probe Hidden cost=3 shared=-1 private=4 bonus=0 chair=1;
+probe Override cost=2 shared=2 private=-4 bonus=3 chair=1;
+probe Reverse cost=3 shared=2 private=-4 bonus=0 chair=1 privateFirst=1;
+probe Tie cost=1 shared=1 private=-1 bonus=1 chair=-1;
+probe Sponsor cost=2 shared=-1 private=1 bonus=2 chair=1;
+probe First cost=2 shared=-2 private=5 bonus=-4 chair=1;
+probe Appeal cost=1 shared=1 private=0 bonus=-2 chair=-1;
+probe Private cost=3 shared=1 private=-2 bonus=3 chair=-1 privateFirst=1;
+probe Evidence cost=2 shared=2 private=-7 bonus=0 chair=-1;
+probe Agenda cost=2 shared=-1 private=2 bonus=-2 chair=-1;
+probe NewOrder cost=3 shared=-3 private=6 bonus=0 chair=1 privateFirst=1;
+# Unpurchased probes for repair. Costs are illustrative effort units.
+offer BonusOnly cost=1 shared=0 private=0 bonus=2 chair=1;
+offer ChangeChair cost=1 shared=1 private=-1 bonus=1 chair=1;
+offer Large cost=2 shared=1 private=-4 bonus=0 chair=-1;
+offer Long cost=3 shared=-2 private=7 bonus=0 chair=1;

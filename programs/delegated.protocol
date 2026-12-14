@@ -1,0 +1,31 @@
+::protocol
+ask North in 1000 3000
+  ask North in 1000
+    seal North
+      on 1000 do BookSouth
+    end
+  else
+    seal South
+      on 2000 do BookNorth
+      on 4000 do BookSouth
+      on 6000 do BookSouth
+      on 8000 do BookSouth
+    end
+  end
+else
+  ask North in 5000
+    seal South
+      on 2000 do BookNorth
+      on 4000 do BookNorth
+      on 6000 do BookSouth
+      on 8000 do BookSouth
+    end
+  else
+    seal South
+      on 2000 do BookNorth
+      on 4000 do BookNorth
+      on 6000 do BookNorth
+      on 8000 do BookSouth
+    end
+  end
+end

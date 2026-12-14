@@ -1,0 +1,52 @@
+{
+  "ownership": {
+    "cases": 25,
+    "shortcutErrors": 16
+  },
+  "spend": {
+    "cases": 960,
+    "splittingErrors": 96
+  },
+  "schedule": {
+    "cases": 360,
+    "shortcutErrors": 51
+  },
+  "coverage": {
+    "regular": {
+      "passed": 1280,
+      "successes": 24,
+      "cheapest": 14
+    },
+    "restricted": {
+      "passed": 1280,
+      "successes": 18,
+      "cheapest": 16
+    },
+    "repairHours": 4
+  },
+  "anchors": {
+    "PMI": [
+      16,
+      16,
+      17
+    ],
+    "rotation": [
+      "pass",
+      "blocked"
+    ],
+    "bids": [
+      "pass",
+      "blocked",
+      "pass",
+      "unknown",
+      "blocked"
+    ],
+    "handoff": [
+      "blocked",
+      "blocked",
+      "unknown",
+      "pass"
+    ]
+  },
+  "negatives": 14
+}

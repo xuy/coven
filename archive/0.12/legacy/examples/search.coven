@@ -1,0 +1,7 @@
+::synthesize
+event below .70;
+# Window in production dates. Zero means all available history.
+window 1 2 3 5 10 20 0;
+scope all self other weekday transition;
+smooth 0 2 8 24;
+mix .25 .50 .75;

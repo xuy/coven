@@ -1,0 +1,32 @@
+{
+  "n": 54,
+  "branches": {
+    "first": {
+      "wrong": 13,
+      "witness": {
+        "x": 1,
+        "y": 1,
+        "k": 1,
+        "truth": false,
+        "got": true
+      }
+    },
+    "some": {
+      "wrong": 17,
+      "witness": {
+        "x": 1,
+        "y": 1,
+        "k": 1,
+        "truth": false,
+        "got": true
+      }
+    },
+    "all": {
+      "wrong": 0
+    }
+  },
+  "kept": "all",
+  "handover": [
+    "assign Liaison M2"
+  ]
+}

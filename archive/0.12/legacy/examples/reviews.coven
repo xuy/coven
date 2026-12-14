@@ -1,0 +1,54 @@
+::dispatch
+# Nominal certification scopes, not historical personnel data.
+qualify M1 1 2 3 4 5 6;
+qualify M2 7 8 9 10 11 12;
+qualify M3 1 2 3 4 5 6 7 8 9 10 11 12;
+roster Full;
+roster Missing1 M1;
+roster Missing2 M2;
+roster Missing3 M3;
+
+::operations
+person M1 1
+person M2 1
+person M3 1
+person M4 1
+fund Minutes 120
+role Request M4
+role First M1
+role Second M2
+apart First Second
+apart First Request
+apart Second Request
+grant M1 First 45
+grant M1 Second 45
+grant M2 First 45
+grant M2 Second 45
+grant M3 First 45
+grant M3 Second 45
+promise ReviewA First for Request Minutes 45 by 1
+promise ReviewB Second for Request Minutes 45 by 1
+scenario Morning {
+  @absence
+  assign First ?(M1 M2 M3)
+  assign Second ?(M1 M2 M3)
+  parallel {
+    fulfill ReviewA by First for Request |
+    fulfill ReviewB by Second for Request
+  }
+}
+::study
+show matches = count(x,holds_First(x)==1 and eligibleA(x)==1)
+             + count(x,holds_Second(x)==1 and eligibleB(x)==1);
+
+::numeric
+param certs = 0;
+param minutes = 0;
+latent overrun = {0,15};
+measure covered = certs;
+measure slack = minutes - 2 * overrun;
+::contract
+link certs = matches;
+link minutes = balance_Minutes;
+require covered == 2;
+require slack >= 0;

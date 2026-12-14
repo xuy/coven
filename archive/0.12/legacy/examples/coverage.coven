@@ -1,0 +1,33 @@
+# A two-day clinic. Units are appointments, not currency.
+person Jo 1
+person Sam 1
+person Lee 1
+person Pat 1
+fund Visits 3
+role Referral Pat
+role Clinic Jo
+grant Jo Clinic 1
+grant Sam Clinic 1
+grant Lee Clinic 1
+promise First Clinic for Referral Visits 1 by 1
+promise Urgent Clinic for Referral Visits 1 by 1
+promise Followup Clinic for Referral Visits 1 by 2
+
+proc book(patient:Job, relief:Person) {
+  if slots(Clinic) == 0 {
+    assign Clinic relief
+  }
+  fulfill patient by Clinic for Referral
+}
+
+scenario Cover {
+  leave Jo
+  assign Clinic ?(Sam Lee)
+  parallel {
+    atomic { book(First, Lee) }
+    | atomic { book(Urgent, Lee) }
+  }
+  advance
+  book(Followup, Sam)
+  assert balance(Visits) == 0
+}
